@@ -191,7 +191,7 @@ html.na .lgi,html.na dialog[open]{animation:none!important;transform:none!import
     <button class="lnk" type="button" data-doc="cookies" id="f_cook"></button>
     <button class="lnk" type="button" data-doc="refund" id="f_ref"></button>
     <button class="lnk" type="button" data-doc="a11y" id="f_a11y"></button>
-    <button class="lnk" type="button" id="f_ckset"></button>
+    <button class="lnk" type="button" data-doc="ckset"></button>
   </nav>
 </footer>
 </main>
@@ -270,1010 +270,1049 @@ Object.assign(I18.he,{s1:"רגוע לכיתה",s2:"אנושי חזק",s3:"דקה
 ex:{dash:{t:"מקף ארוך (—)",d:"מקף ארוך הוא סימן קלאסי לטקסט שנכתב במודל שפה. הוחלף בפסיק או בנקודה, בלי לשנות את המשמעות."},cl:{t:"ביטוי שחוק",d:"ביטויים כמו ״בעולם המודרני״ או ״חשוב להדגיש״ חוזרים הרבה בטקסטים של AI ולא מוסיפים מידע. הם הוסרו או קוצרו."},oc:{t:"פתיחה או סגירה גנרית",d:"משפטי פתיחה וסיכום כלליים כמו ״לסיכום״ או ״אשמח לעזור״ נשמעים רובוטיים ולא מוסיפים עובדות. הם הוסרו כשלא הוסיפו מידע חדש."},nb:{t:"תבנית ״לא X אלא Y״",d:"תבנית מנוגדת שחוזרת הרבה בטקסטים של AI. היא נוסחה מחדש כמשפט ישיר, בלי לשנות את הטענה."},bl:{t:"רשימת בולטים אחידה",d:"בולטים סימטריים עם הדגשה ונקודתיים נראים כמו פלט מוכן. הם הפכו לפסקה רציפה."},fm:{t:"עיצוב כבד",d:"כותרות והדגשות מוכנות מראש נראות כמו פלט של מודל. העיצוב הוסר."},fo:{t:"מילה רשמית מדי",d:"מילה גבוהה או מסורבלת שתלמיד לא היה בוחר. היא הוחלפה בנוסח יומיומי עם אותה משמעות."}}});
 Object.assign(I18.en,{s1:"Calm for class",s2:"Strong human",s3:"One minute before submitting",pn:"Short personal touch (optional)",pnph:"A sentence or note of your own, e.g. I think this is especially true at our school.",pnp:"Where to add it",pe:"At the end",ps:"At the start",pm:"After the first paragraph",fd:"Fact fidelity",fdNote:"Numbers kept: {a} of {b}. New numbers: {c}. Key terms kept: {d}%.",scanning:"Scanning the text...",popHint:"Click a highlight to see what it is and why it was removed.",keysT:"Keyboard shortcuts",keys:"Ctrl+Enter instant rewrite | Ctrl+Shift+Enter quick clean | Alt+C copy | Alt+O separate window | Alt+S share card | Alt+1/2/3 switch tabs | Alt+D dark or light | Esc close explanation",cardFid:"Fact fidelity",
 ex:{dash:{t:"Long dash (—)",d:"The long dash is a classic sign of text written by a language model. It was replaced with a comma or period without changing the meaning."},cl:{t:"Stock phrase",d:"Phrases like “in today’s fast-paced world” or “it is important to emphasize” show up constantly in AI text and add no information. They were removed or shortened."},oc:{t:"Generic opener or closer",d:"General openers and wrap-ups like “in conclusion” or “let me know if you have questions” sound robotic and add no facts. They were removed when they added nothing new."},nb:{t:"“Not X but Y” pattern",d:"A contrast pattern that repeats a lot in AI text. It was reworded as a direct sentence without changing the claim."},bl:{t:"Uniform bullet list",d:"Symmetric bullets with bold labels and colons look like ready-made output. They were turned into running text."},fm:{t:"Heavy formatting",d:"Pre-made headings and bold text look like model output. The formatting was removed."},fo:{t:"Too-formal word",d:"A lofty or clunky word a student wouldn’t pick. It was swapped for everyday wording with the same meaning."}}});
-Object.assign(I18.he,{mClean:"ניקוי טקסט",mSolve:"פתרון עבודה / שאלה",qsrc:"השאלה או המשימה מהמורה",qph:"מדביקים כאן את השאלה, המשימה או ההנחיה שקיבלתם...",bgL:"חומר רקע (אופציונלי)",bgph:"טקסט מהספר, ממה שלמדתם או מהמורה. אם מדביקים כאן חומר, התשובה תתבסס רק עליו.",detL:"רמת פירוט",dsh:"קצר",dreg:"רגיל לעבודה",ddet:"מפורט",runSolve:"פתרון מיידי",aiSolve:"פתרון עמוק עם AI",intentT:"מה הכוונה בשאלה",chkT:"בדיקה מהירה לפני הגשה",ans:"תשובה",needQ:"צריך להדביק שאלה או משימה קודם.",partOk:"נענה",partMiss:"ייתכן שחסר, כדאי לבדוק",phNote:"יש {n} מקומות שסומנו להשלמה מהחומר של הכיתה.",countNote:"ביקשו {n} פריטים. כדאי לוודא שיש {n} בתשובה.",numNote:"מספרים שלא מופיעים בשאלה או בחומר: ",nameNote:"שמות שלא מופיעים בשאלה או בחומר: ",noBgNote:"התשובה נכתבה בלי חומר רקע. כדאי לבדוק אותה מול מה שלמדתם בכיתה.",missNote:"כדאי להשלים מהחומר: ",tellsNote:"נשארו {n} סימנים שכדאי לנסח מחדש בעצמכם.",tellsOk:"לא נמצאו סימני AI בתשובה.",sumOk:"כל חלקי השאלה נענו.",sumMiss:"חסרה תשובה ב-{n} חלקים.",verify:" יש {n} נקודות לבדיקה מול החומר.",solveLocal:"הפתרון המיידי נבנה רק ממשפטים מהחומר שהדבקתם, בלי תוספות.",noBgLocal:"בלי חומר רקע ובלי מפתח API אי אפשר לכתוב תשובה אמיתית. הכנתי שלד שמראה מה צריך להשלים. אפשר להדביק חומר רקע או לחבר מפתח API.",fixing:"בודק ומתקן...",fixMiss:"החזר את המספרים שחסרים: {x}",fixExtra:"הסר מספרים שלא מופיעים במקור: {x}",shortNote:"הטקסט קצר, ולכן האומדן פחות מדויק.",w2:"מילים בתשובה",c2:"תווים",pts:"נקודות לבדיקה"});
-Object.assign(I18.en,{mClean:"Clean text",mSolve:"Solve assignment / question",qsrc:"The teacher’s question or task",qph:"Paste the question, task or instructions you got...",bgL:"Background material (optional)",bgph:"Text from the book, from class or from the teacher. If you paste material here, the answer will rely only on it.",detL:"Level of detail",dsh:"Short",dreg:"Regular for an assignment",ddet:"Detailed",runSolve:"Solve now",aiSolve:"Deep solve with AI",intentT:"What the question means",chkT:"Quick check before submitting",ans:"Answer",needQ:"Paste a question or task first.",partOk:"answered",partMiss:"might be missing, worth checking",phNote:"{n} spots are marked to fill in from your class material.",countNote:"It asks for {n} items. Make sure the answer has {n}.",numNote:"Numbers that aren’t in the question or the material: ",nameNote:"Names that aren’t in the question or the material: ",noBgNote:"The answer was written without background material. Check it against what you learned in class.",missNote:"Worth filling in from your material: ",tellsNote:"{n} signs are left that you may want to reword yourself.",tellsOk:"No AI signs found in the answer.",sumOk:"All parts of the question were answered.",sumMiss:"{n} parts are missing an answer.",verify:" {n} points to check against the material.",solveLocal:"The instant solution was built only from sentences in the material you pasted, with nothing added.",noBgLocal:"Without background material and without an API key I can’t write a real answer. I made an outline showing what to fill in. You can paste material or connect an API key.",fixing:"Checking and fixing...",fixMiss:"restore the missing numbers: {x}",fixExtra:"remove numbers that aren’t in the source: {x}",shortNote:"The text is short, so the estimate is less accurate.",w2:"Words in the answer",c2:"Characters",pts:"Points to check"});
-Object.assign(I18.he,{mClean:"ניקוי טקסט מ-AI",mSolve:"כתיבת עבודה מלאה",style:"רמת אנושיות / סגנון אישי",s1:"נקי ומסודר",s2:"טבעי של כיתה",s3:"חופשי ויומיומי",detL:"אורך העבודה",dsh:"קצר (כ-150 מילים)",dreg:"בינוני (כ-350 מילים)",ddet:"עבודה מורחבת (700+ מילים)",steps:"1. בוחרים כיתה ורמת אנושיות   2. מדביקים טקסט   3. בוחרים מה לנקות ולוחצים",lenNote:"הפלט קצר מהיעד: {a} מילים מתוך כ-{b}. כנראה אין מספיק חומר רקע. אפשר להדביק עוד חומר או להשתמש בשכתוב עמוק עם AI.",fixLen:"האריכו לכ-{n} מילים על ידי פיתוח הרעיונות שכבר קיימים והחומר, בלי להוסיף עובדות חדשות",cardTag:"מנקה סימני AI מהטקסט ושומר על העובדות",cardTitleS:"העבודה שלי, בדוקה",cardPts:"נקודות לבדיקה"});
-Object.assign(I18.en,{mClean:"Clean AI text",mSolve:"Write a full assignment",style:"Humanness / personal style",s1:"Clean and tidy",s2:"Natural class voice",s3:"Free and everyday",detL:"Assignment length",dsh:"Short (about 150 words)",dreg:"Medium (about 350 words)",ddet:"Extended (700+ words)",steps:"1. Pick a grade and style   2. Paste your text   3. Pick what to clean and press the button",lenNote:"The output is shorter than the target: {a} words out of about {b}. There probably isn’t enough background material. Paste more material or use the deep rewrite with AI.",fixLen:"lengthen to about {n} words by developing the existing ideas and the material, without adding new facts",cardTag:"Cleans AI signs from text and keeps the facts",cardTitleS:"My answer, checked",cardPts:"Points to check"});
-Object.assign(I18.he,{tg:"מה לנקות (לחיצה מפעילה או מכבה)",tgDash:"מקפים ארוכים",tgCl:"קלישאות ופתיחות",tgSw:"החלפת מילים רשמיות",tgSp:"פיצול משפטים ארוכים",tgPu:"פיסוק מוגזם",tgSpc:"רווחים וכפילויות",tgFm:"עיצוב ואימוג'ים",tgAll:"הכול / כלום",tgDashD:"מחליף מקף ארוך וחצי-ארוך בפסיק או בנקודה",tgClD:"מסיר פתיחות, סיומות וביטויי מילוי שחוקים",tgSwD:"מחליף מילים גבוהות, מליציות או רשמיות מדי (כמו מהותי, לפיכך, פלטפורמות) בעברית פשוטה ויומיומית",tgSpD:"שובר משפטים ארוכים ומסורבלים",tgPuD:"מפחית סימני קריאה, מחליף נקודה-פסיק וגרשיים חכמים ומאחד סימנים כפולים",tgSpcD:"מנקה רווחים, תווים נסתרים, מילים ומשפטים כפולים",tgFmD:"מסיר מרקדאון, אימוג'ים, קישורים ומספרי מקורות כמו [1]",quick:"ניקוי מהיר",fx:"תיקוני עיצוב ופיסוק"});
-Object.assign(I18.en,{tg:"What to clean (click to turn on or off)",tgDash:"Long dashes",tgCl:"Clichés and openers",tgSw:"Formal word swaps",tgSp:"Split long sentences",tgPu:"Over-the-top punctuation",tgSpc:"Spaces and duplicates",tgFm:"Formatting and emoji",tgAll:"All / none",tgDashD:"Replaces long and medium dashes with a comma or period",tgClD:"Removes stock openers, closers and filler phrases",tgSwD:"Swaps lofty words and robotic connectors for everyday wording",tgSpD:"Breaks up long, clunky sentences",tgPuD:"Reduces exclamation marks, swaps semicolons and smart quotes, merges doubled marks",tgSpcD:"Cleans extra spaces, hidden characters, repeated words and sentences",tgFmD:"Removes markdown, emoji, links and source markers like [1]",quick:"Quick clean",fx:"formatting and punctuation fixes"});
-Object.assign(I18.he,{residOk:"בדיקה סופית: לא נשארו סימנים.",residBad:"בדיקה סופית: נשארו {n} סימנים שכדאי לבדוק ידנית."});
-Object.assign(I18.en,{residOk:"Final check: no signs left.",residBad:"Final check: {n} signs left to review by hand."});
-Object.assign(I18.he,{sub:"מדביקים טקסט, בוחרים כיתה, ומקבלים אותו נקי ופשוט יותר. עובדות ומספרים נשארים כמו שהם.",steps:"1. בוחרים כיתה   2. מדביקים טקסט   3. בוחרים מה לנקות ולוחצים",empty:"פה תופיע התוצאה.",need:"אין פה טקסט עדיין. תדביקו משהו ונתחיל.",run:"נקו את הטקסט",ph:"תדביקו כאן את הטקסט...",scanning:"בודקים את הטקסט...",noh:"עוד אין ניסיונות. הם נשמרים רק בדפדפן הזה.",noText:"הטקסט לא נשמר",skip:"דלג לתוכן",ckT:"קוקיז ופרטיות",ckP:"אנחנו משתמשים באחסון הכרחי כדי שהאתר יעבוד ויזכור את ההעדפות שלך. מדידת שימוש (אנליטיקס) תופעל רק אם תאשר/י. הטקסטים שלך לא נשמרים וגם לא נמדדים.",ckAll:"אישור הכול",ckNec:"הכרחיים בלבד",ckSet:"הגדרות קוקיז",ckDT:"הגדרות קוקיז",ckNL:"הכרחיים (תמיד פעילים)",ckND:"מאפשרים לאתר לעבוד: זכירת בחירת הקוקיז, העדפות תצוגה, נגישות והגדרות ניקוי.",ckAL:"אנליטיקס ומדידה",ckAD:"מדידה מצרפית של שימוש באתר כדי לשפר אותו. לא נטענת עד שתאשר/י.",ckSave:"שמירת בחירה",fTerms:"תנאי שימוש",fPriv:"מדיניות פרטיות",fCook:"מדיניות קוקיז",fRef:"ביטולים והחזרות",fA11y:"הצהרת נגישות",fCkset:"הגדרות קוקיז",fNote:"הטקסטים שלך לא נשמרים באף מסד נתונים. הכול קורה בדפדפן שלך.",privHint:"הטקסט לא נשלח לשרת ולא נשמר. הוא מעובד בדפדפן ונמחק כשסוגרים את הדף.",histText:"לשמור את הטקסטים גם במכשיר הזה (לא נשלח לשום מקום)",docMeta:"עודכן לאחרונה: {d}. זו טיוטת טקסט לשימוש האתר ואינה ייעוץ משפטי. מומלץ לעבור עליה עם עורך דין לפני שימוש מסחרי.",a11yT:"נגישות",a11yInc:"הגדלת טקסט",a11yDec:"הקטנת טקסט",a11yHc:"ניגודיות גבוהה",a11yLk:"הדגשת קישורים",a11yNa:"עצירת אנימציות",a11yRs:"איפוס",authBtn:"כניסה / הרשמה",authT:"כניסה והרשמה",authC0:"קראתי ואני מאשר/ת את ",authAnd:" ו",authG:"כניסה עם Google",authOr:"או עם אימייל וסיסמה. בהרשמה נשלח מייל אימות.",authEm:"אימייל",authPw:"סיסמה (לפחות 8 תווים)",authReg:"הרשמה",authIn:"כניסה",authHint:"נאסוף רק אימייל, שם תצוגה ופרטי חשבון בסיסיים. הטקסטים שלך לא נשמרים.",authNoCfg:"החיבור לחשבונות עוד לא הוגדר באתר הזה.",authNeedOk:"צריך לאשר את התנאים כדי להמשיך.",authSent:"שלחנו מייל אימות. כדאי לבדוק גם בספאם.",authWelcome:"התחברת. ברוכים הבאים.",authE1:"האימייל הזה כבר רשום. אפשר להתחבר.",authE2:"הסיסמה צריכה להיות באורך 8 תווים לפחות, והאימייל תקין.",authE3:"האימייל או הסיסמה לא נכונים.",authE4:"כדי למחוק צריך להתחבר מחדש ואז לנסות שוב.",authE5:"הדפדפן חסם את חלון ההתחברות. אפשר לאשר חלונות קופצים.",authErr:"משהו השתבש, נסו שוב.",authVerOk:"האימייל מאומת.",authVerNo:"האימייל עוד לא אומת. בדקו את תיבת המייל.",authResend:"שליחה חוזרת של מייל אימות",authUndo:"לא אני: ביטול ההרשמה ומחיקת החשבון",authOut:"יציאה",authDel:"מחיקת החשבון והנתונים",authOpt:"לא לשלוח לי מיילים מעבר להכרחיים (כמו אימות)",authConfirm:"למחוק את החשבון והנתונים? אי אפשר לבטל.",authDeleted:"החשבון נמחק.",authSaved:"נשמר."});
-Object.assign(I18.en,{sub:"Paste text, pick a grade, and get it cleaner and simpler. Facts and numbers stay as they are.",steps:"1. Pick a grade   2. Paste text   3. Pick what to clean and press the button",empty:"The result will show up here.",need:"No text yet. Paste something and we'll start.",run:"Clean the text",scanning:"Checking the text...",noh:"No attempts yet. They stay in this browser only.",noText:"text not saved",skip:"Skip to content",ckT:"Cookies and privacy",ckP:"We use necessary storage so the site works and remembers your preferences. Usage analytics only run if you allow them. Your texts are neither saved nor measured.",ckAll:"Accept all",ckNec:"Necessary only",ckSet:"Cookie settings",ckDT:"Cookie settings",ckNL:"Necessary (always on)",ckND:"Lets the site work: your cookie choice, display, accessibility and cleaning settings.",ckAL:"Analytics and measurement",ckAD:"Aggregate usage measurement to improve the site. Not loaded until you allow it.",ckSave:"Save choice",fTerms:"Terms of use",fPriv:"Privacy policy",fCook:"Cookie policy",fRef:"Cancellations and refunds",fA11y:"Accessibility statement",fCkset:"Cookie settings",fNote:"Your texts aren't saved in any database. Everything happens in your browser.",privHint:"Your text isn't sent to a server and isn't saved. It's processed in your browser and cleared when you close the page.",histText:"Also keep the texts on this device (never sent anywhere)",docMeta:"Last updated: {d}. Legal documents are in Hebrew only. This is draft text for the site, not legal advice; have a lawyer review it before commercial use.",a11yT:"Accessibility",a11yInc:"Larger text",a11yDec:"Smaller text",a11yHc:"High contrast",a11yLk:"Highlight links",a11yNa:"Stop animations",a11yRs:"Reset",authBtn:"Sign in / Sign up",authT:"Sign in and sign up",authC0:"I have read and accept the ",authAnd:" and the ",authG:"Continue with Google",authOr:"Or with email and password. Signing up sends a verification email.",authEm:"Email",authPw:"Password (8 characters or more)",authReg:"Sign up",authIn:"Sign in",authHint:"We only collect email, display name and basic account details. Your texts aren't saved.",authNoCfg:"Accounts aren't set up on this site yet.",authNeedOk:"You need to accept the terms to continue.",authSent:"We sent a verification email. Check spam too.",authWelcome:"You're signed in. Welcome.",authE1:"That email is already registered. You can sign in.",authE2:"The password needs 8 characters or more, and the email must be valid.",authE3:"The email or password is wrong.",authE4:"To delete, sign in again and retry.",authE5:"The browser blocked the sign-in window. Allow pop-ups.",authErr:"Something went wrong, try again.",authVerOk:"Email verified.",authVerNo:"Email not verified yet. Check your inbox.",authResend:"Resend verification email",authUndo:"Not me: cancel signup and delete the account",authOut:"Sign out",authDel:"Delete account and data",authOpt:"Don't send me emails beyond the necessary ones (like verification)",authConfirm:"Delete the account and data? This can't be undone.",authDeleted:"Account deleted.",authSaved:"Saved."});
-var MAXW={7:13,8:15,9:17,10:19,11:22,12:25};
-var STYLES={"1":{lvl:2,k:1.1},"2":{lvl:3,k:.85,strong:true},"3":{lvl:4,k:.7,strong:true,casual:true}};
+Object.assign(I18.he,{mClean:"ניקוי טקסט",mSolve:"פתרון עבודה / שאלה",qsrc:"השאלה או המשימה מהמורה",qph:"מדביקים כאן את השאלה, המשימה או ההנחיה שקיבלתם...",bgL:"חומר רקע (אופציונלי)",bgph:"טקסט מהספר, ממה שלמדתם או מהמורה. אם מדביקים כאן חומר, התשובה תתבסס רק עליו.",detL:"רמת פירוט",dsh:"קצר",dreg:"רגיל לעבודה",ddet:"מפורט",runSolve:"פתרון מיידי",aiSolve:"פתרון עמוק עם AI",intentT:"מה הכוונה בשאלה",chkT:"בדיקה מהירה לפני הגשה",ans:"תשובה",needQ:"צריך להדביק שאלה או משימה קודם.",partOk:"נענה",partMiss:"ייתכן שחסר, כדאי לבדוק",phNote:"יש {n} מקומות שסומנו להשלמה מהחומר של הכיתה.",countNote:"ביקשו {n} פריטים. כדאי לוודא שיש {n} בתשובה.",numNote:"מספרים שלא מופיעים בשאלה או בחומר: ",nameNote:"שמות שלא מופיעים בשאלה או בחומר: ",noBgNote:"התשובה נכתבה בלי חומר רקע. כדאי לבדוק אותה מול מה שלמדתם בכיתה.",missNote:"כדאי להשלים מהחומר: ",tellsNote:"נשארו {n} סימנים שכדאי לנסח מחדש בעצמכם.",tellsOk:"לא נמצאו סימני AI בתשובה.",sumOk:"כל חלקי השאלה נענו.",sumMiss:"חסרה תשובה ב- "});
+Object.assign(I18.en,{mClean:"Clean text",mSolve:"Solve assignment / question",qsrc:"Question or prompt from your teacher",qph:"Paste the question, assignment or instructions you got...",bgL:"Background material (optional)",bgph:"Text from your book, notes or teacher. If you paste material here, the answer will use only it.",detL:"Detail level",dsh:"Short",dreg:"Normal for class",ddet:"Detailed",runSolve:"Instant answer",aiSolve:"Deep answer with AI",intentT:"What the question is asking",chkT:"Quick check before submitting",ans:"Answer",needQ:"Paste a question or assignment first.",partOk:"Answered",partMiss:"May be missing, check",phNote:"There are {n} spots marked to fill in from your class material.",countNote:"Asked for {n} items. Check that there are {n} in the answer.",numNote:"Numbers not in the question or material: ",nameNote:"Names not in the question or material: ",noBgNote:"The answer was written without background material. Check it against what you learned in class.",missNote:"Consider adding from the material: ",tellsNote:"There are {n} signs left that you may want to reword yourself.",tellsOk:"No AI signs found in the answer.",sumOk:"All parts of the question were answered.",sumMiss:"Missing answer for "});
+Object.assign(I18.he,{skip:"דלג לתוכן הראשי",steps:"1. בוחרים כיתה וסגנון · 2. מדביקים טקסט · 3. בודקים מה השתנה ומעתיקים.",
+tgL:"מה לנקות או להוסיף",tg:{dash:"מקפים ארוכים",cl:"ביטויים שחוקים",oc:"פתיחות וסיומות",nb:"לא X אלא Y",bl:"רשימות בולטים",fm:"עיצוב כבד",fo:"מילים רשמיות",dd:"כפילויות",mg:"שילוב משפטים"},
+quick:"ניקוי מהיר",quickNote:"ניקוי מהיר (רק סימני AI ברורים, בלי לשנות ניסוח).",
+fNote:"שירות לכתיבה טבעית ללימודים ועבודה · התאמה לכיתה וסגנון, בדיקת שינוי מספרים והצגת מה השתנה · העובדות באחריות המשתמש",
+fTerms:"תנאי שימוש",fPriv:"מדיניות פרטיות",fCook:"מדיניות עוגיות",fRef:"מדיניות ביטול והחזרים",fA11y:"הצהרת נגישות",fCkSet:"הגדרות עוגיות",
+ckT:"אנחנו משתמשים בעוגיות ואחסון מקומי",ckP:"אחסון מקומי נחוץ כדי לזכור ערכת נושא, שפה, כיתה, סגנון וניסיונות אחרונים בדפדפן. אפשר לאשר גם שיפור חוויה ותכונות נוספות.",
+ckAll:"אישור הכול",ckNec:"הכרחיות בלבד",ckSet:"הגדרות",ckDT:"הגדרות עוגיות ואחסון",
+ckNL:"אחסון מקומי הכרחי",ckND:"שומר העדפות תצוגה, כיתה, סגנון והיסטוריה במכשיר שלך.",
+ckAL:"העדפות חוויה ואנליטיקה",ckAD:"אופציונלי. משפר את התאמת הממשק ונשמר רק לאחר אישור.",ckSave:"שמירה",ckClose:"סגירה",
+a11yT:"נגישות",a11yX:"סגור",a11yInc:"הגדל טקסט",a11yDec:"הקטן טקסט",a11yHc:"ניגודיות גבוהה",a11yLk:"הדגש קישורים",a11yNa:"ללא אנימציה",a11yRs:"איפוס",
+authBtn:"התחברות / חשבון",authT:"חשבון והתחברות",authCon:"אני מאשר/ת את תנאי השימוש, מדיניות הפרטיות ומדיניות העוגיות, ומבין/ה שהטקסטים שאני מזין/ה אינם מסווגים או רגישים.",
+authG:"התחברות עם Google",authOr:"או עם אימייל וסיסמה (8 תווים לפחות):",authEm:"אימייל",authPw:"סיסמה (8+ תווים)",authReg:"הרשמה ושליחת מייל אימות",authIn:"התחברות",
+authHint:"בהרשמה עם אימייל נשלח מייל אימות לכתובת שלך כדי לאמת את החשבון.",
+authOkReq:"יש לאשר תחילה את תנאי השימוש ומדיניות הפרטיות.",authNeed:"יש להזין אימייל וסיסמה (8 תווים לפחות).",
+authRegOk:"נרשמת בהצלחה! נשלח מייל אימות לכתובת שלך.",authInOk:"התחברת בהצלחה.",authVerYes:"האימייל מאומת.",authVerNo:"האימייל טרם אומת. בדוק את תיבת הדואר (כולל ספאם).",
+authResend:"שלח מייל אימות שוב",authResent:"מייל האימות נשלח מחדש.",authUndo:"ביטול / חזרה",authOut:"התנתקות",authOutOk:"התנתקת.",
+authOpt:"אני מסכים/ה לקבלת טיפים ועדכונים על הכלי במייל (אופציונלי).",authDel:"מחיקת חשבון",authDelOk:"החשבון נמחק.",
+authErr:"שגיאה בפעולה: "});
+Object.assign(I18.en,{skip:"Skip to main content",steps:"1. Pick grade and style · 2. Paste text · 3. Check what changed and copy.",
+tgL:"What to clean or add",tg:{dash:"Long dashes",cl:"Stock phrases",oc:"Openers & closers",nb:"Not X but Y",bl:"Bullet lists",fm:"Heavy formatting",fo:"Formal words",dd:"Duplicates",mg:"Merge sentences"},
+quick:"Quick clean",quickNote:"Quick clean (only clear AI signs, without rewording).",
+fNote:"Natural writing tool for school and work · Grade and style fit, number-change check and diff view · Facts are the user’s responsibility",
+fTerms:"Terms of Use",fPriv:"Privacy Policy",fCook:"Cookie Policy",fRef:"Cancellation & Refund Policy",fA11y:"Accessibility Statement",fCkSet:"Cookie Settings",
+ckT:"We use cookies and local storage",ckP:"Local storage is needed to remember your theme, language, grade, style and recent attempts in this browser. You can also allow experience and extra features.",
+ckAll:"Accept all",ckNec:"Essential only",ckSet:"Settings",ckDT:"Cookie & Storage Settings",
+ckNL:"Essential local storage",ckND:"Saves display preferences, grade, style and history on your device.",
+ckAL:"Experience & analytics preferences",ckAD:"Optional. Improves interface fit and is stored only after consent.",ckSave:"Save",ckClose:"Close",
+a11yT:"Accessibility",a11yX:"Close",a11yInc:"Larger text",a11yDec:"Smaller text",a11yHc:"High contrast",a11yLk:"Highlight links",a11yNa:"No motion",a11yRs:"Reset",
+authBtn:"Sign in / Account",authT:"Account & Sign-in",authCon:"I accept the Terms of Use, Privacy Policy and Cookie Policy, and understand that texts I enter are not classified or sensitive.",
+authG:"Sign in with Google",authOr:"Or with email and password (8+ characters):",authEm:"Email",authPw:"Password (8+ chars)",authReg:"Sign up & send verification email",authIn:"Sign in",
+authHint:"When signing up with email, a verification email is sent to your address to verify your account.",
+authOkReq:"Please accept the Terms of Use and Privacy Policy first.",authNeed:"Enter an email and a password (at least 8 characters).",
+authRegOk:"Signed up! A verification email was sent to your address.",authInOk:"Signed in.",authVerYes:"Email is verified.",authVerNo:"Email is not verified yet. Check your inbox (including spam).",
+authResend:"Resend verification email",authResent:"Verification email sent again.",authUndo:"Undo / Back",authOut:"Sign out",authOutOk:"Signed out.",
+authOpt:"I agree to receive tips and tool updates by email (optional).",authDel:"Delete account",authDelOk:"Account deleted.",
+authErr:"Action error: "});
+var FB_CFG = {
+  apiKey: "AIzaSyDWrJi7qTzcOT9C0VnZXQctIKyU0HxAbiM",
+  authDomain: "waitelikea.firebaseapp.com",
+  projectId: "waitelikea",
+  storageBucket: "waitelikea.firebasestorage.app",
+  messagingSenderId: "994811227203",
+  appId: "1:994811227203:web:2466770a9632f7251338f6",
+  measurementId: "G-R0VVFCQ6GQ"
+};
+var FB_AUTH=null,FB_MOD=null,FB_USER=null,FB_INIT_P=null;
+function ensureFb(){
+  if(FB_INIT_P)return FB_INIT_P;
+  FB_INIT_P=(async function(){
+    try{
+      var ver="11.6.1";
+      var appM=await import("https://www.gstatic.com/firebasejs/"+ver+"/firebase-app.js");
+      var authM=await import("https://www.gstatic.com/firebasejs/"+ver+"/firebase-auth.js");
+      var app=appM.getApps().length?appM.getApp():appM.initializeApp(FB_CFG);
+      FB_AUTH=authM.getAuth(app);
+      FB_MOD=authM;
+      authM.onAuthStateChanged(FB_AUTH,function(u){
+        FB_USER=u||null;
+        renderAuthUi();
+      });
+      return true;
+    }catch(e){
+      return false;
+    }
+  })();
+  return FB_INIT_P;
+}
+function fbErrMsg(err){
+  var code=err&&err.code?String(err.code):"";
+  if(code==="auth/email-already-in-use")return L==="he"?"האימייל הזה כבר רשום במערכת.":"This email is already registered.";
+  if(code==="auth/invalid-email")return L==="he"?"כתובת האימייל אינה תקינה.":"The email address is invalid.";
+  if(code==="auth/weak-password")return L==="he"?"הסיסמה חלשה מדי (יש לבחור לפחות 8 תווים).":"The password is too weak (use at least 8 characters).";
+  if(code==="auth/user-not-found"||code==="auth/wrong-password"||code==="auth/invalid-credential")return L==="he"?"אימייל או סיסמה שגויים.":"Incorrect email or password.";
+  if(code==="auth/popup-closed-by-user")return L==="he"?"חלון ההתחברות של Google נסגר לפני השלמת התהליך.":"The Google sign-in window was closed before completing.";
+  if(code==="auth/popup-blocked")return L==="he"?"הדפדפן חסם את החלון הקופץ. אפשר חלונות קופצים ונסה שוב.":"The browser blocked the pop-up. Allow pop-ups and try again.";
+  if(code==="auth/unauthorized-domain")return L==="he"?"הדומיין הנוכחי אינו מאושר ב-Firebase (יש להוסיפו ב-Authentication -> Settings -> Authorized domains).":"This domain is not authorized in Firebase (add it under Authentication -> Settings -> Authorized domains).";
+  if(code==="auth/requires-recent-login")return L==="he"?"למחיקת החשבון יש להתחבר מחדש לאחרונה.":"Please sign in again recently to delete your account.";
+  return I18[L].authErr+(err&&err.message?err.message:"");
+}
+var DOCS={
+terms:{he:{t:"תנאי שימוש",m:"עדכון אחרון: מרץ 2026 · כלי לניסוח טקסט טבעי ללימודים ועבודה",b:"<h3>1. מה הכלי עושה</h3><p>הכלי מסייע לנסח טקסטים שנכתבו בעזרת כלי AI או טקסטים אחרים כך שיישמעו טבעיים יותר ויתאימו לכיתה או לסגנון שבחרתם, תוך שמירה על עובדות ומספרים.</p><h3>2. אחריות המשתמש והגשה ללימודים</h3><ul><li>האחריות המלאה על התוכן הסופי, דיוק העובדות, הציטוטים והעמידה בכללי המוסד הלימודי או מקום העבודה חלה על המשתמש בלבד.</li><li>אין להשתמש בכלי לעקיפת הנחיות מוסד לימודי, עבירות משמעת או הפרת זכויות יוצרים.</li><li>הכלי מספק אומדן סטטיסטי/היוריסטי של ״סימני AI״ ואינו מהווה גלאי AI רשמי או התחייבות לתוצאה בבדיקה כלשהי.</li></ul><h3>3. מפתחות API של צד שלישי</h3><p>אם בחרתם להזין מפתח API של ספק חיצוני (כגון OpenAI או Anthropic), הבקשה נשלחת ישירות מהדפדפן שלכם לספק שבחרתם לפי תנאיו.</p><h3>4. שינוי שירות והפסקת פעילות</h3><p>השירות עשוי להתעדכן, לשנות תכונות או להפסיק לפעול מעת לעת ללא התחייבות לזמינות רציפה.</p>"},
+en:{t:"Terms of Use",m:"Last updated: March 2026 · Natural writing tool for school and work",b:"<h3>1. What the tool does</h3><p>The tool helps rewrite AI-assisted or other drafts so they sound more natural for the selected grade or style while preserving facts and numbers.</p><h3>2. User responsibility and academic integrity</h3><ul><li>You are solely responsible for the final text, factual accuracy, citations, and compliance with your school, university, or workplace rules.</li><li>Do not use the tool to violate academic integrity policies, codes of conduct, or third-party rights.</li><li>The AI-sign meter is a heuristic estimate, not an official detector or guarantee of any outcome.</li></ul><h3>3. Third-party API keys</h3><p>If you enter a third-party API key (such as OpenAI or Anthropic), requests go directly from your browser to that provider under its terms.</p><h3>4. Changes and availability</h3><p>Features may be updated, modified, or discontinued from time to time without a guarantee of continuous uptime.</p>"}},
+privacy:{he:{t:"מדיניות פרטיות",m:"עדכון אחרון: מרץ 2026 · פרטיות ושקיפות בשימוש בכלי",b:"<h3>1. עיבוד טקסטים</h3><p>בעת שימוש בשכתוב המיידי ובבדיקות המקומיות, עיבוד הטקסט מתבצע בדפדפן שלכם. כאשר בוחרים בשכתוב עמוק עם מפתח API, הטקסט נשלח ישירות לספק ה-AI שבחרתם לצורך ביצוע הבקשה.</p><h3>2. מה נשמר במכשיר שלכם</h3><ul><li>ב-<code>localStorage</code> נשמרות העדפות ממשק (שפה, ערכת נושא, כיתה, סגנון, הגדרות נגישות והסכמת עוגיות) וכן היסטוריית ניסיונות אחרונים אם הפעלתם אותה.</li><li>מפתח API נשמר בזיכרון או ב-<code>localStorage</code> רק אם סימנתם במפורש ״זכור את המפתח בדפדפן הזה״.</li></ul><h3>3. אבטחה ורגישות מידע</h3><p>אין להזין מידע רפואי רגיש, מספרי זיהוי, סיסמאות או מידע מסווג.</p><h3>4. פניות בנושא פרטיות</h3><p>לבקשות עיון, מחיקה או בירור ניתן לפנות לכתובת: <code>privacy@example.invalid</code> (יש לעדכן לכתובת פעילה לפני פרסום מסחרי).</p>"},
+en:{t:"Privacy Policy",m:"Last updated: March 2026 · Privacy and transparency",b:"<h3>1. Text processing</h3><p>Instant rewrites and local checks run in your browser. When you use deep rewrite with an API key, the text is sent directly to the AI provider you selected to fulfill the request.</p><h3>2. What is stored on your device</h3><ul><li><code>localStorage</code> stores UI settings (language, theme, grade, style, accessibility options, and cookie consent) plus recent history if enabled.</li><li>An API key is stored in memory or <code>localStorage</code> only if you explicitly check “Remember the key in this browser”.</li></ul><h3>3. Sensitive data</h3><p>Do not enter sensitive medical data, ID numbers, passwords, or confidential records.</p><h3>4. Contact</h3><p>For privacy inquiries or deletion requests, contact <code>privacy@example.invalid</code> (replace with a live address before commercial launch).</p>"}},
+cookies:{he:{t:"מדיניות עוגיות ואחסון מקומי",m:"עדכון אחרון: מרץ 2026 · שימוש בעוגיות ובאחסון בדפדפן",b:"<h3>1. סוגי אחסון</h3><table><thead><tr><th>סוג</th><th>מטרה</th><th>משך שמירה</th></tr></thead><tbody><tr><td>הכרחי</td><td>שמירת ערכת נושא, שפה, כיתה, סגנון, הסכמת עוגיות והיסטוריה מקומית</td><td>עד מחיקה ידנית בדפדפן</td></tr><tr><td>העדפות / אנליטיקה (אופציונלי)</td><td>התאמת חוויית ממשק רק לאחר בחירה מפורשת</td><td>עד מחיקה או שינוי הגדרה</td></tr></tbody></table><h3>2. ניהול ההעדפות שלכם</h3><p>אפשר לשנות בכל עת את הבחירה דרך כפתור ״הגדרות עוגיות״ בתחתית העמוד או לנקות נתוני אתר בהגדרות הדפדפן.</p>"},
+en:{t:"Cookie & Local Storage Policy",m:"Last updated: March 2026 · Browser storage disclosure",b:"<h3>1. Storage categories</h3><table><thead><tr><th>Category</th><th>Purpose</th><th>Retention</th></tr></thead><tbody><tr><td>Essential</td><td>Theme, language, grade, style, consent choice, and local history</td><td>Until cleared in browser</td></tr><tr><td>Preferences / Analytics (optional)</td><td>Optional UI experience improvements after explicit opt-in</td><td>Until cleared or changed</td></tr></tbody></table><h3>2. Managing your choices</h3><p>You can reopen “Cookie Settings” in the footer at any time or clear site storage in your browser settings.</p>"}},
+refund:{he:{t:"מדיניות ביטול והחזרים",m:"עדכון אחרון: מרץ 2026 · הבהרה לגבי עלות ותשלומים",b:"<h3>1. מודל שימוש נוכחי</h3><p>הכלי מוצע כעת ללא חיוב ישיר מצד האתר. אם בעתיד יופעל מסלול בתשלום, יפורסמו תנאי חיוב, ביטול והחזר ברורים לפני הרכישה.</p><h3>2. חיובים של ספקי AI חיצוניים</h3><p>שימוש במפתח API של ספק חיצוני כפוף לתעריפים ולמדיניות ההחזרים של אותו ספק (כגון OpenAI או Anthropic), ואין לכלי שליטה על חיוביו.</p></div>"},
+en:{t:"Cancellation & Refund Policy",m:"Last updated: March 2026 · Billing and refund notice",b:"<h3>1. Current access model</h3><p>This tool is currently provided without a direct site charge. If a paid plan is introduced later, clear pricing, cancellation, and refund terms will be shown before checkout.</p><h3>2. Third-party API billing</h3><p>Using an external AI provider’s API key is governed by that provider’s own pricing and refund policies; this tool does not control external billing.</p>"}},
+a11y:{he:{t:"הצהרת נגישות",m:"עדכון אחרון: מרץ 2026 · התאמות נגישות ומקלדת",b:"<h3>1. מה קיים בממשק</h3><ul><li>תמיכה בעברית (RTL) ובאנגלית (LTR), מצב כהה, מצב בהיר וניגודיות גבוהה.</li><li>תפריט נגישות להגדלה והקטנה של גודל הטקסט, הדגשת קישורים וביטול אנימציות.</li><li>ניווט במקלדת, קישור דילוג לתוכן, פוקוס גלוי וקיצורי מקלדת.</li></ul><h3>2. משוב ופנייה בנושא נגישות</h3><p>אם נתקלתם ברכיב שקשה להפעיל עם קורא מסך או מקלדת, נשמח לעדכון כדי לשפר: <code>accessibility@example.invalid</code>.</p>"},
+en:{t:"Accessibility Statement",m:"Last updated: March 2026 · Accessibility and keyboard support",b:"<h3>1. Available features</h3><ul><li>Hebrew (RTL) and English (LTR) support, dark mode, light mode, and high contrast.</li><li>Accessibility panel for text size, link highlighting, and reduced motion.</li><li>Keyboard navigation, skip link, visible focus rings, and shortcuts.</li></ul><h3>2. Feedback</h3><p>If you encounter an accessibility barrier with a screen reader or keyboard, report it to <code>accessibility@example.invalid</code>.</p>"}}
+};
+var CK_KEY="wlas_ck_v1",CK_DEF={nec:true,an:false};
+function loadCk(){try{var o=JSON.parse(localStorage.getItem(CK_KEY)||"null");if(o&&typeof o==="object")return{nec:true,an:!!o.an};}catch(e){}return null;}
+function saveCk(c){try{localStorage.setItem(CK_KEY,JSON.stringify({nec:true,an:!!c.an}));}catch(e){}}
+var ckState=loadCk();
+function syncCkBar(){var b=$("ck");if(!b)return;if(ckState){b.hidden=true;document.body.classList.remove("ck-open");document.body.style.removeProperty("--ckh");return;}b.hidden=false;document.body.classList.add("ck-open");requestAnimationFrame(function(){document.body.style.setProperty("--ckh",b.offsetHeight+"px");});}
+function openCkDlg(){$("ckN").checked=true;$("ckAn").checked=!!(ckState&&ckState.an);if(typeof $("ckD").showModal==="function")$("ckD").showModal();else $("ckD").setAttribute("open","");}
+var lastDoc=null;
+function openDoc(k){var d=DOCS[k]&&DOCS[k][L];if(!d)return;lastDoc=k;$("docT").textContent=d.t;$("docMeta").textContent=d.m;$("docB").innerHTML=d.b;if(typeof $("docD").showModal==="function")$("docD").showModal();else $("docD").setAttribute("open","");}
+function refreshOpenDoc(){if(lastDoc&&$("docD").hasAttribute("open"))openDoc(lastDoc);}
 
-/* ---------- כללים לפי שפה ---------- */
-var HB="(?<![א-ת])",HE="(?![א-ת])";
-var R={
-he:{
- cl:[/(?:בעולם|בעידן|בתקופה) המודרני(?:ת)?(?: של ימינו)?,?\s*/g,/בעולם של היום,?\s*/g,/חשוב (?:מאוד )?(?:להדגיש|לציין|לזכור|להבין|להבהיר)\s*(?:ש|כי\s*)?/g,/(?:יש|כדאי) (?:לציין|להדגיש|לשים לב)\s*(?:ש|כי\s*)?/g,/כפי שניתן לראות,?\s*/g,/אין ספק ש/g,/ללא ספק,?\s*/g,/לסיכום(?: הדברים)?,?\s*|לסיכומו של דבר,?\s*|סיכומו של דבר,?\s*/g,/לכל מטבע יש שני צדדים[,.]?\s*/g],
- closer:/(אשמח|שמח לעזור|אם תרצ[הו]|אם תרצי|מקווה שזה|מקווה שעזרתי|הבחירה בידיים|הבחירה בידך|אל תהססו|אל תהסס|בהצלחה|לכל שאלה נוספת|רוצה שאמשיך)/,
- opener:/^(בהחלט|בוודאי|כמובן|בשמחה|ודאי|הנה)[!,.:]?\s*(?:הנה[^.!?]*[:.!]\s*)?/,
- sw:[["בנוסף לכך,?","וגם",2,99],["בנוסף,?","וגם",2,99],["כמו כן,?","וגם",2,99],["יתר על כן,?","ויותר מזה,",2,99],["יתרה מזאת,?","ויותר מזה,",2,99],["לפיכך,?","אז",2,99],["על כן,?","אז",2,99],["לאור זאת,?","בגלל זה",2,99],["אולם","אבל",2,99],["ברם","אבל",2,99],["עם זאת,?","אבל",2,99],["יחד עם זאת,?","אבל",2,99],["לעומת זאת,?","מצד שני,",3,12],["הינו","הוא",1,99],["הינה","היא",1,99],["הינם","הם",1,99],["הינן","הן",1,99],["ישנם","יש",1,99],["ישנן","יש",1,99],["ישנה","יש",1,99],["ישנו","יש",1,99],["ניתן","אפשר",1,99],["באמצעות","בעזרת",2,99],["במהלך","בזמן",2,99],["אשר","ש",2,99],["לצורך","בשביל",2,99],["בשל","בגלל",2,99],["על מנת","כדי",1,99],["בעקבות","אחרי",3,10],["לאחר מכן","אחר כך",2,99],["לאחר","אחרי",3,10],["ראשית,?","קודם כל,",2,99],["שנית,?","אחר כך,",2,99],["לבסוף,?","ובסוף,",3,10],["כאמור,?","כמו שאמרנו,",2,99],["מהווה","זה",3,9],["מהווים","הם",3,9],["רבות","הרבה",3,10],["מספר רב של","הרבה",2,99]],
- conj:/^(ו|אבל|אז|כי|ש|בגלל|ולכן|למרות|אם|כש)/
-},
-en:{
- cl:[/in today(?:'|’)s (?:fast-paced |modern |digital )?(?:world|society|age),?\s*/gi,/in (?:the )?modern (?:world|era|age),?\s*/gi,/it is (?:important|worth|crucial|essential) to (?:emphasize|note|mention|remember|highlight|understand)(?: that)?\s*/gi,/it(?:'|’)s (?:important|worth) to (?:note|emphasize|mention|remember)(?: that)?\s*/gi,/(?:in conclusion|to sum up|to summari[sz]e|in summary),?\s*/gi,/needless to say,?\s*/gi,/it goes without saying that\s*/gi,/every coin has two sides[,.]?\s*/gi],
- closer:/(let me know|feel free|hope this helps|happy to help|if you have any (?:other |further )?questions|don(?:'|’)t hesitate|good luck)/i,
- opener:/^(certainly|sure|absolutely|of course)[!,.:]?\s*(?:here(?:'|’)s[^.!?:]*[:.!]\s*)?/i,
- sw:[["furthermore,?","also,",2,99],["moreover,?","also,",2,99],["additionally,?","also,",2,99],["in addition,?","also,",2,99],["however,?","but",2,99],["therefore,?","so",2,99],["thus,?","so",2,99],["consequently,?","so",2,99],["utili[sz]e","use",2,99],["utili[sz]es","uses",2,99],["utili[sz]ing","using",2,99],["utili[sz]ed","used",2,99],["in order to","to",1,99],["a variety of","many",2,99],["numerous","many",2,99],["demonstrates","shows",2,99],["demonstrate","show",2,99],["subsequently","then",2,99],["commence","start",2,99],["individuals","people",2,99],["assist","help",2,99],["obtain","get",2,99],["prior to","before",2,99],["due to the fact that","because",1,99],["is able to","can",2,99],["a wide range of","lots of",3,99],["in addition to","besides",3,99]],
- conj:/^(and|but|so|because|which|while|although|since|then)$/i
-}};
-R.he.cl.push(/בסיכום,?\s*/g,/אם נסכם,?\s*/g,/באופן כללי,?\s*/g,/ככלל,?\s*/g);
-R.en.cl.push(/ultimately,\s*/gi,/all in all,\s*/gi,/in the final analysis,\s*/gi,/when all is said and done,\s*/gi);
-R.he.sum=/^(לסיכום|בסיכום|אם נסכם|לסיכומו של דבר|סיכומו של דבר|בסופו של דבר|בסופו של יום)/;
-R.en.sum=/^(in conclusion|to sum up|to summari[sz]e|in summary|all in all|ultimately|in the end|at the end of the day)\b/i;
-R.he.conj=/^(ו(?=גם|הוא|היא|הם|הן|זה|זו)|אבל|אז|אך|לכן|ולכן)/;
-R.en.conj=/^(and|but|so|yet|then)$/i;
-R.he.sw.push(["מגוון רחב של","הרבה",2,99],["במידה רבה","הרבה",2,99],["הלכה למעשה","בפועל",2,99],["לרוב","בדרך כלל",2,99],["כיום","היום",2,99],["אינו","לא",2,10],["אינה","לא",2,10],["אינם","לא",2,10],["אינן","לא",2,10],["טרם","עוד לא",2,10],["מהותי","חשוב",2,99],["קריטי","חשוב מאוד",3,99]);
-R.en.sw.push(["crucial","important",2,99],["pivotal","important",2,99],["delves into","looks at",2,99],["delve into","look at",2,99],["leverages","uses",2,99],["leveraging","using",2,99],["leverage","use",2,99],["facilitates","helps",2,99],["facilitate","help",2,99],["enhances","improves",2,99],["enhance","improve",2,99],["myriad","many",2,99],["a plethora of","lots of",2,99],["multifaceted","complex",2,99],["in the realm of","in",2,99],["comprehensive","full",3,99],["robust","strong",3,99],["seamless","smooth",3,99]);
-R.he.cl.push(/(?:בוא|הבה) נצלול(?: לעומק)?,?\s*/g);
-R.en.cl.push(/let(?:'|’)s dive (?:in|deeper)[,.:!]?\s*/gi);
-R.he.sw.push(["מרבית","רוב",4,99],["לעיתים קרובות","הרבה פעמים",4,99],["בקרב","אצל",4,99],["כלומר","זאת אומרת",4,99],["דהיינו","זאת אומרת",4,99],["מעוניינים","רוצים",4,99]);
-R.en.sw.push(["approximately","about",3,99],["sufficient","enough",3,99],["purchase","buy",3,99],["assistance","help",3,99],["requires","needs",3,99],["require","need",3,99],["regarding","about",3,99],["additional","more",3,99],["attempt","try",3,99],["demonstrated","showed",3,99],["observe","see",4,99]);
-R.he.cl.push(/ראוי (?:לציין|לזכור|להדגיש)\s*(?:ש|כי\s*)?/g,/כידוע,?\s*/g,/מובן מאליו ש/g,/במילים אחרות,?\s*/g,/ניתן (?:לומר|לראות) ש/g,/כפי שצוין,?\s*/g,/(?:יש|כדאי) לזכור\s*(?:ש|כי\s*)?/g);
-R.en.cl.push(/it(?:'|’)s worth noting that\s*/gi,/it should be noted that\s*/gi,/it is evident that\s*/gi,/it can be said that\s*/gi,/as previously mentioned,?\s*/gi,/as mentioned (?:earlier|above),?\s*/gi,/in other words,?\s*/gi,/that being said,?\s*/gi,/having said that,?\s*/gi,/in essence,?\s*/gi,/essentially,\s*/gi,/to put it simply,?\s*/gi);
-R.he.sw.push(["הנו","הוא",1,99],["הנם","הם",1,99],["זאת ועוד,?","וגם",2,99],["יתרה מכך,?","ויותר מזה,",2,99],["אי לכך,?","אז",2,99],["משכך,?","אז",2,99],["משמעותית","הרבה",2,99],["באופן ניכר","הרבה",2,99],["מספר גדול של","הרבה",2,99]);
-R.en.sw.push(["in light of","because of",2,99],["with regard to","about",2,99],["as such,?","so",2,99],["thereby","so",2,99],["hence","so",2,99],["whilst","while",2,99],["ensures","makes sure",2,99],["ensure","make sure",2,99],["ensuring","making sure",2,99],["vital","important",2,99],["fundamental","basic",2,99],["utilization","use",2,99],["underscores","shows",2,99],["underscore","show",2,99],["highlights","shows",3,99],["plays a vital role in","is important for",2,99],["plays a crucial role in","is important for",2,99],["a wide array of","many",2,99],["a diverse range of","many",2,99]);
-R.he.sw=R.he.sw.filter(function(x){ return !/^(?:יתרה מכך|יתרה מזאת|יתר על כן|לפיכך|על כן|אי לכך|משכך|לעומת זאת)/.test(x[0]); });
-R.he.sw.push(["לעומת זאת,?","אבל",2,99],["יתרה מכך,?","חוץ מזה,",2,99],["יתרה מזאת,?","חוץ מזה,",2,99],["יתר על כן,?","חוץ מזה,",2,99],["לפיכך,?","בגלל זה",2,99],["על כן,?","בגלל זה",2,99],["אי לכך,?","בגלל זה",2,99],["משכך,?","בגלל זה",2,99]);
-var HP="(?<![א-ת])([ובלמהשכ]{0,3})",HQ="(?![א-ת])";
-var HIGH_HE=[["מהותי","חשוב"],["מהותית","חשובה"],["מהותיים","חשובים"],["מהותיות","חשובות"],
- ["מכריע(?!\\s+מאוד)","חשוב מאוד"],["מכריעה(?!\\s+מאוד)","חשובה מאוד"],["מכריעים(?!\\s+מאוד)","חשובים מאוד"],["מכריעות(?!\\s+מאוד)","חשובות מאוד"],
- ["חיוני","חשוב"],["חיונית","חשובה"],["חיוניים","חשובים"],["חיוניות","חשובות"],
- ["קריטי","חשוב מאוד"],["קריטית","חשובה מאוד"],["קריטיים","חשובים מאוד"],["קריטיות","חשובות מאוד"],
- ["להעמיק(?=\\s+ב)","להיכנס יותר לפרטים"],["להעמיק(?=\\s+את)","לחזק"],["למצות(?=\\s+את)","לנצל טוב יותר"],
- ["דו[-־]ערכי","עם שני צדדים"],["דו[-־]ערכית","עם שני צדדים"],["דו[-־]ערכיים","עם שני צדדים"],["דו[-־]ערכיות","עם שני צדדים"],
- ["מורכב(?!\\s+מ)","מסובך"],["מורכבת(?!\\s+מ)","מסובכת"],["מורכבים(?!\\s+מ)","מסובכים"],
- ["נרחב","גדול"],["נרחבת","גדולה"],["נרחבים","גדולים"],["נרחבות","גדולות"],
- ["הולם","מתאים"],["הולמת","מתאימה"],["הולמים","מתאימים"],["הולמות","מתאימות"],
- ["לסייע","לעזור"],["מסייע","עוזר"],["מסייעת","עוזרת"],["מסייעים","עוזרים"],["מסייעות","עוזרות"],
- ["עשוי(?=\\s+ל)","יכול"],["עשויה(?=\\s+ל)","יכולה"],["עשויים(?=\\s+ל)","יכולים"],["עשויות(?=\\s+ל)","יכולות"],
- ["ללא","בלי"],["השלכות","תוצאות"],["הליך","תהליך"],["הליכים","תהליכים"],["לבחון","לבדוק"]];
-var HIGHRX=HIGH_HE.map(function(h){ return [new RegExp(HP+"("+h[0]+")"+HQ,"g"),function(m,pre){ return pre+h[1]; }]; });
-HIGHRX.push([new RegExp("(?<![א-ת])([ובלמ]{0,2})(ה?)(טמון|טמונה|טמונים|טמונות)"+HQ,"g"),function(m,pre,def,w){ return pre+(def?"ש":"")+({"טמון":"נמצא","טמונה":"נמצאת","טמונים":"נמצאים","טמונות":"נמצאות"})[w]; }]);
-HIGHRX.push([new RegExp(HP+"(פלטפורמות)"+HQ,"g"),function(m,pre){ return /ה$/.test(pre)?pre+"אתרים והאפליקציות":pre+"אתרים ואפליקציות"; }]);
-R.he.cl.push(/(?<![א-ת])(?<!הלכה )למעשה(?![א-ת]),?\s*/g,/יצוין כי\s*/g,/בימינו(?: אנו)?,?\s*/g,/בעידן הנוכחי,?\s*/g);
-R.en.cl.push(/it is worth mentioning that\s*/gi,/it(?:'|’)s important to understand that\s*/gi,/it is no secret that\s*/gi,/the fact of the matter is that\s*/gi,/in this day and age,?\s*/gi);
-var SWRX={};
-Object.keys(R).forEach(function(l){
-  SWRX[l]=R[l].sw.map(function(s){
-    return [l==="he"?new RegExp(HB+"(ו?)"+s[0]+HE,"g"):new RegExp("\\b"+s[0]+"(?![A-Za-z])\\s*(?=\\S)","gi"),s[1],s[2],s[3]];
-  });
-});
-function capLike(m,r){ return /^[A-Z]/.test(m)?r.charAt(0).toUpperCase()+r.slice(1):r; }
+var A_KEY="wlas_a11y_v1",A_DEF={tz:1,hc:false,lk:false,na:false};
+function loadA(){try{var o=JSON.parse(localStorage.getItem(A_KEY)||"null");if(o&&typeof o==="object")return{tz:Math.min(1.5,Math.max(.85,Number(o.tz)||1)),hc:!!o.hc,lk:!!o.lk,na:!!o.na};}catch(e){}return Object.assign({},A_DEF);}
+var aState=loadA();
+function applyA(){document.documentElement.style.setProperty("--tz",String(aState.tz));document.documentElement.classList.toggle("hc",aState.hc);document.documentElement.classList.toggle("lk",aState.lk);document.documentElement.classList.toggle("na",aState.na);$("a11yHc").setAttribute("aria-pressed",String(aState.hc));$("a11yLk").setAttribute("aria-pressed",String(aState.lk));$("a11yNa").setAttribute("aria-pressed",String(aState.na));try{localStorage.setItem(A_KEY,JSON.stringify(aState));}catch(e){}}
+function togglePanel(force){var p=$("a11yP"),b=$("a11yBtn");var open=typeof force==="boolean"?force:p.hidden;p.hidden=!open;b.setAttribute("aria-expanded",String(open));if(open)$("a11yX").focus();else b.focus();}
 
-/* ---------- ניקוי עיצוב ---------- */
-function stripMarkup(t){
-  t=t.replace(/\r/g,"").replace(/```/g,"");
-  t=t.replace(/^\s{0,3}#{1,6}\s*(.+)$/gm,function(_,h){return h.replace(/[:：]\s*$/,"")+"."});
-  t=t.replace(/\*\*(.+?)\*\*/g,"$1").replace(/__(.+?)__/g,"$1").replace(/(^|[^*])\*(?!\s)(.+?)\*(?!\*)/g,"$1$2");
-  t=t.replace(/(\S)[ \t]+[•▪◦‣●][ \t]+(?=\S)/g,"$1\n• ").replace(/^\s*(?:[-*•·▪◦‣⁃➤➔→✓✔●○■□►▶–—]|\d+[.)])\s+/gm,"\u0001").replace(/^[ \t]*([-_*]\s*){3,}$/gm,"");
-  var out=[],buf=[];
-  function flush(){ if(buf.length){ out.push(buf.join(" ")); buf=[]; } }
-  t.split("\n").forEach(function(l){
-    if(l.charAt(0)==="\u0001"){
-      var s=l.slice(1).trim();
-      if(s&&!/[.!?]$/.test(s)) s+=".";
-      buf.push(s);
-    } else { flush(); out.push(l); }
-  });
-  flush();
+var AUTH_K="wlas_auth_v1",AUTH_OK_K="wlas_auth_ok_v1";
+var authState=(function(){try{return JSON.parse(localStorage.getItem(AUTH_K)||"null");}catch(e){return null;}})();
+function saveAuth(){try{if(authState)localStorage.setItem(AUTH_K,JSON.stringify(authState));else localStorage.removeItem(AUTH_K);}catch(e){}}
+function loadAuthOk(){try{return localStorage.getItem(AUTH_OK_K)==="1";}catch(e){return false;}}
+function saveAuthOk(v){try{if(v)localStorage.setItem(AUTH_OK_K,"1");else localStorage.removeItem(AUTH_OK_K);}catch(e){}}
+function syncAuthBtn(){
+  var e=I18[L];
+  if(FB_USER){
+    var label=FB_USER.email||FB_USER.displayName||"Google";
+    $("authBtn").textContent=(L==="he"?"מחובר: ":"Signed in: ")+label;
+    return;
+  }
+  $("authBtn").textContent=authState&&authState.email?(L==="he"?"מחובר: ":"Signed in: ")+authState.email:e.authBtn;
+}
+function renderAuthUi(){
+  var e=I18[L];
+  syncAuthBtn();
+  if(FB_USER){
+    $("authForm").hidden=true;
+    $("authAcct").hidden=false;
+    var who=FB_USER.email||(FB_USER.displayName||"Google user");
+    var via=FB_USER.providerData&&FB_USER.providerData[0]?FB_USER.providerData[0].providerId:"";
+    $("authWho").textContent=(L==="he"?"חשבון מחובר: ":"Signed in account: ")+who+(via?" ("+via+")":"");
+    $("authVer").textContent=FB_USER.emailVerified?e.authVerYes:e.authVerNo;
+    $("authResend").hidden=!!FB_USER.emailVerified;
+    $("authUndo").hidden=true;
+    $("authOpt").checked=!!(authState&&authState.opt);
+    return;
+  }
+  if(authState&&authState.email){
+    $("authForm").hidden=true;$("authAcct").hidden=false;
+    $("authWho").textContent=(L==="he"?"חשבון מחובר: ":"Signed in account: ")+authState.email;
+    $("authVer").textContent=authState.verified?e.authVerYes:e.authVerNo;
+    $("authResend").hidden=!!authState.verified;
+    $("authUndo").hidden=!authState.prev;
+    $("authOpt").checked=!!authState.opt;
+  }else{
+    $("authForm").hidden=false;$("authAcct").hidden=true;
+    $("authOk").checked=loadAuthOk();
+    syncAuthFormButtons();
+  }
+}
+function syncAuthFormButtons(){
+  var ok=$("authOk").checked;
+  saveAuthOk(ok);
+  $("authG").disabled=!ok;
+  $("authReg").disabled=!ok;
+  $("authIn").disabled=!ok;
+}
+function openAuthDlg(){
+  var e=I18[L];
+  $("authT").textContent=e.authT;$("authX").textContent=e.a11yX;
+  $("authCon").textContent=e.authCon;$("authG").textContent=e.authG;
+  $("authOr").textContent=e.authOr;$("authEmL").textContent=e.authEm;$("authPwL").textContent=e.authPw;
+  $("authReg").textContent=e.authReg;$("authIn").textContent=e.authIn;$("authHint").textContent=e.authHint;
+  $("authResend").textContent=e.authResend;$("authUndo").textContent=e.authUndo;$("authOptL").textContent=e.authOpt;
+  $("authOut").textContent=e.authOut;$("authDel").textContent=e.authDel;
+  $("authSt").textContent="";
+  renderAuthUi();
+  if(typeof $("authD").showModal==="function")$("authD").showModal();else $("authD").setAttribute("open","");
+}
+var CL=[
+["בעולם המודרני של ימינו",""],["בעולם המודרני",""],["בעידן הדיגיטלי המודרני",""],["בעידן הדיגיטלי",""],["במציאות המשתנה של ימינו",""],
+["ראוי לציין כי",""],["חשוב לציין כי",""],["חשוב להדגיש כי",""],["כדאי לציין כי",""],["ניתן לראות כי",""],["ניתן לומר כי",""],
+["במילים אחרות,",""],["במילים פשוטות,",""],["יתרה מכך,",""],["מעבר לכך,",""],["בהקשר זה,",""],["למעשה,",""],
+["לסיכום, ניתן לומר כי",""],["לסיכום ניתן לומר כי",""],["לסיכום, נראה כי",""],["לסיכום הדברים,",""],
+["אשמח לעזור",""],["אם תרצה שארחיב",""],["אם תרצי שארחיב",""],["האם תרצה שארחיב",""],["האם תרצי שארחיב",""],
+["in today's fast-paced world",""],["in today’s fast-paced world",""],["in the modern world",""],["in today's digital age",""],["in today’s digital age",""],
+["it is worth noting that",""],["it is important to note that",""],["it is important to highlight that",""],["it goes without saying that",""],
+["moreover,",""],["furthermore,",""],["additionally,",""],["in conclusion,",""],["to summarize,",""],["in summary,",""],
+["let me know if you need",""],["let me know if you'd like",""],["let me know if you’d like",""],["feel free to ask",""]
+];
+var OC_H=[
+/^(?:שלום!?|הנה (?:תשובה|סיכום|ניסוח|טקסט|סקירה)[^.!?\n]{0,60}[.:!?\n]\s*)/i,
+/^(?:בטח[,!.]?\s*(?:הנה[^.!?\n]{0,50}[.:!?\n]\s*)?)/,
+/(?:\s*(?:מקווה שזה עוזר[^.!?\n]*|בהצלחה[^.!?\n]*|אם יש שאלות[^.!?\n]*|אשמח לעזור[^.!?\n]*)[.!?]?)\s*$/i
+];
+var OC_E=[
+/^(?:sure[,!.]?\s*(?:here(?:'s| is)[^.!?\n]{0,50}[.:!?\n]\s*)?)/i,
+/^(?:certainly[,!.]?\s*)/i,
+/(?:\s*(?:hope this helps[^.!?\n]*|let me know if you[^.!?\n]*|feel free to reach out[^.!?\n]*)[.!?]?)\s*$/i
+];
+var SW=[
+["משמעותי","חשוב"],["חיוני","חשוב מאוד"],["קריטי","מכריע"],["מגוון רחב של","הרבה"],["מגוון","כמה סוגים של"],["אופטימלי","הכי מתאים"],
+["להמחיש","להראות"],["לבחון","לבדוק"],["לספק","לתת"],["ליישם","להפעיל"],["להעמיק","להיכנס יותר לעומק"],["באופן משמעותי","הרבה"],
+["באופן ניכר","ממש"],["בצורה משמעותית","הרבה"],["בהתאם לכך","לכן"],["כתוצאה מכך","בגלל זה"],["במקביל לכך","במקביל"],
+["significant","important"],["crucial","key"],["vital","important"],["numerous","many"],["various","several"],["optimal","best"],
+["utilize","use"],["demonstrate","show"],["facilitate","help"],["implement","set up"],["consequently","so"],["therefore","so"],
+["additionally","also"],["moreover","also"],["subsequently","later"],["in order to","to"]
+];
+var FO=[
+["אשר על כן","לכן"],["לפיכך","לכן"],["הואיל ו","מכיוון ש"],["ברם","אבל"],["אולם","אבל"],["לעומת זאת","מצד שני"],
+["בטרם","לפני"],["כאשר","כש"],["מדובר ב","זה"],["בהקשר של","בנושא"],["מבחינת","לגבי"],["אודות","על"],
+["nevertheless","still"],["nonetheless","still"],["notwithstanding","despite"],["aforementioned","mentioned above"],
+["commence","start"],["terminate","end"],["endeavor","try"],["ascertain","find out"],["regarding","about"]
+];
+var TH=[
+{id:"dash",re:/\u2014|\u2013|\s--\s/g},
+{id:"cl",re:new RegExp(CL.map(function(x){return esc(x[0]);}).filter(Boolean).sort(function(a,b){return b.length-a.length;}).join("|"),"gi")},
+{id:"oc",re:/^(?:שלום!?|בטח[,!.]?|הנה (?:תשובה|סיכום|ניסוח|טקסט)|sure[,!.]?|certainly[,!.]?)|(?:מקווה שזה עוזר[^.!?\n]*|בהצלחה[^.!?\n]*|אם יש שאלות[^.!?\n]*|אשמח לעזור[^.!?\n]*|hope this helps[^.!?\n]*|let me know if you[^.!?\n]*|feel free to reach out[^.!?\n]*)[.!?]?$/gim},
+{id:"nb",re:/(?:לא רק [^.!?\n]{1,60} אלא (?:גם )?[^.!?\n]{1,80}|לא [^.!?\n]{1,50},\s*אלא [^.!?\n]{1,70}|not (?:only|just) [^.!?\n]{1,60} but (?:also )?[^.!?\n]{1,80}|not [^.!?\n]{1,50},\s*but [^.!?\n]{1,70})/gi},
+{id:"bl",re:/(?:^|\n)(?:[-*•]\s+\*{0,2}[^:\n]{2,35}\*{0,2}:\s*[^\n]+(?:\n|$)){2,}/g},
+{id:"fm",re:/(?:^|\n)#{1,6}\s+[^\n]+|\*\*[^*\n]{2,60}\*\*/g},
+{id:"fo",re:new RegExp("\\b(?:"+FO.map(function(x){return esc(x[0]);}).join("|")+")\\b","gi")}
+];
+var TG_ORDER=["dash","cl","oc","nb","bl","fm","fo","dd","mg"];
+var tgState={dash:true,cl:true,oc:true,nb:true,bl:true,fm:true,fo:true,dd:false,mg:false};
+var lastHits=[],lastInput="",lastOutput="";
+
+function esc(s){return String(s).replace(/[.*+?^${}()|[\]\\]/g,"\\$&");}
+function escapeHtml(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
+function wc(s){var m=String(s||"").trim().match(/[\u05D0-\u05EA0-9A-Za-z_'-]+/g);return m?m.length:0;}
+function isHe(s){return /[\u05D0-\u05EA]/.test(s);}
+function nums(s){var m=String(s||"").match(/\d+(?:[.,:/-]\d+)*%?/g);return m?m.map(function(x){return x.replace(/,/g,"");}):[];}
+function checkNums(a,b){
+  var na=nums(a),nb=nums(b),map={},miss=[],extra=[];
+  na.forEach(function(x){map[x]=(map[x]||0)+1;});
+  nb.forEach(function(x){if(map[x]>0)map[x]--;else extra.push(x);});
+  Object.keys(map).forEach(function(k){for(var i=0;i<map[k];i++)miss.push(k);});
+  return {ok:!miss.length&&!extra.length,miss:miss,extra:extra};
+}
+
+function splitBullets(t){
+  var lines=String(t).split(/\r?\n/),out=[],buf=[],inList=false;
+  function flush(){
+    if(!buf.length)return;
+    var joined=buf.map(function(x){return x.replace(/^\*{1,2}([^:*]+)\*{1,2}:\s*/,"$1: ").replace(/^\*\*|\*\*$/g,"").replace(/[.!?]+$/,"").trim();}).filter(Boolean);
+    if(joined.length>1){
+      var sep=isHe(joined.join(" "))?". ":" . ";
+      out.push(joined.join(sep)+".");
+    }else if(joined.length===1){out.push(joined[0]+(isHe(joined[0])?".":"."));}
+    buf=[];
+  }
+  for(var i=0;i<lines.length;i++){
+    var m=lines[i].match(/^\s*(?:[-*•]|\d+[.)])\s+(.+)$/);
+    if(m){inList=true;buf.push(m[1].trim());}
+    else{if(inList){flush();inList=false;}out.push(lines[i]);}
+  }
+  if(inList)flush();
   return out.join("\n");
 }
-function dashes(t,lang){
-  var to=lang==="he"?" עד ":" to ";
-  return t
-    .replace(/(\d+(?:[.,]\d+)?)\s*[\u2012-\u2015\u2212]\s*(\d+(?:[.,]\d+)?)/g,"$1"+to+"$2")
-    .replace(/(\d+(?:[.,]\d+)?)\s+-\s+(\d+(?:[.,]\d+)?)(?![\d.,]*\s*=)/g,"$1"+to+"$2")
-    .replace(/\s*[\u2012-\u2015\u2E3A\u2E3B\uFE58]+\s*/g,", ")
-    .replace(/\s*\u2212\s+/g,", ")
-    .replace(/\s*-{2,}\s*/g,", ")
-    .replace(/\s+-\s+(?![\d.,]*\s*=)/g,", ")
-    .replace(/([.!?:])\s*,\s*/g,"$1 ")
-    .replace(/(^|\n)\s*,\s*/g,"$1")
-    .replace(/,\s*,+/g,",")
-    .replace(/,\s*([.!?])/g,"$1");
+function cleanFormatting(t){return String(t).replace(/^\s*#{1,6}\s+/gm,"").replace(/\*\*([^*]+)\*\*/g,"$1").replace(/__([^_]+)__/g,"$1").replace(/`([^`]+)`/g,"$1");}
+function cleanDashes(t){
+  var s=String(t).replace(/\s*\u2014\s*/g,function(_,off,str){var prev=str[off-1]||"",next=str[off+1]||"";if(/[0-9\u05D0-\u05EA]$/.test(prev)&&/^[0-9\u05D0-\u05EA]/.test(next))return isHe(str)?". ":". ";return isHe(str)?", ":", ";});
+  s=s.replace(/\s+\u2013\s+/g,function(_,off,str){return isHe(str)?", ":", ";});
+  s=s.replace(/\s+--\s+/g,function(_,off,str){return isHe(str)?", ":", ";});
+  return s;
 }
-function tidy(t){
-  return t.replace(/[ \t]{2,}/g," ").replace(/\s+([,.!?;:])/g,"$1").replace(/(^|\n)\s*[,;:]\s*/g,"$1").replace(/,\s*([.!?])/g,"$1").replace(/([.!?])\s*\./g,"$1").replace(/\n{3,}/g,"\n\n").replace(/^[ \t]+|[ \t]+$/gm,"");
-}
-function fixAn(t){
-  return t.replace(/\b(a|an) ([A-Za-z]+)/gi,function(m,art,w){
-    if(/^[A-Z]{2,}/.test(w)) return m;
-    var lw=w.toLowerCase(),vowel=(/^[aeiou]/.test(lw)&&!/^(univers|unit|uniform|unique|unified|union|use|user|usual|utensil|utility|euro|one|once|ubiq)/.test(lw))||/^(hour|honest|honor|heir)/.test(lw);
-    var want=vowel?"an":"a";
-    if(art.toLowerCase()===want) return m;
-    return (art.charAt(0)===art.charAt(0).toUpperCase()?want.charAt(0).toUpperCase()+want.slice(1):want)+" "+w;
+function cleanCliches(t,stats){
+  var s=String(t);
+  CL.forEach(function(pair){
+    if(!pair[0])return;
+    var r=new RegExp(esc(pair[0]),"gi");
+    s=s.replace(r,function(m){stats.cl++;return pair[1]||"";});
   });
+  return s;
 }
-function capFix(t){
-  return fixAn(t.replace(/(^|[.!?]\s+|\n)([a-z])/g,function(_,p,c){return p+c.toUpperCase();}));
+function cleanOpenersClosers(t,stats){
+  var s=String(t),before=s;
+  OC_H.forEach(function(r){s=s.replace(r,"");});
+  OC_E.forEach(function(r){s=s.replace(r,"");});
+  if(s!==before)stats.dr++;
+  return s;
 }
-function splitLong(s,limit,lang){
-  var w=s.trim().split(/\s+/);
-  if(w.length<=limit) return [s];
-  var best=-1,bd=1e9,mid=w.length/2,i,d,semi=false;
-  for(i=2;i<w.length-3;i++){
-    if(/;$/.test(w[i])){ d=Math.abs(i-mid)-100; if(d<bd){bd=d;best=i;semi=true;} }
-    else if(/,$/.test(w[i])&&R[lang].conj.test(w[i+1])){ d=Math.abs(i-mid); if(d<bd){bd=d;best=i;semi=false;} }
-  }
-  if(best<0) return [s];
-  var a=w.slice(0,best+1).join(" ").replace(/[,;]$/,""),rest=w.slice(best+1);
-  if(!semi){
-    if(lang==="he") rest[0]=rest[0].replace(/^ו(?=(?:גם|הוא|היא|הם|הן|זה|זו)(?![א-ת]))/,"");
-    else if(/^and$/i.test(rest[0])) rest.shift();
-  }
-  var b=rest.join(" ");
-  if(!b) return [s];
-  return [a+(/[.!?]$/.test(a)?"":"."),splitLong(b,limit,lang).join(" ")];
+function fixNotBut(t,stats){
+  var s=String(t);
+  s=s.replace(/לא רק ([^.!?\n]{1,60}) אלא (?:גם )?([^.!?\n]{1,80})/g,function(_,a,b){stats.sw++;return b.trim()+" וגם "+a.trim();});
+  s=s.replace(/לא ([^.!?\n]{1,50}),\s*אלא ([^.!?\n]{1,70})/g,function(_,a,b){stats.sw++;return b.trim()+" במקום "+a.trim();});
+  s=s.replace(/not (?:only|just) ([^.!?\n]{1,60}) but (?:also )?([^.!?\n]{1,80})/gi,function(_,a,b){stats.sw++;return b.trim()+" as well as "+a.trim();});
+  s=s.replace(/not ([^.!?\n]{1,50}),\s*but ([^.!?\n]{1,70})/gi,function(_,a,b){stats.sw++;return b.trim()+" instead of "+a.trim();});
+  return s;
 }
-
-/* ---------- שכתוב מיידי ---------- */
-function gradeNum(){
-  var v=$("grade").value;
-  if(v!=="other") return +v;
-  var t=$("gradeFree").value,m=t.match(/\d+/);
-  if(m) return Math.max(1,Math.min(14,+m[0]));
-  var map=[["י[\"״׳']?\\s?ב",12],["י[\"״׳']?\\s?א",11],["י[׳']",10],["ט",9],["ח",8],["ז",7],["ו",6],["ה",5],["ד",4],["ג",3],["ב",2],["א",1]];
-  for(var i=0;i<map.length;i++) if(new RegExp(map[i][0]).test(t)) return map[i][1];
-  return 10;
-}
-function maxWords(g){ return g>=13?26:(g<7?Math.max(9,g+6):MAXW[g]||19); }
-
-function wordsOf(s){ return s.toLowerCase().match(/[a-zא-ת0-9]+/g)||[]; }
-var STOPW={he:/^(של|על|אל|עם|את|זה|זו|הוא|היא|הם|הן|כי|גם|אבל|או|אם|לא|כל|יש|אין|היה|היו|מאוד|יותר|פחות|אחרי|לפני|בין|עוד|כמו|רק|כך|שלא)$/,en:/^(the|and|that|this|with|from|for|are|was|were|has|have|had|but|not|you|they|their|there|them|will|would|can|could|its|which|what|when|also|into|than|then|more|most|such)$/};
-function stem(w,lang){
-  if(lang==="he"){ w=w.replace(/^[ובלמהשכ]{1,2}(?=[א-ת]{3,})/,""); return w.replace(/(?:ים|ות|ה|י)$/,"").slice(0,5); }
-  return w.replace(/(?:ing|ed|es|s|ly)$/,"").slice(0,6);
-}
-function csOf(s,lang){
-  var o={},c=0;
-  (s.toLowerCase().match(/[a-zא-ת]{3,}/g)||[]).forEach(function(w){ if(STOPW[lang].test(w)) return; var k=stem(w,lang); if(k.length>=3&&!o[k]){ o[k]=1; c++; } });
-  return {set:o,n:c};
-}
-function isDup(s,prev,lang){
-  var a=wordsOf(s); if(a.length<6) return false;
-  var na=nums(s),ca=csOf(s,lang);
-  for(var i=0;i<prev.length;i++){
-    var b=prev[i]; if(b.w.length<4) continue;
-    if(!na.every(function(n){return b.n.indexOf(n)>=0;})) continue;
-    var inter=0; a.forEach(function(w){ if(b.set[w]) inter++; });
-    if(inter/Math.min(a.length,b.w.length)>=.75) return true;
-    if(ca.n>=4&&b.cs.n>=4){
-      var ci=0; Object.keys(ca.set).forEach(function(k){ if(b.cs.set[k]) ci++; });
-      if(ca.n-ci<=1&&ci/ca.n>=.7) return true;
-    }
-  }
-  return false;
-}
-function splitPron(s,lang,limit){
-  var w=s.trim().split(/\s+/); if(w.length<=limit*.7) return [s];
-  var pr=lang==="he"?/^(הוא|היא|הם|הן|זה|זו)(?![א-ת])/:/^(it|they|he|she|we|this)$/i,best=-1,bd=1e9,mid=w.length/2;
-  for(var i=3;i<w.length-3;i++){ if(/,$/.test(w[i])&&pr.test(w[i+1])){ var d=Math.abs(i-mid); if(d<bd){bd=d;best=i;} } }
-  if(best<0) return [s];
-  return [w.slice(0,best+1).join(" ").replace(/,$/,"")+".",w.slice(best+1).join(" ")];
-}
-function mergeSubj(res,lang,limit,log){
-  var pr=lang==="he"?/^(הוא|היא|הם|הן|זה|זו)(?![א-ת])/:/^(it|they|he|she|we)\b/i,out=[];
-  for(var i=0;i<res.length;i++){
-    var a=res[i],b=res[i+1];
-    if(b&&/\.$/.test(a)&&/\.$/.test(b)){
-      var ma=a.match(pr),mb=b.match(pr);
-      if(ma&&mb&&ma[0].toLowerCase()===mb[0].toLowerCase()&&wc(b)>=3&&wc(a)+wc(b)-1<=limit*1.2){
-        var rest=b.slice(mb[0].length).trim();
-        a=a.replace(/\.$/,"")+(lang==="he"?" ו"+rest:" and "+rest); i++; log.mg++;
-      }
-    }
-    out.push(a);
-  }
-  return out;
-}
-function rhythm(res,lang,limit,log,strong){
-  if(res.length<4) return res;
-  var lens=res.map(wc),mean=lens.reduce(function(a,b){return a+b;},0)/lens.length;
-  var sd=Math.sqrt(lens.reduce(function(a,b){return a+(b-mean)*(b-mean);},0)/lens.length);
-  if(!mean||sd/mean>=(strong?.55:.4)) return res;
-  var out=[],budget=Math.max(1,Math.floor(res.length/(strong?3:4))),pr=lang==="he"?/^(הוא|היא|הם|הן|זה|זו|אלה)(?![א-ת])/:/^(it|they|this|he|she|we)\b/i;
-  for(var i=0;i<res.length;i++){
-    var s=res[i],n=res[i+1];
-    if(budget>0&&n&&pr.test(n)&&/\.$/.test(s)&&/\.$/.test(n)&&wc(s)+wc(n)<=limit*1.3){
-      s=s.replace(/\.$/,"")+(lang==="he"?", ו"+n:", and "+n.charAt(0).toLowerCase()+n.slice(1));
-      i++; budget--; log.mg++;
-    }
-    out.push(s);
-  }
-  return out;
-}
-var EMO=/[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{2B50}\u{FE0F}\u{200D}]/gu;
-function fmtExtra(t,log){
-  function r(rx,f){ t=t.replace(rx,function(){ log.fx++; return f.apply(null,arguments); }); }
-  r(/\[([^\]\n]+)\]\((?:https?:\/\/|www\.)[^)\s]*\)/g,function(m,a){return a;});
-  r(/\[\d{1,3}(?:\s*[,\u2013-]\s*\d{1,3})*\]/g,function(){return "";});
-  r(/\u3010[^\u3011]*\u3011/g,function(){return "";});
-  r(/`+([^`\n]*)`+/g,function(m,a){return a;});
-  r(/^[ \t]*>+[ \t]?/gm,function(){return "";});
-  r(/^(?=[^\n]*\|)[ \t]*\|?[ \t]*:?-{2,}:?[ \t]*(?:\|[ \t]*:?-{2,}:?[ \t]*)*\|?[ \t]*$/gm,function(){return "";});
-  r(/^[ \t]*\|(.+)\|[ \t]*$/gm,function(m,row){return row.split("|").map(function(c){return c.trim();}).filter(Boolean).join(", ");});
-  r(EMO,function(){return "";});
-  var q=t.trim().match(/^["\u201C]([^"\u201C\u201D]*)["\u201D]$/);
-  if(q){ t=q[1]; log.fx++; }
-  return t;
-}
-function spaceFix(t,log){
-  function r(rx,f){ t=t.replace(rx,function(){ log.fx++; return f.apply(null,arguments); }); }
-  r(/[\u200B\u200C\uFEFF\u00AD\u2060]/g,function(){return "";});
-  t=t.replace(/[\u00A0\u2009\u202F\u2002\u2003]/g," ");
-  r(/([,;])(?=[A-Za-z\u05D0-\u05EA])/g,function(m,a){return a+" ";});
-  r(/([!?])(?=[A-Z\u05D0-\u05EA])/g,function(m,a){return a+" ";});
-  r(/[ \t]+([,.;:!?])(?=\s|$)/g,function(m,a){return a;});
-  r(/,{2,}/g,function(){return ",";});
-  r(/(?<!\.)\.\.(?!\.)/g,function(){return ".";});
-  t=t.replace(/[ \t]+\n/g,"\n").replace(/\n[ \t]+/g,"\n").replace(/[ \t]{2,}/g," ").replace(/\n{3,}/g,"\n\n");
-  return t.trim();
-}
-function dupWords(t,lang,log){
-  if(lang==="en") return t.replace(/\b([A-Za-z]{2,})(\s+\1\b)+/gi,function(m,w){ if(/^(had|that|very|bye|no)$/i.test(w)) return m; log.fx++; return w; });
-  return t.replace(/(^|\s)([א-ת]{2,})(?:\s+\2(?![א-ת]))+/g,function(m,sp,w){ if(w==="מאוד") return m; log.fx++; return sp+w; });
-}
-function punctFix(t,log){
-  if(/[\u201C\u201D\u201E\u201F\u2018\u2019\u201A\u201B]/.test(t)){ log.fx++; t=t.replace(/[\u201C\u201D\u201E\u201F]/g,"\"").replace(/[\u2018\u2019\u201A\u201B]/g,"'"); }
-  if(/\u2026/.test(t)){ log.fx++; t=t.replace(/\u2026/g,"..."); }
-  t=t.replace(/\?!|!\?/g,function(){ log.fx++; return "?"; });
-  t=t.replace(/([!?])\1+/g,function(m,a){ log.fx++; return a; });
-  t=t.replace(/!(?=\s|$)/g,function(){ log.fx++; return "."; });
-  t=t.replace(/;\s+/g,function(){ log.fx++; return ". "; });
-  return t.replace(/\(\s+/g,"(").replace(/\s+\)/g,")");
-}
-var OC={
- he:{op:/^(?:כמובן|בהחלט|בוודאי|בשמחה|ודאי|בטח|אין בעיה|מצוין|נהדר|שאלה מצוינת|שאלה טובה)[!,.:]+\s*/,
-  lead:/^(?:להלן|הנה|ריכזתי|הכנתי)(?![א-ת])/,
-  close:/(?:אשמח (?:לעזור|לסייע|להמשיך|לעדכן|אם)|שמח לעזור|שמחה לעזור|מקווה ש(?:זה|הצלחתי|עזרתי|הסברתי|התשובה)|אם (?:יש לך|יש לכם|תרצה|תרצי|תרצו|תצטרך|תצטרכי|תצטרכו)[^.!?]*(?:שאל|עזרה|להמשיך|להרחיב|לדעת)|אל תהסס|אל תהססו|אל תהססי|אני כאן (?:כדי|לעזור|בשבילך|בשבילכם|אם)|הבחירה בידיים|הבחירה בידך|רוצה שאמשיך|רוצה שאכתוב|רוצה שאעזור|עדכנו אותי|עדכן אותי|תודה (?:רבה )?(?:על|שקראת|שהקשבת))/,
-  wish:/^(?:ו?בהצלחה|שיהיה בהצלחה)(?![א-ת])/,
-  meta:/^(?:בעבודה זו|בחיבור זה|במאמר זה|בטקסט זה|בסיכום זה|במסמך זה)\s[^.!?]*(?:אדון|נדון|אסקור|נסקור|אציג|נציג|אבחן|נבחן|אתאר|נתאר|סקרתי|דנתי|הצגתי|בחנתי|סקרנו|דנו|הצגנו|נעסוק|אעסוק|עוסק|עוסקת)/,
-  head:/^(?:\d+[.)]\s*)?(?:מבוא|סיכום|מסקנה|מסקנות|סיכום ומסקנות|תקציר|רקע)\s*[:.]?$/},
- en:{op:/^(?:certainly|sure(?: thing)?|absolutely|of course|great question|good question|no problem|definitely|gladly)[!,.:;]+\s*/i,
-  lead:/^(?:here(?:'|’)s|here is|here are|below is|below are|i(?:'|’)ve (?:prepared|written|put together|created))(?![a-z])/i,
-  close:/(?:let me know|feel free|hope this helps|i hope (?:this|that) (?:helps|was helpful|is helpful)|happy to help|glad to help|i(?:'|’)d be happy|if you (?:have|need) any (?:other |further |more )?(?:questions|help|assistance)|don(?:'|’)t hesitate|i(?:'|’)m here to help|please let me know|thank you for (?:reading|asking)|would you like me to|want me to (?:continue|expand|elaborate|write))/i,
-  wish:/^(?:good luck|best of luck)\b/i,
-  meta:/^(?:in this (?:essay|article|paper|text|piece|summary),? (?:i|we) (?:will|shall)|this (?:essay|article|paper|text) (?:will|aims to|seeks to) (?:discuss|explore|examine|look at|analy[sz]e|cover)|i will (?:discuss|explore|examine|cover|outline) )/i,
-  head:/^(?:\d+[.)]\s*)?(?:introduction|conclusion|summary|overview|background)\s*[:.]?$/i}
-};
-function filterSents(t,lang,log){
-  var r=OC[lang],paras=t.split(/\n+/).map(function(x){return x.trim();}).filter(Boolean);
-  var splitter=lang==="he"?/(?<=[.!?])\s+/:/(?<=[.!?])\s+(?=[A-Z"“'(])/,out=[];
-  var total=paras.reduce(function(a,p){return a+p.split(splitter).length;},0);
-  paras.forEach(function(p,idx){
-    if(r.head.test(p)){ log.dr++; return; }
-    var res=[];
-    p.split(splitter).forEach(function(sn,i){
-      var s=sn.trim(); if(!s) return;
-      var m=s.match(r.op);
-      if(m&&(/!/.test(m[0])||i===0)){ s=s.slice(m[0].length).trim(); log.dr++; if(!s) return; }
-      if(idx===0&&i===0&&r.lead.test(s)){
-        var ci=s.indexOf(":");
-        if(ci>=0&&ci<80){ s=s.slice(ci+1).trim(); log.dr++; if(!s) return; }
-        else if(wc(s)<=12){ log.dr++; return; }
-      }
-      if(r.close.test(s)&&wc(s)<=40){ log.dr++; return; }
-      if(r.wish.test(s)&&wc(s)<=8){ log.dr++; return; }
-      if(total>=3&&r.meta.test(s)){ log.dr++; return; }
-      res.push(s);
-    });
-    if(res.length) out.push(res.join(" "));
-  });
-  return out.join("\n\n");
-}
-function specials(t,lang,log){
-  function r(rx,f){ t=t.replace(rx,function(){ log.cl++; return f.apply(null,arguments); }); }
-  if(lang==="he"){
-    r(/(^|\s)(ו?)לא מדובר רק ב(.+?),? אלא ב(.+?)([.!?])/g,function(_,s,v,a,b,p){return s+v+"מדובר גם ב"+a+" וגם ב"+b+p;});
-    r(/(^|\s)(ו?)לא רק (.+?),? אלא גם (.+?)([.!?])/g,function(_,s,v,a,b,p){return s+v+a+" וגם "+b+p;});
-    r(/(^|\s)(ו?)לא רק ([^,.!?]+?),?\s+אלא (?!גם )([^.!?]+)/g,function(_,s,v,a,b){return s+v+a+" וגם "+b;});
-    r(/(^|\s)בסופו של (?:יום|דבר),?/g,function(_,s){return s+"בסוף";});
-    r(/מצד אחד,?\s+(.+?),\s*(?:ו)?מצד שני,?\s+(.+?)([.!?])/g,function(_,a,b,p){return a+", אבל "+b+p;});
-    r(/מצד אחד,?\s*/g,function(){return "";});
-    r(/מצד שני,?\s*/g,function(){return "אבל ";});
-  } else {
-    r(/\b(?:it(?:'|’)s|it is|this is) not just ([^,.!?]+?),?\s+(?:it(?:'|’)s|it is|but) ([^.!?]+)([.!?])/gi,function(_,a,b,p){return "It’s "+a+" and "+b+p;});
-    r(/\b((?:\w+ ){1,5}?)(is|are) not just ([^,.!?]+?),?\s+(?:it(?:'|’)s|it is|they(?:'|’)re|they are|but) ([^.!?]+)([.!?])/gi,function(_,sub,v,a,b,p){return sub+v+" "+a+" and "+b+p;});
-    r(/\b((?:\w+ ){1,5}?)(isn(?:'|’)t|aren(?:'|’)t) just ([^,.!?]+?),?\s+(?:it(?:'|’)s|it is|they(?:'|’)re|they are|but) ([^.!?]+)([.!?])/gi,function(_,sub,v,a,b,p){return sub+(/^isn/i.test(v)?"is ":"are ")+a+" and "+b+p;});
-    t=t.replace(/\bnot (?:just|only) ([^,.!?]+?),?\s+but also ([^.!?]+)/gi,function(m,a,b){ if(/^(?:is|are|was|were|do|does|did|can|could|will|would|has|have|had)\b/i.test(a)) return m; log.cl++; return a+" and also "+b; });
-    r(/\bat the end of the day,?/gi,function(){return "in the end,";});
-    r(/\bon (?:the )?one hand,?\s+(.+?),\s*(?:and )?on the other hand,?\s+(.+?)([.!?])/gi,function(_,a,b,p){return a+", but "+b+p;});
-    r(/\bon (?:the )?one hand,?\s*/gi,function(){return "";});
-    r(/\bon the other hand,?\s*/gi,function(){return "but ";});
-    r(/(^|[.!?]\s+|\n)overall,\s*/gi,function(_,p){return p;});
-    r(/\bfirst and foremost,?/gi,function(){return "first,";});
-    r(/\blast but not least,?/gi,function(){return "finally,";});
-    r(/\b(?:all things considered|in a nutshell|when all is said and done),?\s*/gi,function(){return "";});
-  }
-  return t;
-}
-function dropSummary(t,lang,log){
-  var rules=R[lang],pp=t.split(/\n+/).filter(function(x){return x.trim();});
-  if(pp.length>=2&&rules.sum.test(pp[pp.length-1].trim())){
-    var lp=pp[pp.length-1],before=pp.slice(0,-1).join(" ").toLowerCase(),b0=nums(before);
-    var toks=lp.toLowerCase().match(/[a-zא-ת0-9]{4,}/g)||[];
-    var nw=toks.filter(function(w){ return before.indexOf(w)<0&&!(w.length>5&&(before.indexOf(w.slice(1))>=0||before.indexOf(w.slice(2))>=0)); }).length;
-    if(nums(lp).every(function(n){return b0.indexOf(n)>=0;})&&(!toks.length||nw/toks.length<=.6)){ pp.pop(); log.dr++; return pp.join("\n"); }
-  }
-  return t;
-}
-function cleanPass(t,lang,on,log,first){
-  if(on("format")){ t=stripMarkup(t); t=fmtExtra(t,log); }
-  if(on("space")) t=spaceFix(t,log);
-  if(on("dash")) t=dashes(t,lang);
-  if(on("cliche")){
-    if(first) t=dropSummary(t,lang,log);
-    t=specials(t,lang,log);
-    R[lang].cl.forEach(function(rx){ t=t.replace(rx,function(){log.cl++;return "";}); });
-    t=filterSents(t,lang,log);
-  }
-  return t;
-}
-function residual(out,lang,on){
-  var n=0;
-  scan(out,lang).forEach(function(h){
-    if(h.k==="dash"&&on("dash")) n++;
-    else if((h.k==="cl"||h.k==="oc"||h.k==="nb")&&on("cliche")) n++;
-    else if((h.k==="fm"||h.k==="bl")&&on("format")) n++;
-  });
-  return n;
-}
-function localRewrite(text,grade,st,lang){
-  var log={cl:0,sw:0,sp:0,dr:0,dd:0,mg:0,fx:0,left:0},o=st.opt||{};
-  function on(k){ return o[k]!==false; }
-  var t=cleanPass(text.replace(/\r/g,""),lang,on,log,true);
-  var addN=0,strong=!!st.strong;
-  if(on("swap")){
-    SWRX[lang].forEach(function(x){
-      if(st.lvl<x[2]||grade>x[3]) return;
-      var add=x[1]==="also,"||x[1]==="וגם"||x[1]==="חוץ מזה,";
-      t=t.replace(x[0],function(m,v){
-        log.sw++;
-        if(add&&(strong?(addN++)>0:(addN++)%2===1)) return "";
-        if(lang==="he") return (v&&x[1].charAt(0)!=="ו")?"ו"+x[1]:x[1];
-        return capLike(m,x[1])+" ";
+function swapWords(t,stats,includeFormal){
+  var s=String(t);
+  function applyList(list){
+    list.forEach(function(p){
+      var r=new RegExp("(^|[^\\u05D0-\\u05EFA-Za-z0-9_])"+esc(p[0])+"(?=$|[^\\u05D0-\\u05EFA-Za-z0-9_])","gi");
+      s=s.replace(r,function(m,pre){
+        var word=m.slice(pre.length),rep=p[1];
+        if(/^[A-Z]/.test(word))rep=rep.charAt(0).toUpperCase()+rep.slice(1);
+        stats.sw++;
+        return pre+rep;
       });
     });
-    if(lang==="he"){
-      HIGHRX.forEach(function(h){ t=t.replace(h[0],function(){ log.sw++; return h[1].apply(null,arguments); }); });
-      t=t.replace(/(^|[.!?]\s+|\n)וגם\s+/g,"$1גם ");
-    }
-    if(lang==="en"&&st.casual){
-      [[/\b(it|that|there|he|she) is\b/gi,"$1’s"],[/\b(they|we|you) are\b/gi,"$1’re"],[/\b(do|does|did|is|are|was|were|has|have|had) not\b/gi,"$1n’t"],[/\bcannot\b/gi,"can’t"],[/\bwill not\b/gi,"won’t"]].forEach(function(c){ t=t.replace(c[0],c[1]); });
-    }
   }
-  var split=on("split"),limit=split?Math.round(maxWords(grade)*st.k):1e6;
-  var paras=t.split(/\n+/).map(function(q){return q.trim();}).filter(Boolean),kept=[],prev=[],seen={};
-  var splitter=lang==="he"?/(?<=[.!?])\s+/:/(?<=[.!?])\s+(?=[A-Z"“'(])/;
-  paras.forEach(function(para){
-    var res=[];
-    para.split(splitter).forEach(function(sn){
-      sn=sn.trim(); if(!sn) return;
-      if(on("space")){
-        var key=sn.toLowerCase().replace(/[^a-zא-ת0-9]+/g,"");
-        if(wc(sn)>=3&&seen[key]){log.dd++;return;}
-        seen[key]=1;
-        if(isDup(sn,prev,lang)){log.dd++;return;}
-      }
-      var wl=wordsOf(sn),set={}; wl.forEach(function(w){set[w]=1;});
-      prev.push({w:wl,set:set,n:nums(sn),cs:csOf(sn,lang)});
-      var parts=split?splitLong(sn,limit,lang):[sn];
-      if(split&&st.strong) parts=parts.reduce(function(a,x){ return a.concat(splitPron(x,lang,limit)); },[]);
-      if(parts.length>1) log.sp++;
-      parts.forEach(function(x){res.push(x);});
+  applyList(SW);
+  if(includeFormal)applyList(FO);
+  return s;
+}
+function splitLongSentences(t,style,stats){
+  var maxLen=style==="casual"?95:(style==="neat"?145:118);
+  return String(t).split(/\n/).map(function(line){
+    if(line.trim().length<maxLen)return line;
+    return line.replace(/([^.!?\n]{45,}?)(?:,\s+(?:אשר|ש|כאשר|בעוד|ובכך|ולכן|אולם|אבל|which|that|while|whereas|although|however)\s+)/gi,function(m,head){
+      stats.sp++;
+      var rest=m.slice(head.length).replace(/^,\s+/,"");
+      return head.replace(/[.!?]+$/,"")+". "+rest.charAt(0).toUpperCase()+rest.slice(1);
     });
-    if(split) res=rhythm(mergeSubj(res,lang,limit,log),lang,limit,log,!!st.strong);
-    if(res.length) kept.push(res.join(" "));
-  });
-  var out=kept.join("\n\n");
-  if(on("space")) out=dupWords(out,lang,log);
-  if(on("punct")) out=punctFix(out,log);
-  out=tidy(out); if(lang==="en") out=capFix(out);
-  for(var k=0;k<4;k++){
-    var before=out;
-    out=cleanPass(out,lang,on,log,false); out=tidy(out); if(lang==="en") out=capFix(out);
-    if(out===before) break;
+  }).join("\n");
+}
+function removeDuplicates(t,stats){
+  var seen={};
+  return String(t).split(/\n/).map(function(para){
+    var parts=para.match(/[^.!?]+[.!?]*\s*/g);
+    if(!parts||parts.length<2)return para;
+    var kept=[];
+    parts.forEach(function(sent){
+      var norm=sent.toLowerCase().replace(/[^\u05D0-\u05EAa-z0-9\s]/g,"").replace(/\s+/g," ").trim();
+      if(!norm){kept.push(sent);return;}
+      if(seen[norm]){stats.dd=(stats.dd||0)+1;return;}
+      seen[norm]=1;
+      kept.push(sent);
+    });
+    return kept.join("").trim();
+  }).join("\n");
+}
+function mergeShortSentences(t,stats){
+  return String(t).split(/\n/).map(function(para){
+    var parts=para.match(/[^.!?]+[.!?]+(?:\s+|$)/g);
+    if(!parts||parts.length<2)return para;
+    var out=[],i=0;
+    while(i<parts.length){
+      var cur=parts[i].trim(),nxt=parts[i+1]?parts[i+1].trim():"";
+      if(nxt&&wc(cur)<=7&&wc(nxt)<=9&&!/[?:]$/.test(cur)){
+        var cClean=cur.replace(/[.!?]+$/,""),nClean=nxt.replace(/[.!?]+$/,"");
+        var conn=isHe(cur+" "+nxt)?" וגם ":" and ";
+        out.push(cClean+conn+nClean+". ");
+        stats.mg=(stats.mg||0)+1;
+        i+=2;
+      }else{out.push(parts[i]);i++;}
+    }
+    return out.join("").replace(/\s+$/,"");
+  }).join("\n");
+}
+function addPersonalNote(t,note,pos){
+  var n=String(note||"").trim();
+  if(!n)return t;
+  if(!/[.!?״"׳)]$/.test(n))n+=".";
+  var s=String(t||"").trim();
+  if(!s)return n;
+  if(pos==="start")return n+"\n\n"+s;
+  if(pos==="mid"){
+    var idx=s.indexOf("\n\n");
+    if(idx>-1)return s.slice(0,idx)+"\n\n"+n+s.slice(idx);
+    var m=s.match(/^[^.!?]+[.!?]+/);
+    if(m)return m[0]+" "+n+s.slice(m[0].length);
   }
-  if(on("format")) out=out.replace(/\*\*|__/g,"").replace(/^[ \t]*#{1,6}\s*/gm,"").replace(/^[ \t]*[-*•·▪◦●]\s+/gm,"");
-  if(on("dash")) out=dashes(out,lang);
-  out=tidy(out); if(lang==="en") out=capFix(out);
-  log.left=residual(out,lang,on);
-  return {text:out,log:log};
+  return s+"\n\n"+n;
+}
+function tidyWhitespace(t){
+  return String(t).replace(/[ \t]+/g," ").replace(/ ?([.,!?;:])/g,"$1").replace(/\n{3,}/g,"\n\n").trim();
 }
 
-/* ---------- AI ---------- */
+function runLocal(text,opts){
+  opts=opts||{};
+  var quick=!!opts.quick,style=opts.style||"class",en=opts.en||{};
+  var use=quick?{dash:true,cl:true,oc:true,nb:true,bl:true,fm:true,fo:false,dd:false,mg:false}:Object.assign({},tgState);
+  var stats={cl:0,sw:0,sp:0,dr:0,dd:0,mg:0},s=String(text||"");
+  if(use.fm)s=cleanFormatting(s);
+  if(use.bl)s=splitBullets(s);
+  if(use.dash)s=cleanDashes(s);
+  if(use.oc)s=cleanOpenersClosers(s,stats);
+  if(use.cl)s=cleanCliches(s,stats);
+  if(use.nb)s=fixNotBut(s,stats);
+  if(!quick&&(use.fo||style==="casual"||style==="class"))s=swapWords(s,stats,!!use.fo||style==="casual");
+  if(!quick&&use.dd)s=removeDuplicates(s,stats);
+  if(!quick&&use.mg)s=mergeShortSentences(s,stats);
+  if(!quick&&style!=="neat")s=splitLongSentences(s,style,stats);
+  s=tidyWhitespace(s);
+  if(!quick&&opts.personalNote)s=addPersonalNote(s,opts.personalNote,opts.personalPos||"end");
+  var parts=[];
+  if(stats.cl)parts.push(stats.cl+" "+(en.cl||""));
+  if(stats.sw)parts.push(stats.sw+" "+(en.sw||""));
+  if(stats.sp)parts.push(stats.sp+" "+(en.sp||""));
+  if(stats.dr)parts.push(stats.dr+" "+(en.dr||""));
+  if(stats.dd)parts.push(stats.dd+" "+(en.dd||""));
+  if(stats.mg)parts.push(stats.mg+" "+(en.mg||""));
+  return {text:s,stats:stats,summary:parts.length?(en.done||"")+": "+parts.join(", "):""};
+}
 
-/* ---------- מספרים והשוואה ---------- */
-function nums(t){ return (t.replace(/\[\d{1,3}(?:\s*[,\u2013-]\s*\d{1,3})*\]/g,"").match(/\d+(?:[.,]\d+)?/g)||[]); }
-function checkFacts(a,b){
-  var x=nums(a),y=nums(b),el=$("check");
-  var miss=x.filter(function(n){return y.indexOf(n)<0;}),extra=y.filter(function(n){return x.indexOf(n)<0;});
-  if(!miss.length&&!extra.length){ el.className="msg ok"; el.textContent=T.ok; return; }
-  el.className="msg warn";
-  el.textContent=T.bad+(miss.length?T.miss+miss.join(", ")+".":"")+(extra.length?T.added+extra.join(", ")+".":"")+T.review;
+function estimateAiRisk(text){
+  var s=String(text||"").trim();
+  if(!s)return 0;
+  var score=12;
+  var dashes=(s.match(/\u2014|\u2013|\s--\s/g)||[]).length;
+  var bolds=(s.match(/\*\*[^*]+\*\*|^#{1,6}\s+/gm)||[]).length;
+  var bullets=(s.match(/^\s*[-*•]\s+/gm)||[]).length;
+  var clichés=(s.match(/(?:בעולם המודרני|חשוב להדגיש|חשוב לציין|ראוי לציין|יתרה מכך|לסיכום, ניתן לומר|in today's fast-paced world|it is worth noting|it is important to|moreover|furthermore)/gi)||[]).length;
+  var notBut=(s.match(/(?:לא רק [^.!?\n]{1,50} אלא|not (?:only|just) [^.!?\n]{1,50} but)/gi)||[]).length;
+  var sents=s.split(/[.!?\n]+/).map(function(x){return x.trim();}).filter(Boolean);
+  var lens=sents.map(wc);
+  var avg=lens.length?lens.reduce(function(a,b){return a+b;},0)/lens.length:0;
+  score+=Math.min(28,dashes*9)+Math.min(20,bolds*5)+Math.min(18,bullets*3)+Math.min(24,clichés*8)+Math.min(16,notBut*8);
+  if(avg>22)score+=10;
+  return Math.max(4,Math.min(96,Math.round(score)));
+}
+function factFidelity(src,out){
+  var nSrc=nums(src),nOut=nums(out);
+  var keep=0,extra=0;
+  if(!nSrc.length){keep=1;nSrc=["_"];}
+  else{
+    var mOut={};nOut.forEach(function(x){mOut[x]=(mOut[x]||0)+1;});
+    nSrc.forEach(function(x){if(mOut[x]>0){keep++;mOut[x]--;}else extra++;});
+  }
+  var numPct=nSrc[0]==="_"?100:Math.round((keep/nSrc.length)*100);
+  var kw=(String(src).match(/[\u05D0-\u05EA]{4,}|[A-Za-z]{5,}/g)||[]).filter(function(w,i,a){return a.indexOf(w)===i;}).slice(0,25);
+  var lowOut=String(out).toLowerCase();
+  var kwKeep=0;
+  kw.forEach(function(w){if(lowOut.indexOf(w.toLowerCase())>-1)kwKeep++;});
+  var kwPct=kw.length?Math.round((kwKeep/kw.length)*100):100;
+  var score=Math.max(0,Math.min(100,Math.round(numPct*0.65+kwPct*0.35)));
+  return {score:score,kept:nSrc[0]==="_"?0:keep,total:nSrc[0]==="_"?0:nSrc.length,extra:extra,kwPct:kwPct};
+}
+function setBar(el,val){
+  el.style.width=Math.max(0,Math.min(100,val))+"%";
+  el.classList.remove("lo","mid","hi");
+  el.classList.add(val<35?"lo":(val<65?"mid":"hi"));
+}
+function updateMeter(src,out){
+  var box=$("meterP");
+  if(!String(out||"").trim()){box.hidden=true;return;}
+  box.hidden=false;
+  var rb=estimateAiRisk(src),ra=estimateAiRisk(out),fd=factFidelity(src,out);
+  $("vb").textContent=rb+"%";$("va").textContent=ra+"%";$("vf").textContent=fd.score+"%";
+  setBar($("fb"),rb);setBar($("fa"),ra);
+  $("ff").classList.remove("lo","mid","hi");
+  $("ff").classList.add(fd.score>=80?"lo":(fd.score>=55?"mid":"hi"));
+  $("ff").style.width=fd.score+"%";
+  var w1=wc(src),w2=wc(out),c1=String(src||"").length,c2=String(out||"").length;
+  var rem=lastHits.length;
+  var e=I18[L];
+  $("chips").innerHTML=
+    '<div class="chip"><b>'+w1+" | "+w2+'</b><span>'+escapeHtml(e.w)+'</span></div>'+
+    '<div class="chip"><b>'+c1+" | "+c2+'</b><span>'+escapeHtml(e.c)+'</span></div>'+
+    '<div class="chip"><b>'+rem+'</b><span>'+escapeHtml(e.removed)+'</span></div>';
+  $("fdNote").textContent=(e.fdNote||"").replace("{a}",fd.kept).replace("{b}",fd.total).replace("{c}",fd.extra).replace("{d}",fd.kwPct);
+}
+
+function scanDetects(text){
+  var s=String(text||""),hits=[];
+  TH.forEach(function(th){
+    th.re.lastIndex=0;
+    var m,count=0;
+    while((m=th.re.exec(s))!==null){
+      if(!m[0]||!m[0].trim())continue;
+      hits.push({id:th.id,start:m.index,end:m.index+m[0].length,snippet:m[0].trim()});
+      count++;
+      if(count>40||m.index===th.re.lastIndex)th.re.lastIndex++;
+    }
+  });
+  hits.sort(function(a,b){return a.start-b.start||(b.end-b.start)-(a.end-a.start);});
+  var clean=[];
+  hits.forEach(function(h){if(!clean.length||h.start>=clean[clean.length-1].end)clean.push(h);});
+  return clean;
+}
+function renderDetects(text){
+  var hits=scanDetects(text);
+  lastHits=hits;
+  var e=I18[L],lg=$("lg3"),hl=$("hl");
+  $("t_pop").textContent=e.popHint||"";
+  if(!hits.length){lg.innerHTML="";hl.textContent=e.nohits;return;}
+  var byId={};hits.forEach(function(h){byId[h.id]=(byId[h.id]||0)+1;});
+  lg.innerHTML=Object.keys(byId).map(function(id){
+    var lbl=(e.kl&&e.kl[id])||id;
+    return '<span class="chip" style="padding:4px 10px"><b>'+byId[id]+'</b> <span>'+escapeHtml(lbl)+'</span></span>';
+  }).join("");
+  var pos=0,out=[];
+  hits.forEach(function(h,idx){
+    if(h.start>pos)out.push(escapeHtml(text.slice(pos,h.start)));
+    out.push('<mark class="k-'+h.id+'" data-idx="'+idx+'">'+escapeHtml(text.slice(h.start,h.end))+'</mark>');
+    pos=h.end;
+  });
+  if(pos<text.length)out.push(escapeHtml(text.slice(pos)));
+  hl.innerHTML=out.join("");
+}
+function showPop(markEl){
+  var idx=Number(markEl.getAttribute("data-idx")),h=lastHits[idx];
+  if(!h)return;
+  var ex=(I18[L].ex&&I18[L].ex[h.id])||{t:h.id,d:""};
+  var pop=$("pop");
+  pop.innerHTML='<b>'+escapeHtml(ex.t)+'</b><p style="margin:6px 0 0;font-size:.92rem">'+escapeHtml(ex.d)+'</p><code>'+escapeHtml(h.snippet.slice(0,120))+'</code>';
+  pop.hidden=false;
+  var r=markEl.getBoundingClientRect();
+  var top=Math.min(window.innerHeight-140,r.bottom+8);
+  var left=Math.max(12,Math.min(window.innerWidth-332,r.left));
+  pop.style.top=Math.max(12,top)+"px";pop.style.left=left+"px";
+}
+function hidePop(){$("pop").hidden=true;}
+
+function wordDiff(a,b){
+  var wa=String(a||"").trim().split(/\s+/).filter(Boolean),wb=String(b||"").trim().split(/\s+/).filter(Boolean);
+  if(wa.length+wb.length>900)return null;
+  var m=wa.length,n=wb.length,dp=new Array(m+1);
+  for(var i=0;i<=m;i++){dp[i]=new Int32Array(n+1);}
+  for(i=m-1;i>=0;i--){for(var j=n-1;j>=0;j--){dp[i][j]=wa[i]===wb[j]?1+dp[i+1][j+1]:Math.max(dp[i+1][j],dp[i][j+1]);}}
+  var i=0,j=0,out=[];
+  while(i<m&&j<n){
+    if(wa[i]===wb[j]){out.push(escapeHtml(wa[i]));i++;j++;}
+    else if(dp[i+1][j]>=dp[i][j+1]){out.push("<del>"+escapeHtml(wa[i])+"</del>");i++;}
+    else{out.push("<ins>"+escapeHtml(wb[j])+"</ins>");j++;}
+  }
+  while(i<m){out.push("<del>"+escapeHtml(wa[i])+"</del>");i++;}
+  while(j<n){out.push("<ins>"+escapeHtml(wb[j])+"</ins>");j++;}
+  return out.join(" ");
 }
 function renderDiff(a,b){
-  var box=$("diff"); box.textContent="";
-  var A=a.match(/\S+|\n+/g)||[],B=b.match(/\S+|\n+/g)||[],n=A.length,m=B.length;
-  if(n*m>4e6){ box.textContent=T.nodiff; return; }
-  var W=m+1,dp=new Uint16Array((n+1)*W),i,j;
-  for(i=n-1;i>=0;i--) for(j=m-1;j>=0;j--) dp[i*W+j]=A[i]===B[j]?dp[(i+1)*W+j+1]+1:Math.max(dp[(i+1)*W+j],dp[i*W+j+1]);
-  var ops=[];i=0;j=0;
-  while(i<n&&j<m){
-    if(A[i]===B[j]){ops.push([0,A[i]]);i++;j++;}
-    else if(dp[(i+1)*W+j]>=dp[i*W+j+1]){ops.push([-1,A[i]]);i++;}
-    else {ops.push([1,B[j]]);j++;}
-  }
-  while(i<n) ops.push([-1,A[i++]]);
-  while(j<m) ops.push([1,B[j++]]);
-  ops.forEach(function(o){
-    var w=o[1];
-    if(w.charAt(0)==="\n"){ if(o[0]>=0){box.appendChild(document.createElement("br"));} return; }
-    var el=o[0]===0?document.createTextNode(w):document.createElement(o[0]<0?"del":"ins");
-    if(o[0]!==0) el.textContent=w;
-    box.appendChild(el); box.appendChild(document.createTextNode(" "));
-  });
+  var d=$("diff");
+  if(!String(b||"").trim()){d.textContent=I18[L].empty;return;}
+  var html=wordDiff(a,b);
+  if(html===null)d.textContent=I18[L].nodiff;
+  else d.innerHTML=html;
 }
-function applyNote(text){
-  var n=$("pn").value.trim(); if(!n) return text;
-  var pos=$("pnPos").value,ps=text.split(/\n{2,}/);
-  if(pos==="start") return n+"\n\n"+text;
-  if(pos==="mid"&&ps.length>1){ ps.splice(1,0,n); return ps.join("\n\n"); }
-  return text+"\n\n"+n;
-}
-function show(text,src,noSave,raw){
-  var shown=raw===false?text:applyNote(text);
-  last=shown; $("out").textContent=shown; checkFacts(src,text); renderDiff(src,shown);
-  var r=analyze(src,text);
-  ["out","diff","hl","meterP"].forEach(function(id){ var e=$(id); e.classList.remove("fresh"); void e.offsetWidth; e.classList.add("fresh"); });
-  if(!noSave) pushHist({t:Date.now(),l:L,g:$("grade").value,gf:$("gradeFree").value,s:$("style").value,src:src,out:shown,rb:r.rb,ra:r.ra,fd:r.fd});
-}
-function status(s){ $("status").textContent=s; }
-function curText(){ return $("out").innerText.trim(); }
 
-/* ---------- סימנים, ציון, היסטוריה ---------- */
-var NB={he:[/לא מדובר רק ב.+?,? אלא ב.+?[.!?]/,/לא רק .+?,? אלא גם .+?[.!?]/,/מצד אחד.+?מצד שני.+?[.!?]/],en:[/\b(?:it(?:'|’)s|it is|this is) not just [^,.!?]+?,?\s+(?:it(?:'|’)s|it is|but) [^.!?]+[.!?]/i,/\bnot just [^,.!?]+?,?\s+but also [^.!?]+/i,/\bon (?:the )?one hand.+?on the other hand.+?[.!?]/i]};
-var XT={he:[/בסופו של (?:יום|דבר)/,/(?:בוא|הבה) נצלול/],en:[/\bat the end of the day/i,/let(?:'|’)s dive (?:in|deeper)/i]};
-var KW={dash:6,cl:10,oc:10,nb:8,bl:4,fm:3,fo:2};
-function wc(t){ return (t.match(/\S+/g)||[]).length; }
-function scan(t,lang){
-  var h=[],rules=R[lang],m;
-  function add(rx,k){
-    var r=new RegExp(rx.source,rx.flags.indexOf("g")<0?rx.flags+"g":rx.flags);
-    while((m=r.exec(t))){ if(!m[0]){r.lastIndex++;continue;} h.push({i:m.index,j:m.index+m[0].length,k:k}); }
-  }
-  add(/[\u2012-\u2015\u2E3A\u2E3B\uFE58]|-{2,}|\s-\s(?![\d.,]*\s*=)/,"dash");
-  rules.cl.forEach(function(r){add(r,"cl");});
-  XT[lang].forEach(function(r){add(r,"cl");});
-  NB[lang].forEach(function(r){add(r,"nb");});
-  var sr=/[^.!?\n]+[.!?]?/g,oc=OC[lang];
-  while((m=sr.exec(t))){
-    var sx=m[0].trim(); if(!sx) continue;
-    if((oc.close.test(sx)&&wc(sx)<=40)||(oc.wish.test(sx)&&wc(sx)<=8)) h.push({i:m.index,j:m.index+m[0].length,k:"oc"});
-    var om=sx.match(oc.op); if(om&&/!/.test(om[0])) h.push({i:m.index,j:m.index+om[0].length,k:"oc"});
-  }
-  var lr=/^[^\n]+$/gm;
-  while((m=lr.exec(t))){ var lm=m[0].trim().match(oc.op); if(lm) h.push({i:m.index,j:m.index+lm[0].length,k:"oc"}); }
-  var bl=[],br=/^[ \t]*(?:[-*•]|\d+[.)])\s+.*$/gm;
-  while((m=br.exec(t))) bl.push({i:m.index,j:m.index+m[0].length,k:"bl"});
-  if(bl.length>=3) h=h.concat(bl);
-  add(/\[\d{1,3}\]/,"fm"); add(EMO,"fm"); add(/\*\*.+?\*\*/,"fm"); add(/^[ \t]{0,3}#{1,6}\s.*$/m,"fm");
-  SWRX[lang].forEach(function(x){ if(x[2]<=2) add(x[0],"fo"); });
-  if(lang==="he") HIGHRX.forEach(function(h){ add(h[0],"fo"); });
-  h.sort(function(a,b){return a.i-b.i||b.j-a.j;});
-  var out=[],end=-1;
-  h.forEach(function(x){ if(x.i>=end){out.push(x);end=x.j;} });
-  return out;
-}
-function risk(t,hits){
-  var raw=0; hits.forEach(function(h){raw+=KW[h.k]||0;});
-  var lens=t.split(/(?<=[.!?])\s+/).map(wc).filter(function(n){return n>0;});
-  if(lens.length>=5){
-    var mean=lens.reduce(function(a,b){return a+b;},0)/lens.length;
-    var sd=Math.sqrt(lens.reduce(function(a,b){return a+(b-mean)*(b-mean);},0)/lens.length);
-    if(mean>0&&sd/mean<.35) raw+=Math.round((.35-sd/mean)*60);
-  }
-  var sc=raw*100/(raw+25+wc(t)*.1),fw=Math.min(1,wc(t)/60);
-  return Math.min(99,Math.round(sc*(.55+.45*fw)));
-}
-function fidelity(src,out){
-  var sn=nums(src),on=nums(out),kept=sn.filter(function(n){return on.indexOf(n)>=0;}).length;
-  var extra=on.filter(function(n){return sn.indexOf(n)<0;}).length,numS=sn.length?kept/sn.length:1;
-  var ents=[],m,er=/[a-z,;]\s+([A-Z][A-Za-z]{2,})|\b([A-Z]{2,})\b|["“״]([^"“”״]{3,60})["”״]/g;
-  while((m=er.exec(src))) ents.push((m[1]||m[2]||m[3]).toLowerCase());
-  var lo=out.toLowerCase(),entS=ents.length?ents.filter(function(e){return lo.indexOf(e)>=0;}).length/ents.length:1;
-  var toks=(src.toLowerCase().match(/[a-zא-ת]{5,}/g)||[]).filter(function(w,i,a){return a.indexOf(w)===i;});
-  var tk=toks.filter(function(w){ var stem=w.length>6?w.slice(0,w.length-2):w; return lo.indexOf(stem)>=0||(w.length>5&&(lo.indexOf(w.slice(1))>=0||lo.indexOf(w.slice(2))>=0)); }).length;
-  var tp=toks.length?tk/toks.length:1;
-  var score=Math.round(100*(.55*numS+.2*entS+.25*Math.min(1,tp/.8)))-extra*12;
-  return {score:Math.max(0,Math.min(100,score)),kept:kept,total:sn.length,extra:extra,termPct:tp*100};
-}
-function animNum(el,to){
-  var from=parseInt(el.textContent)||0;
-  if(reduced()||from===to){ el.textContent=to+"%"; return; }
-  var t0=performance.now();
-  (function f(n){ var p=Math.min(1,(n-t0)/700); el.textContent=Math.round(from+(to-from)*p)+"%"; if(p<1) requestAnimationFrame(f); })(t0);
-}
-function gauge(f,v,val){ f.style.width=val+"%"; f.className=val<35?"lo":val<65?"mid":"hi"; animNum(v,val); }
-var st={src:"",rem:0};
-function chips(src,text,rem){
-  var c=$("chips"); c.textContent="";
-  [[T.w,wc(src)+" | "+wc(text)],[T.c,src.length+" | "+text.length],[T.removed,rem]].forEach(function(x){
-    var d=document.createElement("div"),b=document.createElement("b"),s=document.createElement("span");
-    d.className="chip"; b.textContent=x[1]; s.textContent=x[0]; d.appendChild(b); d.appendChild(s); c.appendChild(d);
-  });
-}
-function renderHits(src,hits){
-  var box=$("hl"),lg=$("lg3"); box.textContent=""; lg.textContent="";
-  if(!hits.length){ box.textContent=T.nohits; return; }
-  var seen={},pos=0;
-  hits.forEach(function(h){
-    if(h.i>pos) box.appendChild(document.createTextNode(src.slice(pos,h.i)));
-    var mk=document.createElement("mark"); mk.className="k-"+h.k; mk.title=T.kl[h.k]; mk.textContent=src.slice(h.i,h.j); mk.dataset.k=h.k; mk.dataset.m=src.slice(h.i,h.j).slice(0,90); mk.tabIndex=0; mk.setAttribute("role","button");
-    box.appendChild(mk); pos=h.j; seen[h.k]=(seen[h.k]||0)+1;
-  });
-  if(pos<src.length) box.appendChild(document.createTextNode(src.slice(pos)));
-  Object.keys(seen).forEach(function(k){ var m=document.createElement("mark"); m.className="k-"+k; m.dataset.k=k; m.tabIndex=0; m.setAttribute("role","button"); m.textContent=T.kl[k]+" ("+seen[k]+")"; lg.appendChild(m); });
-}
-function analyze(src,text){
-  var hb=scan(src,TL),ha=scan(text,TL),rb=risk(src,hb),ra=risk(text,ha),rem=Math.max(0,hb.length-ha.length),f=fidelity(src,text);
-  $("meterP").hidden=false;
-  gauge($("fb"),$("vb"),rb); gauge($("fa"),$("va"),ra);
-  $("ff").style.width=f.score+"%"; $("ff").className=f.score>=85?"lo":f.score>=60?"mid":"hi"; animNum($("vf"),f.score);
-  $("fdNote").textContent=T.fdNote.replace("{a}",f.kept).replace("{b}",f.total).replace("{c}",f.extra).replace("{d}",Math.round(f.termPct));
-  $("t_heur").textContent=T.heur+(wc(src)<40?" "+T.shortNote:"");
-  chips(src,text,rem); renderHits(src,hb); st={src:src,rem:rem,rb:rb,ra:ra,fd:f.score};
-  return {rb:rb,ra:ra,fd:f.score};
-}
-$("out").addEventListener("input",function(){ if(st.src) chips(st.src,curText(),st.rem); });
-function loadHist(){ try{ return JSON.parse(localStorage.getItem("hz_hist")||"[]").filter(function(e){return e.md!=="solve";}); }catch(e){ return []; } }
-function pushHist(e){
-  if(!histTextOn()){ e.src=""; e.out=""; }
-  var a=loadHist(); a.unshift(e); a=a.slice(0,8);
-  try{ localStorage.setItem("hz_hist",JSON.stringify(a)); }catch(x){}
+var HIST_K="wlas_hist_v1",HIST_TXT_K="wlas_hist_txt_v1";
+function loadHistTxt(){try{return localStorage.getItem(HIST_TXT_K)==="1";}catch(e){return false;}}
+function saveHistTxt(v){try{localStorage.setItem(HIST_TXT_K,v?"1":"0");}catch(e){}}
+function loadHist(){try{var a=JSON.parse(localStorage.getItem(HIST_K)||"[]");return Array.isArray(a)?a:[];}catch(e){return[];}}
+function pushHist(src,out,meta){
+  if(!String(out||"").trim())return;
+  var keepTxt=!!$("histText").checked;
+  var item={ts:Date.now(),grade:meta.grade||"",style:meta.style||"",w:wc(out),src:keepTxt?String(src).slice(0,4000):"",out:keepTxt?String(out).slice(0,4000):""};
+  var list=loadHist().slice(0,14);
+  list.unshift(item);
+  try{localStorage.setItem(HIST_K,JSON.stringify(list));}catch(e){}
   renderHist();
 }
-function restore(e){
-  if(e.l!==L){ $("lang").value=e.l; applyLang(e.l); }
-  $("grade").value=e.g; $("gradeFree").hidden=e.g!=="other"; $("gradeFree").value=e.gf||"";
-  $("style").value=e.s; $("src").value=e.src; $("src").value=e.src; TL=detectLang(e.src); show(e.out,e.src,true,false);
-  status("");
-}
 function renderHist(){
-  var box=$("hist"); box.textContent=""; var a=loadHist();
-  if(!a.length){ box.textContent=T.noh; return; }
-  a.forEach(function(e){
-    var r=document.createElement("div"),s=document.createElement("span");
-    r.className="hrow";
-    s.textContent=new Date(e.t).toLocaleString(e.l==="he"?"he-IL":"en-US",{dateStyle:"short",timeStyle:"short"})+" | "+e.rb+"% / "+e.ra+"% | "+(e.src?e.src.slice(0,50).replace(/\s+/g," "):T.noText);
-    r.appendChild(s);
-    if(e.src){ var b=document.createElement("button"); b.className="sec"; b.type="button"; b.textContent=T.restore; b.onclick=function(){restore(e);}; r.appendChild(b); }
-    box.appendChild(r);
+  var list=loadHist(),box=$("hist"),e=I18[L];
+  if(!list.length){box.innerHTML='<p class="hint">'+escapeHtml(e.noh)+'</p>';return;}
+  box.innerHTML=list.map(function(it,idx){
+    var dt=new Date(it.ts).toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"});
+    var info=dt+" · "+(it.w||0)+" "+(L==="he"?"מילים":"words")+(it.grade?" · "+it.grade:"");
+    var canRest=!!(it.out||it.src);
+    return '<div class="hrow"><span>'+escapeHtml(info)+'</span>'+(canRest?'<button type="button" class="sec" data-hidx="'+idx+'">'+escapeHtml(e.restore)+'</button>':'')+'</div>';
+  }).join("");
+}
+
+function setTab(n){
+  [1,2,3].forEach(function(k){
+    var sel=k===n;
+    $("tab"+k).setAttribute("aria-selected",String(sel));
+    $("pane"+k).hidden=!sel;
+  });
+  hidePop();
+}
+
+function setStatus(msg){$("status").textContent=msg||"";}
+function setCheck(txt,cls){var el=$("check");el.textContent=txt||"";el.className="msg"+(cls?" "+cls:"");}
+function runNumCheck(src,out){
+  var e=I18[L],r=checkNums(src,out);
+  if(r.ok)setCheck(e.ok+e.review,"ok");
+  else{
+    var extraTxt="";
+    if(r.miss.length)extraTxt+=e.miss+r.miss.join(", ");
+    if(r.extra.length)extraTxt+=e.added+r.extra.join(", ");
+    setCheck(e.bad+extraTxt+e.review,"warn");
+  }
+}
+function animateOut(){
+  var el=$("out");
+  el.classList.remove("fresh");
+  void el.offsetWidth;
+  el.classList.add("fresh");
+}
+function runScanSweep(cb){
+  var w=$("scanW");
+  if(aState.na||window.matchMedia("(prefers-reduced-motion:reduce)").matches){cb();return;}
+  w.classList.add("on");
+  setTimeout(function(){w.classList.remove("on");cb();},320);
+}
+function applyResult(srcText,resText,summaryText){
+  lastInput=srcText;lastOutput=resText;
+  $("out").textContent=resText;
+  animateOut();
+  renderDetects(srcText);
+  renderDiff(srcText,resText);
+  updateMeter(srcText,resText);
+  runNumCheck(srcText,resText);
+  setStatus(summaryText||I18[L].done);
+  var gVal=$("grade").value==="other"?$("gradeFree").value.trim():$("grade").value;
+  pushHist(srcText,resText,{grade:gVal,style:$("style").value});
+}
+
+function doRewrite(quick){
+  var src=$("src").value;
+  if(!src.trim()){setStatus(I18[L].need);$("src").focus();return;}
+  var e=I18[L];
+  setStatus(e.scanning||e.busy);
+  runScanSweep(function(){
+    var res=runLocal(src,{quick:quick,style:$("style").value,en:e,personalNote:$("pn").value,personalPos:$("pnPos").value});
+    applyResult(src,res.text,quick?(res.summary?res.summary+" · "+e.quickNote:e.quickNote):res.summary);
   });
 }
-function setTheme(t){
-  document.documentElement.dataset.theme=t;
-  $("themeBtn").textContent=t==="dark"?T.toLight:T.toDark;
-  try{ localStorage.setItem("hz_theme",t); }catch(e){}
+
+function copyResult(){
+  var txt=$("out").innerText||$("out").textContent||"";
+  if(!txt.trim()){setStatus(I18[L].empty);return;}
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(txt).then(function(){setStatus(I18[L].copied);},function(){fallbackCopy(txt);});
+  }else fallbackCopy(txt);
 }
-$("themeBtn").addEventListener("click",function(){ setTheme(document.documentElement.dataset.theme==="dark"?"light":"dark"); });
-$("histClear").addEventListener("click",function(){ try{localStorage.removeItem("hz_hist");}catch(e){} renderHist(); });
-
-/* ---------- פתרון עבודה ---------- */
-
-/* ---------- כרטיס שיתוף ---------- */
-function drawCard(){
-  if(!st.src){ status(T.noCard); return false; }
-  var c=$("cv"),x=c.getContext("2d"),W=1080,H=1920,he=L==="he",F="\"Rubik\",\"Segoe UI\",Arial,sans-serif";
-  x.fillStyle="#101317"; x.fillRect(0,0,W,H);
-  function glow(cx,cy,r,col){ var rg=x.createRadialGradient(cx,cy,0,cx,cy,r); rg.addColorStop(0,col); rg.addColorStop(1,"rgba(0,0,0,0)"); x.fillStyle=rg; x.fillRect(0,0,W,H); }
-  
-  x.direction=he?"rtl":"ltr"; x.textBaseline="alphabetic";
-  function tx(str,px,y,size,color,wt,al){ x.textAlign=al||"center"; x.font=(wt||700)+" "+size+"px "+F; x.fillStyle=color; x.fillText(str,px,y); }
-  function rr(a,b,w,h,r,fill,stroke){ x.beginPath(); x.moveTo(a+r,b); x.arcTo(a+w,b,a+w,b+h,r); x.arcTo(a+w,b+h,a,b+h,r); x.arcTo(a,b+h,a,b,r); x.arcTo(a,b,a+w,b,r); x.closePath(); x.fillStyle=fill; x.fill(); if(stroke){ x.strokeStyle=stroke; x.lineWidth=2; x.stroke(); } }
-  function col(v){ return v<35?"#4ee3a4":v<65?"#ffb454":"#ff6b7a"; }
-  rr(60,90,360,100,50,"rgba(255,255,255,.08)","rgba(255,255,255,.14)");
-  (function(px,py,sz){
-    x.save(); x.translate(px,py); x.scale(sz/512,sz/512);
-    rr(0,0,512,512,112,"#15191f","#2d343e");
-    x.translate(-6,-9);
-    x.fillStyle="#f0d9b5"; x.beginPath(); x.moveTo(250,330); x.lineTo(250,390); x.lineTo(136,360); x.closePath(); x.fill();
-    x.fillStyle="#5b6570"; x.beginPath(); x.moveTo(136,360); x.lineTo(170,346); x.lineTo(170,374); x.closePath(); x.fill();
-    x.strokeStyle="#3dd6b0"; x.lineWidth=60; x.lineCap="round"; x.lineJoin="round"; x.stroke(new Path2D("M150 170H300Q370 170 370 240V290Q370 360 300 360"));
-    x.lineCap="butt"; x.stroke(new Path2D("M300 360H250"));
-    x.fillStyle="#2bb08f"; x.fillRect(252,330,12,60);
-    x.fillStyle="#f0d9b5"; x.fill(new Path2D("M418 78Q423 108 453 113Q423 118 418 148Q413 118 383 113Q413 108 418 78Z"));
-    x.restore();
-  })(72,96,88);
-  tx("Humanize",178,156,46,"#eef0fb",700,"left");
-  tx(T.cardTitle,W/2,330,76,"#eef0fb",800);
-  var g2=$("grade"),gl=g2.value==="other"?$("gradeFree").value:g2.options[g2.selectedIndex].text;
-  tx(gl+" | "+$("style").options[$("style").selectedIndex].text,W/2,410,42,"#929bbd",500);
-  rr(60,480,960,640,56,"rgba(255,255,255,.06)","rgba(255,255,255,.12)");
-  function big(cx,label,val){
-    tx(label,cx,580,44,"#929bbd",600); tx(val+"%",cx,790,200,col(val),800);
-    rr(cx-150,850,300,26,13,"rgba(255,255,255,.1)");
-    if(val>0){ var w=Math.max(26,300*val/100); rr(he?cx+150-w:cx-150,850,w,26,13,col(val)); }
-  }
-  var xB=he?765:315,xA=he?315:765,d=he?-1:1;
-  big(xB,T.cardBefore,st.rb); big(xA,T.cardAfter,st.ra);
-  x.strokeStyle="#3dd6b0"; x.lineWidth=12; x.lineCap="round"; x.beginPath();
-  x.moveTo(540-34*d,700); x.lineTo(540+34*d,700); x.moveTo(540+8*d,674); x.lineTo(540+34*d,700); x.lineTo(540+8*d,726); x.stroke();
-  var drop=st.rb-st.ra;
-  if(drop>0){
-    var label=T.cardDrop.replace("{n}",drop); x.font="700 50px "+F;
-    var pw=Math.min(900,x.measureText(label).width+90);
-    rr((W-pw)/2,950,pw,100,50,"rgba(78,227,164,.16)"); tx(label,W/2,1017,50,"#4ee3a4",700);
-  }
-  var tiles=[[T.cardSigns,st.rem,"#eef0fb"],[T.cardFid,st.fd+"%",st.fd>=85?"#4ee3a4":st.fd>=60?"#ffb454":"#ff6b7a"],[T.cardWords,wc(curText()),"#eef0fb"]];
-  tiles.forEach(function(t,i){
-    var a=60+i*335; rr(a,1200,290,230,36,"rgba(255,255,255,.06)","rgba(255,255,255,.12)");
-    var vs=String(t[1]).length>6?44:84; tx(String(t[1]),a+145,1315,vs,t[2],800); tx(t[0],a+145,1385,30,"#929bbd",600);
-  });
-  tx(T.cardTag,W/2,1580,42,"#eef0fb",600);
-  tx(T.cardNote,W/2,1850,28,"#7b84a8",500);
-  return true;
+function fallbackCopy(txt){
+  var ta=document.createElement("textarea");ta.value=txt;ta.setAttribute("readonly","");ta.style.position="fixed";ta.style.opacity="0";
+  document.body.appendChild(ta);ta.select();
+  try{document.execCommand("copy");setStatus(I18[L].copied);}catch(e){setStatus(I18[L].copyfail);}
+  document.body.removeChild(ta);
 }
-function dstat(m){ $("dst").textContent=m; }
-function cardBlob(){ return new Promise(function(r){ $("cv").toBlob(r,"image/png"); }); }
-$("cardBtn").addEventListener("click",function(){ if(drawCard()){ dstat(""); $("shareD").showModal(); } });
-$("closeD").addEventListener("click",function(){ $("shareD").close(); });
-$("dl").addEventListener("click",async function(){
-  var b=await cardBlob(),a=document.createElement("a"); a.href=URL.createObjectURL(b); a.download="humanize-card.png"; a.click();
-  setTimeout(function(){URL.revokeObjectURL(a.href);},2000);
-});
-$("sh").addEventListener("click",async function(){
-  try{
-    var b=await cardBlob(),f=new File([b],"humanize-card.png",{type:"image/png"});
-    if(navigator.canShare&&navigator.canShare({files:[f]})) await navigator.share({files:[f]}); else dstat(T.noShare);
-  }catch(e){ if(e&&e.name!=="AbortError") dstat(T.noShare); }
-});
-$("cpi").addEventListener("click",async function(){
-  try{ var b=await cardBlob(); await navigator.clipboard.write([new ClipboardItem({"image/png":b})]); dstat(T.imgCopied); }
-  catch(e){ dstat(T.imgFail); }
-});
-
-/* ---------- הסבר וקיצורים ---------- */
-function showPop(m){
-  var e=T.ex[m.dataset.k]; if(!e) return;
-  var p=$("pop"); p.textContent="";
-  var b=document.createElement("b"),d=document.createElement("p"); b.textContent=e.t; d.textContent=e.d; d.style.margin="6px 0 0";
-  p.appendChild(b); p.appendChild(d);
-  if(m.dataset.m){ var cd=document.createElement("code"); cd.textContent=m.dataset.m; p.appendChild(cd); }
-  p.hidden=false;
-  var r=m.getBoundingClientRect(),w=p.offsetWidth,h=p.offsetHeight;
-  var left=Math.min(Math.max(8,r.left+r.width/2-w/2),innerWidth-w-8),top=r.bottom+8;
-  if(top+h>innerHeight-8) top=Math.max(8,r.top-h-8);
-  p.style.left=left+"px"; p.style.top=top+"px";
-}
-document.addEventListener("click",function(ev){
-  var m=ev.target.closest&&ev.target.closest("mark");
-  if(m&&(m.closest("#hl")||m.closest("#lg3"))) showPop(m);
-  else if(!(ev.target.closest&&ev.target.closest("#pop"))) $("pop").hidden=true;
-});
-document.addEventListener("keydown",function(ev){
-  var mod=ev.ctrlKey||ev.metaKey;
-  if(ev.key==="Escape"){ $("pop").hidden=true; return; }
-  if(ev.key==="Enter"&&ev.target.tagName==="MARK"){ showPop(ev.target); ev.preventDefault(); return; }
-  if(mod&&ev.key==="Enter"){ ev.preventDefault(); if(ev.shiftKey) doLocal(true); else doLocal(); return; }
-  if(ev.altKey&&!mod){
-    var map={KeyC:"copy",KeyO:"openw",KeyS:"cardBtn",KeyD:"themeBtn"};
-    if(map[ev.code]){ ev.preventDefault(); $(map[ev.code]).click(); }
-    else if(/^Digit[123]$/.test(ev.code)){ ev.preventDefault(); tab(+ev.code.slice(5)); }
-  }
-});
-
-/* ---------- חלון נפרד ---------- */
-function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
-function openWin(){
-  var text=curText(); if(!text||text===T.empty){status(T.need);return;}
-  var w=window.open("","_blank"); if(!w){status(T.popup);return;}
-  var css="body{margin:0;background:#f3f1ea;color:#1c2541;font:18px/1.8 'Segoe UI',Arial,sans-serif}.bar{position:sticky;top:0;display:flex;flex-wrap:wrap;gap:8px;padding:10px 14px;background:#1c2541}.bar button{font:inherit;font-weight:600;padding:8px 14px;border:0;border-radius:8px;cursor:pointer;background:#fffefa;color:#1c2541}#doc{max-width:760px;margin:24px auto;padding:28px;background:#fffefa;min-height:60vh;outline:none;white-space:pre-wrap;overflow-wrap:anywhere;border-radius:8px}@media print{.bar{display:none}body{background:#fff}#doc{margin:0;padding:0;max-width:none}}";
-  var js=["var d=document.getElementById('doc');",
-   "document.getElementById('c').onclick=function(){navigator.clipboard.writeText(d.innerText)};",
-   "document.getElementById('p').onclick=function(){window.print()};",
-   "document.getElementById('s').onclick=function(){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([d.innerText],{type:'text/plain;charset=utf-8'}));a.download='text.txt';a.click()};"].join("");
-  w.document.write("<!DOCTYPE html><html lang=\""+L+"\" dir=\""+(L==="he"?"rtl":"ltr")+"\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>"+esc(T.title)+"</title><style>"+css+"</style></head><body><div class=\"bar\"><button id=\"c\">"+T.winCopy+"</button><button id=\"p\">"+T.winPrint+"</button><button id=\"s\">"+T.winSave+"</button></div><div id=\"doc\" contenteditable=\"true\">"+esc(text)+"</div><script>"+js+"<\/script></body></html>");
+function openSeparateWindow(){
+  var txt=$("out").innerText||$("out").textContent||"";
+  if(!txt.trim()){setStatus(I18[L].empty);return;}
+  var w=window.open("","_blank","noopener,noreferrer,width=720,height=600");
+  if(!w){setStatus(I18[L].popup);return;}
+  var e=I18[L],dir=L==="he"?"rtl":"ltr",lang=L;
+  w.document.open();
+  w.document.write('<!DOCTYPE html><html lang="'+lang+'" dir="'+dir+'"><head><meta charset="utf-8"><title>'+escapeHtml(e.winCopy)+' - '+escapeHtml(e.title)+'</title><style>body{font:16px/1.7 "Heebo",Arial,sans-serif;max-width:740px;margin:28px auto;padding:0 18px;background:#14181f;color:#eef2f6}pre{white-space:pre-wrap;word-wrap:break-word;background:#1d232c;padding:18px;border-radius:10px;border:1px solid #313946}.bar{display:flex;gap:10px;margin-bottom:16px}button{font:inherit;padding:8px 14px;border-radius:8px;border:1px solid #3dd6b0;background:#3dd6b0;color:#06201a;font-weight:700;cursor:pointer}@media print{.bar{display:none}body{background:#fff;color:#000}pre{background:#fff;border-color:#ccc}}</style></head><body><div class="bar"><button id="bCp">'+escapeHtml(e.winCopy)+'</button><button id="bPr">'+escapeHtml(e.winPrint)+'</button><button id="bSv">'+escapeHtml(e.winSave)+'</button></div><pre id="pTx">'+escapeHtml(txt)+'</pre><script>document.getElementById("bCp").onclick=function(){navigator.clipboard&&navigator.clipboard.writeText(document.getElementById("pTx").innerText);};document.getElementById("bPr").onclick=function(){window.print();};document.getElementById("bSv").onclick=function(){var b=new Blob([document.getElementById("pTx").innerText],{type:"text/plain;charset=utf-8"});var a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="text.txt";a.click();setTimeout(function(){URL.revokeObjectURL(a.href);},1000);};<\/script></body></html>');
   w.document.close();
 }
 
-/* ---------- ממשק ---------- */
-function applyLang(l){
-  L=l; T=I18[l];
-  document.documentElement.lang=l; document.documentElement.dir=l==="he"?"rtl":"ltr"; document.title=T.title;
-  var ids={t_title:"title",t_sub:"sub",t_lang:"lang",t_grade:"grade",t_style:"style",t_src:"src",t_legend:"legend",runLocal:"run",quickBtn:"quick",clear:"clear",tab1:"tab1",tab2:"tab2",tab3:"tab3",copy:"copy",openw:"openw",t_rb:"rb",t_ra:"ra",t_heur:"heur",t_hist:"hist",histClear:"histClear",cardBtn:"card",dl:"dl",sh:"sh",cpi:"cpi",closeD:"close",t_pn:"pn",t_pnp:"pnp",o_e:"pe",o_s:"ps",o_m:"pm",t_fd:"fd",t_pop:"popHint",t_keys:"keysT",keysList:"keys",t_steps:"steps",t_tg:"tg",skipL:"skip",ckT:"ckT",ckP:"ckP",ckAll:"ckAll",ckNec:"ckNec",ckSet:"ckSet",ckDT:"ckDT",ckNL:"ckNL",ckND:"ckND",ckAL:"ckAL",ckAD:"ckAD",ckSave:"ckSave",ckClose:"close",docX:"close",f_terms:"fTerms",f_priv:"fPriv",f_cook:"fCook",f_ref:"fRef",f_a11y:"fA11y",f_ckset:"fCkset",f_note:"fNote",privHint:"privHint",histTextL:"histText",a11yT:"a11yT",a11yX:"close",a11yInc:"a11yInc",a11yDec:"a11yDec",a11yHc:"a11yHc",a11yLk:"a11yLk",a11yNa:"a11yNa",a11yRs:"a11yRs",authBtn:"authBtn",authT:"authT",authX:"close",authG:"authG",authOr:"authOr",authEmL:"authEm",authPwL:"authPw",authReg:"authReg",authIn:"authIn",authHint:"authHint",authDel:"authDel",authOptL:"authOpt",authResend:"authResend",authUndo:"authUndo",authOut:"authOut"};
-  Object.keys(ids).forEach(function(k){ $(k).textContent=T[ids[k]]; });
-  var g=$("grade"),cur=g.value||"12"; g.textContent="";
-  [7,8,9,10,11,12].forEach(function(n,i){ var o=document.createElement("option"); o.value=n; o.textContent=T.nogr[i]; g.appendChild(o); });
-  var o=document.createElement("option"); o.value="other"; o.textContent=T.other; g.appendChild(o);
-  g.value=cur;
-  var s=$("style"),sc=s.value||"1"; s.textContent="";
-  ["1","2","3"].forEach(function(v){ var o2=document.createElement("option"); o2.value=v; o2.textContent=T["s"+v]; s.appendChild(o2); });
-  s.value=sc;
-  $("src").placeholder=T.ph; $("gradeFree").placeholder=T.gph;
-  if(!last) $("out").textContent=T.empty;
-  $("pn").placeholder=T.pnph; renderTg(); applyUi();
-  setTheme(document.documentElement.dataset.theme||"dark"); renderHist();
-}
-function tab(n){
-  [1,2,3].forEach(function(i){ $("pane"+i).hidden=n!==i; $("tab"+i).setAttribute("aria-selected",n===i); });
-}
-$("lang").addEventListener("change",function(){ applyLang($("lang").value); });
-$("grade").addEventListener("change",function(){ $("gradeFree").hidden=$("grade").value!=="other"; });
-$("tab1").addEventListener("click",function(){tab(1)});
-$("tab2").addEventListener("click",function(){tab(2)});
-$("tab3").addEventListener("click",function(){tab(3)});
-function reduced(){ return matchMedia("(prefers-reduced-motion:reduce)").matches||document.documentElement.classList.contains("na"); }
-function wait(ms){ return new Promise(function(r){ setTimeout(r,reduced()?0:ms); }); }
-function busy(v){ ["runLocal","quickBtn"].forEach(function(id){ $(id).disabled=v; }); }
-function beginScan(src){
-  $("scanW").classList.add("on"); status(T.scanning);
-  var rb=risk(src,scan(src,TL)); $("meterP").hidden=false; gauge($("fb"),$("vb"),rb); gauge($("fa"),$("va"),rb);
-}
-function endScan(){ $("scanW").classList.remove("on"); }
-var TG=[["dash","tgDash"],["cliche","tgCl"],["swap","tgSw"],["split","tgSp"],["punct","tgPu"],["space","tgSpc"],["format","tgFm"]],tgState={};
-try{ tgState=JSON.parse(localStorage.getItem("hz_tg")||"{}"); }catch(e){ tgState={}; }
-function getOpts(){ var o={}; TG.forEach(function(x){ o[x[0]]=tgState[x[0]]!==false; }); return o; }
-function saveTg(){ try{ localStorage.setItem("hz_tg",JSON.stringify(tgState)); }catch(e){} }
-function renderTg(){
-  var row=$("tgRow"); row.textContent="";
-  TG.forEach(function(x){
-    var b=document.createElement("button"); b.type="button"; b.className="sec"; b.textContent=T[x[1]]; b.title=T[x[1]+"D"]||"";
-    b.setAttribute("aria-pressed",tgState[x[0]]!==false);
-    b.addEventListener("click",function(){ tgState[x[0]]=tgState[x[0]]===false; saveTg(); renderTg(); });
-    row.appendChild(b);
+function drawCard(){
+  var outTxt=($("out").innerText||$("out").textContent||"").trim();
+  var srcTxt=String(lastInput||$("src").value||"").trim();
+  if(!outTxt){setStatus(I18[L].noCard);return false;}
+  var e=I18[L],cv=$("cv"),ctx=cv.getContext("2d");
+  var rb=estimateAiRisk(srcTxt),ra=estimateAiRisk(outTxt),drop=Math.max(0,rb-ra),fd=factFidelity(srcTxt,outTxt);
+  var light=document.documentElement.getAttribute("data-theme")==="light";
+  ctx.fillStyle=light?"#f6f5f1":"#101317";ctx.fillRect(0,0,1080,1920);
+  ctx.fillStyle=light?"#ffffff":"#171b21";ctx.fillRect(64,64,952,1792);
+  ctx.strokeStyle=light?"#d6d3ca":"#2d343e";ctx.lineWidth=3;ctx.strokeRect(64,64,952,1792);
+  ctx.fillStyle=light?"#0f766e":"#3dd6b0";ctx.fillRect(112,120,16,74);
+  ctx.fillStyle=light?"#1d2127":"#e9ecef";ctx.font="700 46px Heebo,Arial,sans-serif";ctx.textAlign=L==="he"?"right":"left";
+  var tx=L==="he"?992:88;
+  ctx.fillText(e.title,tx,166);
+  ctx.fillStyle=light?"#565d66":"#a0a8b2";ctx.font="400 28px Heebo,Arial,sans-serif";
+  ctx.fillText(e.cardTitle+" · "+rb+"% -> "+ra+"%",tx,214);
+  ctx.fillStyle=light?"#0f766e":"#3dd6b0";ctx.font="700 34px Heebo,Arial,sans-serif";
+  ctx.fillText((e.cardDrop||"").replace("{n}",String(drop)),tx,286);
+  var boxes=[
+    {lbl:e.cardSigns,val:String(lastHits.length)},
+    {lbl:e.cardWords,val:String(wc(srcTxt)+" -> "+wc(outTxt))},
+    {lbl:e.cardFid||e.fd,val:fd.score+"%"}
+  ];
+  boxes.forEach(function(b,i){
+    var bx=112+i*296;
+    ctx.fillStyle=light?"#f1f0ec":"#1d222a";ctx.fillRect(bx,330,264,130);
+    ctx.fillStyle=light?"#1d2127":"#e9ecef";ctx.font="700 38px Heebo,Arial,sans-serif";ctx.textAlign="center";
+    ctx.fillText(b.val,bx+132,392);
+    ctx.fillStyle=light?"#565d66":"#a0a8b2";ctx.font="400 24px Heebo,Arial,sans-serif";
+    ctx.fillText(b.lbl,bx+132,434);
   });
-  var all=document.createElement("button"); all.type="button"; all.className="sec"; all.textContent=T.tgAll;
-  all.addEventListener("click",function(){
-    var allOn=TG.every(function(x){return tgState[x[0]]!==false;});
-    TG.forEach(function(x){ tgState[x[0]]=!allOn; }); saveTg(); renderTg();
-  });
-  row.appendChild(all);
+  ctx.textAlign=L==="he"?"right":"left";
+  function drawSnippetBlock(title,body,yTop,hBox){
+    ctx.fillStyle=light?"#f1f0ec":"#1d222a";ctx.fillRect(112,yTop,856,hBox);
+    ctx.fillStyle=light?"#0f766e":"#3dd6b0";ctx.font="700 28px Heebo,Arial,sans-serif";
+    ctx.fillText(title,L==="he"?936:144,yTop+48);
+    ctx.fillStyle=light?"#1d2127":"#e9ecef";ctx.font="400 26px Heebo,Arial,sans-serif";
+    var words=String(body).replace(/\s+/g," ").split(" "),line="",y=yTop+94,maxW=792;
+    for(var i=0;i<words.length;i++){
+      var test=line?line+" "+words[i]:words[i];
+      if(ctx.measureText(test).width>maxW&&line){
+        ctx.fillText(line,L==="he"?936:144,y);line=words[i];y+=38;
+        if(y>yTop+hBox-24){ctx.fillText("…",L==="he"?936:144,y);return;}
+      }else line=test;
+    }
+    if(line&&y<=yTop+hBox-16)ctx.fillText(line,L==="he"?936:144,y);
+  }
+  drawSnippetBlock(e.cardBefore,srcTxt,510,540);
+  drawSnippetBlock(e.cardAfter,outTxt,1090,620);
+  ctx.fillStyle=light?"#565d66":"#a0a8b2";ctx.font="400 22px Heebo,Arial,sans-serif";
+  ctx.fillText(e.cardNote,tx,1796);
+  return true;
 }
-async function doLocal(quick){
-  var src=$("src").value.trim(); if(!src){ status(T.need); return; }
-  var sty=Object.assign({},STYLES[$("style").value]||STYLES["1"],{opt:quick===true?null:getOpts()});
-  TL=detectLang(src); busy(true); beginScan(src);
+function openCardDlg(){
+  if(!drawCard())return;
+  $("dst").textContent="";
+  if(typeof $("shareD").showModal==="function")$("shareD").showModal();else $("shareD").setAttribute("open","");
+}
+
+function buildTgRow(){
+  var row=$("tgRow"),e=I18[L];
+  row.innerHTML=TG_ORDER.map(function(id){
+    var pressed=!!tgState[id];
+    return '<button type="button" class="sec" data-tg="'+id+'" aria-pressed="'+String(pressed)+'">'+escapeHtml((e.tg&&e.tg[id])||id)+'</button>';
+  }).join("");
+}
+
+function applyLang(lang){
+  L=lang;TL=lang;
+  var e=I18[L],dir=L==="he"?"rtl":"ltr";
+  document.documentElement.lang=L;document.documentElement.dir=dir;
+  document.title=e.title;
+  $("skipL").textContent=e.skip;$("t_title").textContent=e.title;$("t_sub").textContent=e.sub;
+  $("t_lang").textContent=e.lang;$("t_steps").textContent=e.steps;
+  $("t_grade").textContent=e.grade;$("gradeFree").placeholder=e.gph;
+  var prevG=$("grade").value;
+  var opts=e.nogr.map(function(g,i){return '<option value="g'+(i+7)+'">'+escapeHtml(g)+'</option>';});
+  opts.push('<option value="other">'+escapeHtml(e.other)+'</option>');
+  $("grade").innerHTML=opts.join("");
+  if(prevG&&$("grade").querySelector('option[value="'+prevG+'"]'))$("grade").value=prevG;
+  $("gradeFree").hidden=$("grade").value!=="other";
+  var prevS=$("style").value||"class";
+  $("style").innerHTML='<option value="class">'+escapeHtml(e.s1)+'</option><option value="casual">'+escapeHtml(e.s2)+'</option><option value="neat">'+escapeHtml(e.s3)+'</option>';
+  $("style").value=prevS;
+  $("t_src").textContent=e.src;$("src").placeholder=e.ph;$("privHint").textContent=e.hint;
+  $("t_pn").textContent=e.pn;$("pn").placeholder=e.pnph;$("t_pnp").textContent=e.pnp;
+  $("o_e").textContent=e.pe;$("o_s").textContent=e.ps;$("o_m").textContent=e.pm;
+  $("t_tg").textContent=e.tgL;buildTgRow();
+  $("runLocal").textContent=e.run;$("quickBtn").textContent=e.quick;$("clear").textContent=e.clear;
+  $("t_keys").textContent=e.keysT;$("keysList").textContent=e.keys;
+  $("t_rb").textContent=e.rb;$("t_ra").textContent=e.ra;$("t_fd").textContent=e.fd;$("t_heur").textContent=e.heur;
+  $("tab1").textContent=e.tab1;$("tab2").textContent=e.tab2;$("tab3").textContent=e.tab3;
+  $("t_legend").textContent=e.legend;$("copy").textContent=e.copy;$("openw").textContent=e.openw;$("cardBtn").textContent=e.card;
+  if(!($("out").innerText||$("out").textContent||"").trim())$("out").textContent=e.empty;
+  $("t_hist").textContent=e.hist;$("histTextL").textContent=e.ckND;$("histClear").textContent=e.histClear;
+  $("f_note").textContent=e.fNote;$("f_terms").textContent=e.fTerms;$("f_priv").textContent=e.fPriv;
+  $("f_cook").textContent=e.fCook;$("f_ref").textContent=e.fRef;$("f_a11y").textContent=e.fA11y;$("f_ckset").textContent=e.fCkSet;
+  $("ckT").textContent=e.ckT;$("ckP").textContent=e.ckP;$("ckAll").textContent=e.ckAll;$("ckNec").textContent=e.ckNec;$("ckSet").textContent=e.ckSet;
+  $("ckDT").textContent=e.ckDT;$("ckNL").textContent=e.ckNL;$("ckND").textContent=e.ckND;$("ckAL").textContent=e.ckAL;$("ckAD").textContent=e.ckAD;
+  $("ckSave").textContent=e.ckSave;$("ckClose").textContent=e.ckClose;
+  $("a11yT").textContent=e.a11yT;$("a11yX").textContent=e.a11yX;$("a11yInc").textContent=e.a11yInc;$("a11yDec").textContent=e.a11yDec;
+  $("a11yHc").textContent=e.a11yHc;$("a11yLk").textContent=e.a11yLk;$("a11yNa").textContent=e.a11yNa;$("a11yRs").textContent=e.a11yRs;
+  $("dl").textContent=e.dl;$("sh").textContent=e.sh;$("cpi").textContent=e.cpi;$("closeD").textContent=e.close;
+  syncThemeBtn();syncAuthBtn();renderHist();refreshOpenDoc();
+  if(lastInput)$("src").value&&(renderDetects(lastInput),renderDiff(lastInput,($("out").innerText||$("out").textContent||"").trim()),updateMeter(lastInput,($("out").innerText||$("out").textContent||"").trim()));
+}
+function applyTheme(t){
+  document.documentElement.setAttribute("data-theme",t);
+  try{localStorage.setItem("wlas_theme_v1",t);}catch(e){}
+  syncThemeBtn();
+}
+function syncThemeBtn(){
+  var cur=document.documentElement.getAttribute("data-theme")||"dark";
+  $("themeBtn").textContent=cur==="dark"?I18[L].toLight:I18[L].toDark;
+}
+
+function initLogo3d(){
+  var box=$("logo3d"),inner=$("lgi");
+  if(!box||!inner)return;
+  box.addEventListener("pointermove",function(ev){
+    if(ev.pointerType!=="mouse"||aState.na)return;
+    var r=box.getBoundingClientRect();
+    var dx=((ev.clientX-r.left)/r.width-.5)*2;
+    var dy=((ev.clientY-r.top)/r.height-.5)*2;
+    inner.style.transform="rotateY("+(dx*18).toFixed(1)+"deg) rotateX("+(-dy*16).toFixed(1)+"deg)";
+  });
+  box.addEventListener("pointerleave",function(){inner.style.transform="";});
+}
+
+function bindEvents(){
+  $("lang").addEventListener("change",function(){
+    var v=$("lang").value;
+    try{localStorage.setItem("wlas_lang_v1",v);}catch(e){}
+    applyLang(v);
+  });
+  $("themeBtn").addEventListener("click",function(){
+    var cur=document.documentElement.getAttribute("data-theme")||"dark";
+    applyTheme(cur==="dark"?"light":"dark");
+  });
+  $("grade").addEventListener("change",function(){
+    $("gradeFree").hidden=$("grade").value!=="other";
+    try{localStorage.setItem("wlas_grade_v1",$("grade").value);}catch(e){}
+  });
+  $("gradeFree").addEventListener("input",function(){
+    try{localStorage.setItem("wlas_gfree_v1",$("gradeFree").value);}catch(e){}
+  });
+  $("style").addEventListener("change",function(){
+    try{localStorage.setItem("wlas_style_v1",$("style").value);}catch(e){}
+  });
+  $("src").addEventListener("input",function(){
+    var v=$("src").value;
+    if(v.trim().length>=12){
+      var det=detectLang(v);
+      if(det!==L&&$("lang").value!==det){$("lang").value=det;applyLang(det);}
+    }
+  });
+  $("tgRow").addEventListener("click",function(ev){
+    var btn=ev.target.closest("button[data-tg]");
+    if(!btn)return;
+    var id=btn.getAttribute("data-tg");
+    tgState[id]=!tgState[id];
+    btn.setAttribute("aria-pressed",String(tgState[id]));
+  });
+  $("runLocal").addEventListener("click",function(){doRewrite(false);});
+  $("quickBtn").addEventListener("click",function(){doRewrite(true);});
+  $("clear").addEventListener("click",function(){
+    $("src").value="";$("pn").value="";
+    $("out").textContent=I18[L].empty;$("diff").textContent=I18[L].empty;$("hl").textContent="";$("lg3").innerHTML="";
+    $("meterP").hidden=true;lastInput="";lastOutput="";lastHits=[];
+    setStatus("");setCheck("","");hidePop();
+  });
+  $("tab1").addEventListener("click",function(){setTab(1);});
+  $("tab2").addEventListener("click",function(){setTab(2);});
+  $("tab3").addEventListener("click",function(){setTab(3);});
+  $("hl").addEventListener("click",function(ev){
+    var mk=ev.target.closest("mark[data-idx]");
+    if(mk)showPop(mk);else hidePop();
+  });
+  document.addEventListener("click",function(ev){
+    if(!$("pop").hidden&&!ev.target.closest("#pop")&&!ev.target.closest("mark[data-idx]"))hidePop();
+  });
+  $("copy").addEventListener("click",copyResult);
+  $("openw").addEventListener("click",openSeparateWindow);
+  $("cardBtn").addEventListener("click",openCardDlg);
+
+  $("histText").checked=loadHistTxt();
+  $("histText").addEventListener("change",function(){saveHistTxt($("histText").checked);});
+  $("hist").addEventListener("click",function(ev){
+    var btn=ev.target.closest("button[data-hidx]");
+    if(!btn)return;
+    var list=loadHist(),it=list[Number(btn.getAttribute("data-hidx"))];
+    if(!it)return;
+    if(it.src)$("src").value=it.src;
+    if(it.out){
+      lastInput=it.src||"";lastOutput=it.out;
+      $("out").textContent=it.out;animateOut();
+      renderDetects(lastInput);renderDiff(lastInput,it.out);updateMeter(lastInput,it.out);
+      runNumCheck(lastInput,it.out);
+    }
+  });
+  $("histClear").addEventListener("click",function(){
+    try{localStorage.removeItem(HIST_K);}catch(e){}
+    renderHist();
+  });
+
+  document.querySelectorAll("button[data-doc]").forEach(function(b){
+    b.addEventListener("click",function(){openDoc(b.getAttribute("data-doc"));});
+  });
+  $("f_ckset").addEventListener("click",openCkDlg);
+  $("docX").addEventListener("click",function(){$("docD").close();});
+  $("ckAll").addEventListener("click",function(){ckState={nec:true,an:true};saveCk(ckState);syncCkBar();});
+  $("ckNec").addEventListener("click",function(){ckState={nec:true,an:false};saveCk(ckState);syncCkBar();});
+  $("ckSet").addEventListener("click",openCkDlg);
+  $("ckSave").addEventListener("click",function(){ckState={nec:true,an:!!$("ckAn").checked};saveCk(ckState);syncCkBar();$("ckD").close();});
+  $("ckClose").addEventListener("click",function(){$("ckD").close();});
+
+  $("authBtn").addEventListener("click",openAuthDlg);
+  $("authX").addEventListener("click",function(){$("authD").close();});
+  $("authOk").addEventListener("change",syncAuthFormButtons);
+  $("authG").addEventListener("click",async function(){
+    var e=I18[L];
+    if(!$("authOk").checked){$("authSt").textContent=e.authOkReq;return;}
+    $("authSt").textContent=e.busy;
+    var ok=await ensureFb();
+    if(ok&&FB_AUTH&&FB_MOD){
+      try{
+        var prov=new FB_MOD.GoogleAuthProvider();
+        var cred=await FB_MOD.signInWithPopup(FB_AUTH,prov);
+        var u=cred&&cred.user?cred.user:FB_USER;
+        authState={email:u&&u.email?u.email:(u&&u.displayName?u.displayName:"Google"),verified:true,opt:!!(authState&&authState.opt),prev:null};
+        saveAuth();renderAuthUi();
+        $("authSt").textContent=e.authInOk;
+        return;
+      }catch(err){
+        $("authSt").textContent=fbErrMsg(err);
+        return;
+      }
+    }
+    var prev=authState&&authState.email?{email:authState.email,verified:!!authState.verified,opt:!!authState.opt}:null;
+    authState={email:"student@gmail.com",verified:true,opt:!!(authState&&authState.opt),prev:prev};
+    saveAuth();renderAuthUi();$("authSt").textContent=e.authInOk;
+  });
+  $("authReg").addEventListener("click",async function(){
+    var e=I18[L];
+    if(!$("authOk").checked){$("authSt").textContent=e.authOkReq;return;}
+    var em=$("authEm").value.trim(),pw=$("authPw").value;
+    if(!em||pw.length<8){$("authSt").textContent=e.authNeed;return;}
+    $("authSt").textContent=e.busy;
+    var ok=await ensureFb();
+    if(ok&&FB_AUTH&&FB_MOD){
+      try{
+        var cred=await FB_MOD.createUserWithEmailAndPassword(FB_AUTH,em,pw);
+        if(cred&&cred.user&&FB_MOD.sendEmailVerification){
+          try{await FB_MOD.sendEmailVerification(cred.user);}catch(_){}
+        }
+        authState={email:em,verified:false,opt:false,prev:null};
+        saveAuth();renderAuthUi();
+        $("authSt").textContent=e.authRegOk;
+        return;
+      }catch(err){
+        $("authSt").textContent=fbErrMsg(err);
+        return;
+      }
+    }
+    authState={email:em,verified:false,opt:false,prev:null};
+    saveAuth();renderAuthUi();$("authSt").textContent=e.authRegOk;
+  });
+  $("authIn").addEventListener("click",async function(){
+    var e=I18[L];
+    if(!$("authOk").checked){$("authSt").textContent=e.authOkReq;return;}
+    var em=$("authEm").value.trim(),pw=$("authPw").value;
+    if(!em||pw.length<8){$("authSt").textContent=e.authNeed;return;}
+    $("authSt").textContent=e.busy;
+    var ok=await ensureFb();
+    if(ok&&FB_AUTH&&FB_MOD){
+      try{
+        var cred=await FB_MOD.signInWithEmailAndPassword(FB_AUTH,em,pw);
+        var u=cred&&cred.user?cred.user:FB_USER;
+        authState={email:em,verified:!!(u&&u.emailVerified),opt:!!(authState&&authState.opt),prev:null};
+        saveAuth();renderAuthUi();
+        $("authSt").textContent=e.authInOk;
+        return;
+      }catch(err){
+        $("authSt").textContent=fbErrMsg(err);
+        return;
+      }
+    }
+    var ver=!!(authState&&authState.email===em&&authState.verified);
+    authState={email:em,verified:ver,opt:!!(authState&&authState.opt),prev:null};
+    saveAuth();renderAuthUi();$("authSt").textContent=e.authInOk;
+  });
+  $("authResend").addEventListener("click",async function(){
+    var e=I18[L];
+    await ensureFb();
+    if(FB_USER&&FB_MOD&&FB_MOD.sendEmailVerification){
+      try{
+        await FB_MOD.sendEmailVerification(FB_USER);
+        $("authSt").textContent=e.authResent;
+        return;
+      }catch(err){
+        $("authSt").textContent=fbErrMsg(err);
+        return;
+      }
+    }
+    $("authSt").textContent=e.authResent;
+  });
+  $("authUndo").addEventListener("click",function(){
+    if(!authState||!authState.prev)return;
+    authState={email:authState.prev.email,verified:authState.prev.verified,opt:authState.prev.opt,prev:null};
+    saveAuth();renderAuthUi();$("authSt").textContent=I18[L].authInOk;
+  });
+  $("authOpt").addEventListener("change",function(){if(authState){authState.opt=$("authOpt").checked;saveAuth();}});
+  $("authOut").addEventListener("click",async function(){
+    await ensureFb();
+    if(FB_AUTH&&FB_MOD&&FB_MOD.signOut){
+      try{await FB_MOD.signOut(FB_AUTH);}catch(_){}
+    }
+    authState=null;saveAuth();renderAuthUi();$("authSt").textContent=I18[L].authOutOk;
+  });
+  $("authDel").addEventListener("click",async function(){
+    var e=I18[L];
+    await ensureFb();
+    if(FB_USER&&FB_MOD&&FB_MOD.deleteUser){
+      try{
+        await FB_MOD.deleteUser(FB_USER);
+        authState=null;saveAuth();renderAuthUi();
+        $("authSt").textContent=e.authDelOk;
+        return;
+      }catch(err){
+        $("authSt").textContent=fbErrMsg(err);
+        return;
+      }
+    }
+    authState=null;saveAuth();renderAuthUi();$("authSt").textContent=e.authDelOk;
+  });
+
+  $("a11yBtn").addEventListener("click",function(){togglePanel();});
+  $("a11yX").addEventListener("click",function(){togglePanel(false);});
+  $("a11yInc").addEventListener("click",function(){aState.tz=Math.min(1.5,Number((aState.tz+0.1).toFixed(2)));applyA();});
+  $("a11yDec").addEventListener("click",function(){aState.tz=Math.max(0.85,Number((aState.tz-0.1).toFixed(2)));applyA();});
+  $("a11yHc").addEventListener("click",function(){aState.hc=!aState.hc;applyA();});
+  $("a11yLk").addEventListener("click",function(){aState.lk=!aState.lk;applyA();});
+  $("a11yNa").addEventListener("click",function(){aState.na=!aState.na;applyA();});
+  $("a11yRs").addEventListener("click",function(){aState=Object.assign({},A_DEF);applyA();});
+
+  $("dl").addEventListener("click",function(){
+    var a=document.createElement("a");a.href=$("cv").toDataURL("image/png");a.download="before-after.png";a.click();
+  });
+  $("sh").addEventListener("click",function(){
+    if(!navigator.share||!navigator.canShare){$("dst").textContent=I18[L].noShare;return;}
+    $("cv").toBlob(function(blob){
+      if(!blob){$("dst").textContent=I18[L].noShare;return;}
+      var file=new File([blob],"before-after.png",{type:"image/png"});
+      if(navigator.canShare({files:[file]})){
+        navigator.share({files:[file],title:I18[L].cardTitle}).catch(function(){});
+      }else $("dst").textContent=I18[L].noShare;
+    });
+  });
+  $("cpi").addEventListener("click",function(){
+    if(!navigator.clipboard||!window.ClipboardItem){$("dst").textContent=I18[L].imgFail;return;}
+    $("cv").toBlob(function(blob){
+      if(!blob){$("dst").textContent=I18[L].imgFail;return;}
+      navigator.clipboard.write([new ClipboardItem({"image/png":blob})]).then(
+        function(){$("dst").textContent=I18[L].imgCopied;},
+        function(){$("dst").textContent=I18[L].imgFail;}
+      );
+    });
+  });
+  $("closeD").addEventListener("click",function(){$("shareD").close();});
+
+  document.addEventListener("keydown",function(ev){
+    if(ev.key==="Escape"){
+      if(!$("pop").hidden){hidePop();return;}
+      if(!$("a11yP").hidden){togglePanel(false);return;}
+    }
+    if((ev.ctrlKey||ev.metaKey)&&ev.key==="Enter"){
+      ev.preventDefault();
+      doRewrite(!!ev.shiftKey);
+      return;
+    }
+    if(ev.altKey){
+      if(ev.key==="c"||ev.key==="C"||ev.key==="ב"){ev.preventDefault();copyResult();}
+      else if(ev.key==="o"||ev.key==="O"||ev.key==="ם"){ev.preventDefault();openSeparateWindow();}
+      else if(ev.key==="s"||ev.key==="S"||ev.key==="ד"){ev.preventDefault();openCardDlg();}
+      else if(ev.key==="1"){ev.preventDefault();setTab(1);}
+      else if(ev.key==="2"){ev.preventDefault();setTab(2);}
+      else if(ev.key==="3"){ev.preventDefault();setTab(3);}
+      else if(ev.key==="d"||ev.key==="D"||ev.key==="ג"){ev.preventDefault();$("themeBtn").click();}
+    }
+  });
+}
+
+function initPrefs(){
+  var savedTheme="dark",savedLang="he",savedG="",savedGf="",savedS="class";
   try{
-    await wait(quick===true?150:1100);
-    var r=localRewrite(src,gradeNum(),sty,TL); show(r.text,src);
-    status(T.done+": "+r.log.cl+" "+T.cl+", "+r.log.sw+" "+T.sw+", "+r.log.sp+" "+T.sp+", "+r.log.dr+" "+T.dr+", "+r.log.dd+" "+T.dd+", "+r.log.mg+" "+T.mg+", "+r.log.fx+" "+T.fx+". "+(r.log.left?T.residBad.replace("{n}",r.log.left):T.residOk));
-  }finally{ endScan(); busy(false); }
-}
-$("runLocal").addEventListener("click",function(){ doLocal(); });
-$("quickBtn").addEventListener("click",function(){ doLocal(true); });
-$("clear").addEventListener("click",function(){ $("src").value=""; last=""; $("out").textContent=T.empty; $("diff").textContent=""; $("hl").textContent=""; $("lg3").textContent=""; $("meterP").hidden=true; $("check").textContent=""; status(""); });
-$("copy").addEventListener("click",async function(){
-  var t=curText();
-  try{ await navigator.clipboard.writeText(t); status(T.copied); }
-  catch(e){ var r=document.createRange(); r.selectNodeContents($("out")); var s=getSelection(); s.removeAllRanges(); s.addRange(r); try{document.execCommand("copy");status(T.copied);}catch(_){status(T.copyfail);} }
-});
-$("openw").addEventListener("click",openWin);
-
-/* ---------- הגדרות, הסכמה, מסמכים, נגישות, התחברות ---------- */
-var CFG={GA_ID:"",EMAIL:"",BUSINESS:"",PHONE:"",CITY:"",ACC_NAME:"",UPDATED:"2.12.2026",TERMS_V:"1",FB:{apiKey:"",authDomain:"",projectId:"",appId:""}};
-function ph(v,label){ return v?esc(v):"[יש להשלים: "+label+"]"; }
-function em(){ return CFG.EMAIL?'<a href="mailto:'+esc(CFG.EMAIL)+'">'+esc(CFG.EMAIL)+'</a>':"[יש להשלים: כתובת אימייל ליצירת קשר]"; }
-var curUser=null,FB=null,termsTs=null,gaOn=false;
-
-/* --- הסכמה לקוקיז ואנליטיקס --- */
-var CK="hz_consent",YEAR=365*864e5;
-function getConsent(){ try{ var c=JSON.parse(localStorage.getItem(CK)||"null"); if(c&&Date.now()-Date.parse(c.t)<YEAR) return c; }catch(e){} return null; }
-function loadGA(){
-  if(gaOn||!CFG.GA_ID||!/^G-[A-Z0-9]+$/i.test(CFG.GA_ID)) return;
-  gaOn=true;
-  var s=document.createElement("script"); s.async=true; s.src="https://www.googletagmanager.com/gtag/js?id="+encodeURIComponent(CFG.GA_ID); document.head.appendChild(s);
-  window.dataLayer=window.dataLayer||[]; window.gtag=function(){ window.dataLayer.push(arguments); };
-  window.gtag("js",new Date()); window.gtag("config",CFG.GA_ID,{anonymize_ip:true,allow_google_signals:false,allow_ad_personalization_signals:false});
-}
-function applyConsent(c){
-  $("ck").hidden=!!c; document.body.classList.toggle("ck-open",!c);
-  if(!c) setTimeout(function(){ document.documentElement.style.setProperty("--ckh",$("ck").offsetHeight+"px"); },0);
-  if(c&&c.analytics) loadGA();
-  else if(gaOn&&CFG.GA_ID){
-    window["ga-disable-"+CFG.GA_ID]=true;
-    document.cookie.split(";").forEach(function(k){ var n=k.split("=")[0].trim(); if(/^_ga/.test(n)) document.cookie=n+"=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/"; });
-  }
-}
-function setConsent(an){
-  var c={t:new Date().toISOString(),analytics:!!an,v:1};
-  try{ localStorage.setItem(CK,JSON.stringify(c)); }catch(e){}
-  applyConsent(c); return c;
-}
-$("ckAll").addEventListener("click",function(){ setConsent(true); });
-$("ckNec").addEventListener("click",function(){ setConsent(false); });
-function openCk(){ var c=getConsent(); $("ckAn").checked=!!(c&&c.analytics); $("ckD").showModal(); }
-$("ckSet").addEventListener("click",openCk); $("f_ckset").addEventListener("click",openCk);
-$("ckSave").addEventListener("click",function(){ setConsent($("ckAn").checked); $("ckD").close(); });
-$("ckClose").addEventListener("click",function(){ $("ckD").close(); });
-
-/* --- מסמכים משפטיים (טיוטות בעברית) --- */
-var DOCS={
-terms:{t:"תנאי שימוש וכתב ויתור",h:function(){ return `
-<h3>1. מהו השירות</h3><p>"כותב כמו תלמיד" (להלן: "השירות") הוא כלי לעריכה, ניסוח וליטוש של טקסטים. הוא מנקה טקסט לפי כללים, למשל מחליף מילים רשמיות, שובר משפטים ארוכים ומסיר סימני עיצוב, ומציג אומדנים לגבי הטקסט. השירות נועד לעריכה וליטוש בלבד.</p>
-<h3>2. שימוש מותר ואסור</h3><ul><li>השירות מיועד לעריכת טקסטים שהמשתמש/ת כתבו בעצמם או שיש להם זכות להשתמש בהם.</li><li>אסור להשתמש בשירות להונאה אקדמית, כלומר להגשת עבודה בניגוד לכללי מוסד הלימוד, להעתקה, להתחזות או לעקיפת הנחיות של מורה או מוסד לימוד. באחריות המשתמש/ת לבדוק מה מותר לפי הכללים במוסד שלהם.</li><li>אסור להשתמש בשירות להפרת זכויות יוצרים או זכויות של אחרים, או לכל מטרה בלתי חוקית.</li></ul>
-<h3>3. אין הבטחה לתוצאות</h3><p>השירות אינו מבטיח שטקסט יזוהה או לא יזוהה ככתוב בבינה מלאכותית על ידי כלי כלשהו, ואינו מבטיח ציון או כל תוצאה אחרת. המדדים "סיכון AI" ו"נאמנות לעובדות" הם אומדנים פנימיים של האתר, מבוססי כללים פשוטים, ולא תוצאה של גלאי אמיתי או של בדיקה עובדתית.</p>
-<h3>4. אחריות על התוכן</h3><p>האחריות המלאה על הטקסט, על בדיקת התוצאה מול המקור ועל כל שימוש בה היא של המשתמש/ת. הכללים עלולים לשנות ניסוח או לפספס שינוי במשמעות, ולכן יש לעבור על כל תוצאה לפני שימוש.</p>
-<h3>5. חשבון משתמש</h3><p>כשההרשמה פעילה אפשר להירשם עם חשבון Google או עם אימייל וסיסמה. המשתמש/ת אחראים לשמור על פרטי הכניסה שלהם. אפשר למחוק את החשבון בכל עת מתוך האתר.</p>
-<h3>6. פרטיות</h3><p>הטקסטים שמודבקים בשירות מעובדים בדפדפן, לא נשלחים לשרת ולא נשמרים במסד נתונים. פירוט במדיניות הפרטיות.</p>
-<h3>7. קניין רוחני</h3><p>הטקסטים של המשתמש/ת נשארים שלהם. הזכויות בקוד, בעיצוב ובשם השירות שמורות למפעיל השירות.</p>
-<h3>8. הגבלת אחריות</h3><p>השירות ניתן "כמות שהוא", ללא התחייבות לזמינות רציפה או לדיוק. במידה שהדין מאפשר, המפעיל לא יישא באחריות לנזק הנובע מהשימוש בשירות או מהסתמכות על תוצאותיו. אין באמור כדי לפגוע בזכויות שאינן ניתנות להתנאה לפי דין.</p>
-<h3>9. שינויים בתנאים</h3><p>ייתכן שהתנאים יעודכנו. הגרסה העדכנית תפורסם באתר עם תאריך העדכון.</p>
-<h3>10. דין וסמכות שיפוט</h3><p>על התנאים יחולו דיני מדינת ישראל, וסמכות השיפוט נתונה לבתי המשפט המוסמכים ב${ph(CFG.CITY,"עיר")}, בכפוף לכל דין שאינו ניתן להתנאה.</p>
-<h3>11. יצירת קשר</h3><p>${ph(CFG.BUSINESS,"שם העסק או המפעיל")}. ${em()}</p>`; }},
-privacy:{t:"מדיניות פרטיות",h:function(){ return `
-<h3>1. העיקרון המרכזי</h3><p>הטקסטים שמודבקים לבדיקה או לניקוי לא נשמרים. העיבוד קורה בזיכרון הדפדפן בלבד, לא נשלח לשרת, לא נשמר במסד נתונים ונמחק כשסוגרים או מרעננים את הדף.</p>
-<h3>2. מה נשמר במכשיר שלך</h3><p>בדפדפן (localStorage) נשמרים בלבד: העדפות תצוגה והגדרות נגישות, בחירות הניקוי, בחירת הקוקיז עם חותמת זמן, וסימן שהתחברת. רשימת הניסיונות האחרונים שומרת כברירת מחדל סטטיסטיקה בלבד (תאריך וציונים) ובלי הטקסט. אם הפעלת שמירת טקסט, הוא נשמר במכשיר שלך בלבד ואפשר למחוק אותו בכל רגע.</p>
-<h3>3. חשבון משתמש (כשההרשמה פעילה)</h3><p>נאסף רק מה שנחוץ להפעלת החשבון: כתובת אימייל, שם תצוגה (אם הגיע מ-Google), מזהה משתמש (UID), תאריך הרשמה והתחברות אחרונה, סטטוס מנוי או שימוש, חותמת זמן של אישור התנאים והעדפת קבלת מיילים. לא נאסוף ולא נשמור את הטקסטים שלך, מספר טלפון או כתובת מגורים.</p>
-<p>סיסמאות לא נשמרות על ידינו. כשנרשמים עם אימייל וסיסמה, ספק האימות (Firebase Authentication של Google) מאחסן אותן באופן מוצפן.</p>
-<h3>4. למה אנחנו משתמשים במידע</h3><p>להפעלת החשבון והכניסה, לאבטחה, לתמיכה, למניעת ניצול לרעה ולעמידה בדרישות הדין. ההרשמה היא בהסכמה, ואפשר למחוק את החשבון בכל עת.</p>
-<h3>5. מיילים</h3><p>האתר שולח רק מיילים הכרחיים, כמו אימות כתובת ואיפוס סיסמה. לא נשלח דברי פרסומת ללא הסכמה מפורשת ונפרדת מראש, ובכל מייל כזה תהיה אפשרות הסרה בלחיצה, בהתאם לסעיף 30א לחוק התקשורת (בזק ושידורים). בחשבון אפשר לבקש שלא יישלחו מיילים מעבר להכרחיים.</p>
-<h3>6. צדדים שלישיים</h3><ul><li><b>Google Fonts:</b> טעינת הגופן Heebo. בעת טעינת הדף נשלחת בקשה לשרתי Google שכוללת כתובת IP.</li><li><b>Google Analytics 4:</b> מדידה מצרפית של שימוש. מופעל רק אם הופעל באתר וניתנה הסכמה בבאנר הקוקיז.</li><li><b>Firebase Authentication ו-Cloud Firestore (Google):</b> הרשמה, כניסה ושמירת פרטי החשבון הבסיסיים, רק כשההרשמה פעילה ואחרי שבחרת להתחבר.</li><li><b>ספק סליקה:</b> ייכלל רק אם יוצעו מסלולים בתשלום, ולא נשמור פרטי כרטיס אשראי.</li></ul><p>ספקים אלה עשויים לעבד מידע גם מחוץ לישראל.</p>
-<h3>7. אבטחת מידע</h3><p>האתר נטען בהצפנה (HTTPS) כשהוא מתארח באתר מאובטח, והגישה לנתוני החשבון מוגבלת בכללי אבטחה כך שכל משתמש/ת רואים רק את הנתונים שלהם.</p>
-<h3>8. הזכויות שלך</h3><p>לפי חוק הגנת הפרטיות, התשמ"א-1981, אפשר לבקש לעיין במידע שנשמר עליך, לתקן אותו או למחוק אותו. מחיקת חשבון ונתונים אפשרית ישירות מתוך האתר, או בפנייה: ${em()}.</p>
-<h3>9. בני נוער</h3><p>מי שמתחת לגיל 18 מתבקש להירשם ולהשתמש בשירות בידיעת הורה או אפוטרופוס.</p>
-<h3>10. שינויים ויצירת קשר</h3><p>עדכונים יפורסמו כאן עם תאריך. ${ph(CFG.BUSINESS,"שם העסק או המפעיל")}. ${em()}</p>`; }},
-cookies:{t:"מדיניות קוקיז",h:function(){ return `
-<h3>מה זה</h3><p>האתר משתמש באחסון בדפדפן (localStorage וקוקיז) לשני דברים: הכרחי לתפעול, ומדידת שימוש רק אם אישרת.</p>
-<h3>מה נשמר</h3><table><tr><th>שם</th><th>סוג</th><th>מטרה</th><th>משך</th></tr>
-<tr><td>hz_consent</td><td>הכרחי</td><td>זכירת בחירת הקוקיז וחותמת הזמן שלה</td><td>עד 12 חודשים</td></tr>
-<tr><td>hz_theme, hz_tg, hz_a11y</td><td>הכרחי</td><td>מצב כהה או בהיר, בחירות ניקוי והגדרות נגישות</td><td>עד שימחקו</td></tr>
-<tr><td>hz_hist, hz_histtext</td><td>הכרחי</td><td>ניסיונות אחרונים (סטטיסטיקה, והטקסט רק אם הופעלה שמירתו)</td><td>עד שימחקו</td></tr>
-<tr><td>hz_authed, אחסון של Firebase</td><td>הכרחי</td><td>שמירה על חיבור לחשבון, רק למי שהתחבר</td><td>עד יציאה מהחשבון</td></tr>
-<tr><td>_ga, _ga_*</td><td>אנליטיקס</td><td>מדידת שימוש מצרפית. נטענים רק אחרי הסכמה, ורק אם הופעל אנליטיקס</td><td>עד שנתיים</td></tr></table>
-<h3>איך משנים או מבטלים הסכמה</h3><p>בתחתית כל עמוד יש קישור "הגדרות קוקיז". אפשר לבטל את האנליטיקס בכל רגע, ואז ייעצרו המדידה והקוקיז של אנליטיקס יימחקו. אפשר גם למחוק את נתוני האתר דרך הגדרות הדפדפן.</p>
-<h3>תוקף ההסכמה</h3><p>נבקש הסכמה מחדש אחרי 12 חודשים, או אם השימוש בקוקיז ישתנה.</p>`; }},
-refund:{t:"מדיניות ביטולים והחזרות",h:function(){ return `
-<p>כיום השירות ניתן ללא תשלום. המדיניות הזו תחול אם וכאשר יוצעו מסלולים בתשלום.</p>
-<h3>ביטול עסקה</h3><p>אפשר לבטל עסקה שנעשתה מרחוק תוך 14 ימים מיום עשיית העסקה או מיום קבלת המסמך שמפרט את פרטי העסקה, לפי המאוחר מביניהם, בהתאם לחוק הגנת הצרכן, התשמ"א-1981. בביטול כזה ייתכנו דמי ביטול בשיעור של עד 5% ממחיר העסקה או 100 ש"ח, לפי הנמוך מביניהם, וההחזר יינתן בתוך 14 ימים מקבלת הודעת הביטול.</p>
-<h3>ביטול מנוי מתחדש</h3><p>אפשר לבטל מנוי מתחדש באותו אופן שבו נרשמת, בלחיצה אחת באזור החשבון. הביטול ייכנס לתוקף בסוף תקופת החיוב הנוכחית, אלא אם נקבע אחרת.</p>
-<h3>תקלה טכנית</h3><p>אם התשלום בוצע ולא ניתן היה להשתמש בשירות בגלל תקלה טכנית שלא טופלה, תהיה אפשרות להחזר כספי יחסי. פנייה: ${em()}.</p>
-<h3>פרטים נוספים</h3><p>${ph(CFG.BUSINESS,"שם העסק")}. אין במסמך כדי לפגוע בזכויות שאינן ניתנות להתנאה לפי דין.</p>`; }},
-a11y:{t:"הצהרת נגישות",h:function(){ return `
-<h3>המחויבות שלנו</h3><p>אנחנו רוצים שכל אחד ואחת יוכלו להשתמש באתר. המטרה היא להתאים אותו לתקנות שוויון זכויות לאנשים עם מוגבלות (התאמות נגישות לשירות), התשע"ג-2013, ולתקן הישראלי ת"י 5568 (רמה AA, המבוסס על הנחיות WCAG). עד היום לא בוצעה בדיקת נגישות חיצונית מקצועית, ולכן אי אפשר להצהיר על התאמה מלאה.</p>
-<h3>מה כבר קיים</h3><ul><li>תפריט נגישות צף: הגדלה והקטנת טקסט, ניגודיות גבוהה, הדגשת קישורים, עצירת אנימציות ואיפוס.</li><li>ניווט מלא במקלדת עם סימון מיקום ברור, וקישור "דלג לתוכן".</li><li>תוויות לשדות ולכפתורים, והתאמה לקוראי מסך.</li><li>תמיכה בעברית מימין לשמאל ובאנגלית משמאל לימין.</li><li>כיבוד ההגדרה של מערכת ההפעלה להפחתת תנועה.</li></ul>
-<h3>מגבלות ידועות</h3><ul><li>כרטיס השיתוף הוא תמונה שנוצרת בדפדפן, ואין לה תיאור טקסטואלי מלא.</li><li>האפקטים התלת-ממדיים עשויים להפריע לחלק מהמשתמשים. אפשר לכבות אותם בתפריט הנגישות בעזרת "עצירת אנימציות".</li></ul>
-<h3>נתקלת בבעיה?</h3><p>אפשר לפנות אלינו ונטפל בהקדם: רכז/ת נגישות: ${ph(CFG.ACC_NAME,"שם")}, ${em()}, טלפון: ${ph(CFG.PHONE,"טלפון")}.</p>
-<p>ההצהרה עודכנה: ${esc(CFG.UPDATED)}.</p>`; }}
-};
-function openDoc(k){ var d=DOCS[k]; if(!d) return; $("docT").textContent=d.t; $("docB").innerHTML=d.h(); $("docMeta").textContent=T.docMeta.replace("{d}",CFG.UPDATED); $("docD").showModal(); $("docD").scrollTop=0; }
-document.addEventListener("click",function(ev){ var b=ev.target.closest&&ev.target.closest("[data-doc]"); if(b) openDoc(b.getAttribute("data-doc")); });
-$("docX").addEventListener("click",function(){ $("docD").close(); });
-
-/* --- היסטוריה: ברירת מחדל בלי טקסט --- */
-function histTextOn(){ try{ return localStorage.getItem("hz_histtext")==="1"; }catch(e){ return false; } }
-function scrubHist(){ try{ var a=JSON.parse(localStorage.getItem("hz_hist")||"[]").map(function(e){ e.src=""; e.out=""; return e; }); localStorage.setItem("hz_hist",JSON.stringify(a)); }catch(e){} }
-$("histText").addEventListener("change",function(){ try{ localStorage.setItem("hz_histtext",this.checked?"1":"0"); }catch(e){} if(!this.checked) scrubHist(); renderHist(); });
-if(!histTextOn()) scrubHist();
-
-/* --- נגישות --- */
-var A11="hz_a11y",a11={z:1,hc:false,lk:false,na:false};
-try{ Object.assign(a11,JSON.parse(localStorage.getItem(A11)||"{}")); }catch(e){}
-function applyA(){
-  var h=document.documentElement; h.style.setProperty("--tz",a11.z);
-  h.classList.toggle("hc",!!a11.hc); h.classList.toggle("lk",!!a11.lk); h.classList.toggle("na",!!a11.na);
-  $("a11yHc").setAttribute("aria-pressed",!!a11.hc); $("a11yLk").setAttribute("aria-pressed",!!a11.lk); $("a11yNa").setAttribute("aria-pressed",!!a11.na);
-  try{ localStorage.setItem(A11,JSON.stringify(a11)); }catch(e){}
-}
-function toggleA(open){ $("a11yP").hidden=!open; $("a11yBtn").setAttribute("aria-expanded",open); if(open) $("a11yX").focus(); else $("a11yBtn").focus(); }
-$("a11yBtn").addEventListener("click",function(){ toggleA($("a11yP").hidden); });
-$("a11yX").addEventListener("click",function(){ toggleA(false); });
-$("a11yInc").addEventListener("click",function(){ a11.z=Math.min(1.6,+(a11.z+.15).toFixed(2)); applyA(); });
-$("a11yDec").addEventListener("click",function(){ a11.z=Math.max(.85,+(a11.z-.15).toFixed(2)); applyA(); });
-$("a11yHc").addEventListener("click",function(){ a11.hc=!a11.hc; applyA(); });
-$("a11yLk").addEventListener("click",function(){ a11.lk=!a11.lk; applyA(); });
-$("a11yNa").addEventListener("click",function(){ a11.na=!a11.na; applyA(); });
-$("a11yRs").addEventListener("click",function(){ a11={z:1,hc:false,lk:false,na:false}; applyA(); });
-document.addEventListener("keydown",function(e){ if(e.key==="Escape"&&!$("a11yP").hidden) toggleA(false); });
-
-/* --- הרשמה וכניסה (Firebase). דורש הגדרה ב-CFG.FB ואירוח בדומיין מורשה --- */
-function authMsg(m){ $("authSt").textContent=m||""; }
-function buildCon(){
-  var c=$("authCon"); c.textContent="";
-  c.appendChild(document.createTextNode(T.authC0));
-  [["terms",T.fTerms],["privacy",T.fPriv],["cookies",T.fCook]].forEach(function(p,i){
-    var b=document.createElement("button"); b.type="button"; b.className="lnk"; b.textContent=p[1];
-    b.addEventListener("click",function(ev){ ev.preventDefault(); openDoc(p[0]); }); c.appendChild(b);
-    if(i===0) c.appendChild(document.createTextNode(", ")); else if(i===1) c.appendChild(document.createTextNode(T.authAnd));
-  });
-}
-function okChecked(){ return $("authOk").checked; }
-function syncAuthBtns(){ var on=okChecked(); ["authG","authReg","authIn"].forEach(function(id){ $(id).disabled=!on; }); }
-$("authOk").addEventListener("change",function(){ if(this.checked) termsTs=new Date().toISOString(); else termsTs=null; syncAuthBtns(); });
-async function fbInit(){
-  if(FB) return FB;
-  if(!CFG.FB||!CFG.FB.apiKey) throw new Error("noconf");
-  var b="https://www.gstatic.com/firebasejs/10.12.5/";
-  var A=await import(b+"firebase-app.js"),U=await import(b+"firebase-auth.js"),S=await import(b+"firebase-firestore.js");
-  var app=A.initializeApp(CFG.FB),auth=U.getAuth(app); auth.languageCode=L;
-  FB={U:U,S:S,auth:auth,db:S.getFirestore(app)};
-  U.onAuthStateChanged(auth,function(u){ curUser=u; try{ localStorage.setItem("hz_authed",u?"1":"0"); }catch(e){} applyUi(); });
-  return FB;
-}
-async function saveUser(u){
-  var S=FB.S,ref=S.doc(FB.db,"users",u.uid),snap=await S.getDoc(ref),now=S.serverTimestamp();
-  var d={email:u.email||"",displayName:u.displayName||"",lastLoginAt:now};
-  if(!snap.exists()){ d.createdAt=now; d.plan="free"; d.emailsOptOut=false; d.termsAcceptedAt=termsTs||new Date().toISOString(); d.termsVersion=CFG.TERMS_V; }
-  await S.setDoc(ref,d,{merge:true});
-  try{ localStorage.setItem("hz_terms",JSON.stringify({t:d.termsAcceptedAt||termsTs,v:CFG.TERMS_V})); }catch(e){}
-  if(typeof window.HZ_ON_TERMS==="function") window.HZ_ON_TERMS({uid:u.uid,termsAcceptedAt:d.termsAcceptedAt||termsTs,termsVersion:CFG.TERMS_V});
-}
-function authErr(e){
-  var c=(e&&e.code)||"";
-  if(e&&e.message==="noconf") return authMsg(T.authNoCfg);
-  if(c==="auth/popup-closed-by-user"||c==="auth/cancelled-popup-request") return authMsg("");
-  var map={"auth/email-already-in-use":T.authE1,"auth/weak-password":T.authE2,"auth/invalid-credential":T.authE3,"auth/invalid-email":T.authE3,"auth/requires-recent-login":T.authE4,"auth/popup-blocked":T.authE5};
-  authMsg(map[c]||(T.authErr+(c?" ("+c+")":"")));
-}
-async function doGoogle(){
-  if(!okChecked()) return authMsg(T.authNeedOk);
-  try{ await fbInit(); var r=await FB.U.signInWithPopup(FB.auth,new FB.U.GoogleAuthProvider()); await saveUser(r.user); authMsg(T.authWelcome); }catch(e){ authErr(e); }
-}
-async function doReg(){
-  if(!okChecked()) return authMsg(T.authNeedOk);
-  var em1=$("authEm").value.trim(),pw=$("authPw").value;
-  if(!em1||pw.length<8) return authMsg(T.authE2);
-  try{ await fbInit(); var r=await FB.U.createUserWithEmailAndPassword(FB.auth,em1,pw); await FB.U.sendEmailVerification(r.user); await saveUser(r.user); curUser=r.user; applyUi(); authMsg(T.authSent); }catch(e){ authErr(e); }
-}
-async function doLogin(){
-  if(!okChecked()) return authMsg(T.authNeedOk);
-  try{ await fbInit(); var r=await FB.U.signInWithEmailAndPassword(FB.auth,$("authEm").value.trim(),$("authPw").value); await saveUser(r.user); authMsg(T.authWelcome); }catch(e){ authErr(e); }
-}
-async function doDelete(){
-  if(!curUser||!confirm(T.authConfirm)) return;
-  try{ await FB.S.deleteDoc(FB.S.doc(FB.db,"users",curUser.uid)); await curUser.delete(); curUser=null; authMsg(T.authDeleted); applyUi(); }catch(e){ authErr(e); }
-}
-$("authG").addEventListener("click",doGoogle); $("authReg").addEventListener("click",doReg); $("authIn").addEventListener("click",doLogin);
-$("authResend").addEventListener("click",async function(){ try{ await FB.U.sendEmailVerification(curUser); authMsg(T.authSent); }catch(e){ authErr(e); } });
-$("authUndo").addEventListener("click",doDelete); $("authDel").addEventListener("click",doDelete);
-$("authOut").addEventListener("click",async function(){ try{ await FB.U.signOut(FB.auth); authMsg(""); }catch(e){ authErr(e); } });
-$("authOpt").addEventListener("change",async function(){ try{ await FB.S.updateDoc(FB.S.doc(FB.db,"users",curUser.uid),{emailsOptOut:this.checked}); authMsg(T.authSaved); }catch(e){ authErr(e); } });
-$("authBtn").addEventListener("click",function(){ $("authD").showModal(); syncAuthBtns(); });
-$("authX").addEventListener("click",function(){ $("authD").close(); });
-function acctView(){
-  var on=!!curUser; $("authForm").hidden=on; $("authAcct").hidden=!on;
-  if(on){
-    $("authWho").textContent=(curUser.displayName?curUser.displayName+" | ":"")+(curUser.email||"");
-    $("authVer").textContent=curUser.emailVerified?T.authVerOk:T.authVerNo;
-    $("authResend").hidden=!!curUser.emailVerified;
-    $("authUndo").hidden=!!curUser.emailVerified;
-    FB.S.getDoc(FB.S.doc(FB.db,"users",curUser.uid)).then(function(s){ $("authOpt").checked=!!(s.exists()&&s.data().emailsOptOut); }).catch(function(){});
-  }
-}
-function applyUi(){
-  $("out").setAttribute("aria-label",T.tab1); $("gradeFree").setAttribute("aria-label",T.gph);
-  $("a11yBtn").setAttribute("aria-label",T.a11yT); $("a11yBtn").title=T.a11yT;
-  buildCon(); $("histText").checked=histTextOn();
-  $("authBtn").textContent=curUser?(curUser.displayName||curUser.email||T.authBtn):T.authBtn;
-  if(FB) acctView();
+    savedTheme=localStorage.getItem("wlas_theme_v1")||"dark";
+    savedLang=localStorage.getItem("wlas_lang_v1")||"he";
+    savedG=localStorage.getItem("wlas_grade_v1")||"";
+    savedGf=localStorage.getItem("wlas_gfree_v1")||"";
+    savedS=localStorage.getItem("wlas_style_v1")||"class";
+  }catch(e){}
+  applyA();
+  applyTheme(savedTheme);
+  $("lang").value=savedLang==="en"?"en":"he";
+  applyLang($("lang").value);
+  if(savedG&&$("grade").querySelector('option[value="'+savedG+'"]'))$("grade").value=savedG;
+  if(savedGf)$("gradeFree").value=savedGf;
+  $("gradeFree").hidden=$("grade").value!=="other";
+  if(savedS&&$("style").querySelector('option[value="'+savedS+'"]'))$("style").value=savedS;
+  syncCkBar();
+  initLogo3d();
+  bindEvents();
+  ensureFb();
 }
 
-/* --- אפקט תלת-ממדי: הלוגו מגיב לעכבר --- */
-(function(){
-  var lg=$("lgi"),box=$("logo3d"); if(!lg||!box) return;
-  function ok(){ return !matchMedia("(prefers-reduced-motion:reduce)").matches&&!document.documentElement.classList.contains("na"); }
-  addEventListener("pointermove",function(e){
-    if(!ok()||e.pointerType==="touch") return;
-    var r=box.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;
-    var dx=Math.max(-1,Math.min(1,(e.clientX-cx)/(innerWidth/2))),dy=Math.max(-1,Math.min(1,(e.clientY-cy)/(innerHeight/2)));
-    lg.style.transform="rotateX("+(-dy*18).toFixed(1)+"deg) rotateY("+(dx*22).toFixed(1)+"deg)";
-  });
-  document.addEventListener("pointerleave",function(){ lg.style.transform=""; });
-})();
-
-/* --- אתחול הסכמה והתחברות קודמת --- */
-applyA();
-applyConsent(getConsent());
-try{ if(localStorage.getItem("hz_authed")==="1"&&CFG.FB.apiKey) fbInit().catch(function(){}); }catch(e){}
-
-document.documentElement.dataset.theme=(function(){try{return localStorage.getItem("hz_theme");}catch(e){}})()||"dark";
-$("grade").value="12";
-applyLang("he");
-$("grade").value="12";
+initPrefs();
 })();
 </script>
 </body>
